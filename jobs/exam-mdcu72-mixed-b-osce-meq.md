@@ -11,8 +11,8 @@ scan_pages: 2
 files: "https://drive.google.com/drive/folders/19FTnLsA4pjK2YV1dJtj3U0wMYUg04jsX"
 source: "Drive: Surgery Group/job-files/exam-mdcu72-mixed-b-osce-meq/paper - AChalasia [Sx Rotate B MDCU72 _ Gen+Supspe+OSCE+MEQ].pdf"
 key_sources: []
-output: exams/mdcu72-mixed-b-osce/exam.md
-checkpoint: "all done: 12 OSCE + 13 MEQ (two sets; MEQ in exams/mdcu72-mixed-b-meq); the General Sx MCQ part is not filed (owner has it); subspecialty MCQ part in exams/mdcu72-subspe-b-mcq"
+output: exams/osce/mdcu72-mixed-b-osce/exam.md
+checkpoint: "all done: 12 OSCE + 13 MEQ (two sets; MEQ in exams/meq/mdcu72-mixed-b-meq); the General Sx MCQ part is not filed (owner has it); subspecialty MCQ part in exams/subspe-mcq/mdcu72-subspe-b-mcq"
 updated: 2026-11-25
 ---
 

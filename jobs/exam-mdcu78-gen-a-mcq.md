@@ -11,7 +11,7 @@ scan_pages: 0
 files: "Drive: Surgery Group/sources/AC additional"
 source: "Drive: Surgery Group/sources/AC additional/AC & Key MDCU 78.zip > AC GenSx MCQ by MDCU78A.pdf"
 key_sources: ["Drive: Surgery Group/sources/AC additional/Key by MDCU78D-20261014T141813Z-1-001.zip > Key AC78 RoA MCQ Gen Sx.docx"]
-output: exams/mdcu78-gen-a-mcq/exam.md
+output: exams/gen-mcq/mdcu78-gen-a-mcq/exam.md
 checkpoint: "all done: 66 questions, 24 topics"
 updated: 2026-10-15
 ---

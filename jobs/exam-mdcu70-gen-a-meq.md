@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/18Kh06Xa3g4TdVLn4HusP_yWcl7_xVPec"
 source: "Drive: Surgery Group/job-files/exam-mdcu70-gen-a-meq/paper - Copy of MEQ-Surgery-Rotate-A-MDCU70.pdf"
 key_sources: []
-output: exams/mdcu70-gen-a-meq/exam.md
+output: exams/meq/mdcu70-gen-a-meq/exam.md
 checkpoint: "all done: Q1-14"
 updated: 2026-10-12
 ---

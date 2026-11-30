@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/1LeKceMrxnjX-mgjRaUbkabrmtiZheXnB"
 source: "Drive: Surgery Group/job-files/exam-mdcu75-subspe-c-mcq/paper - AC MCQ Sx Subspecialty MDCU75 Rotate C.docx"
 key_sources: ["Drive: Surgery Group/job-files/exam-mdcu75-subspe-c-mcq/key - Solution Ac Sub specialty surgery MDCU75 rotate C by COOK,GUN MDCU76.pdf"]
-output: exams/mdcu75-subspe-c-mcq/exam.md
+output: exams/subspe-mcq/mdcu75-subspe-c-mcq/exam.md
 checkpoint: "all done: 26 questions (paper unnumbered) with the student/academic-team key"
 updated: 2026-11-25
 ---

@@ -11,7 +11,7 @@ scan_pages: 4
 files: "https://drive.google.com/drive/folders/1grD32TussupuqwsZpS4JXKJ9rMMZpEd2"
 source: "Drive: Surgery Group/job-files/exam-mdcu73-subspe-d-mcq/paper - 73-AC Sx supspec MCQ rotate D.pdf"
 key_sources: []
-output: exams/mdcu73-subspe-d-mcq/exam.md
+output: exams/subspe-mcq/mdcu73-subspe-d-mcq/exam.md
 checkpoint: "all done: 26 questions (3 numbered + 23 unnumbered), no key"
 updated: 2026-11-25
 ---

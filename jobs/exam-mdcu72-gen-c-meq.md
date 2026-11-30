@@ -11,7 +11,7 @@ scan_pages: 3
 files: "https://drive.google.com/drive/folders/1q3_NjmwaY7MP6wYZ1TOCfVA__QMPIhx2"
 source: "Drive: Surgery Group/job-files/exam-mdcu72-gen-c-meq/paper - MEQ Surgery Rotate C.pdf"
 key_sources: []
-output: exams/mdcu72-gen-c-meq/exam.md
+output: exams/meq/mdcu72-gen-c-meq/exam.md
 checkpoint: "all done: 14 questions, no key, 18 pictures"
 updated: 2026-11-25
 ---

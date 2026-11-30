@@ -8,7 +8,7 @@ rotations (Colorectal, Neuro, CVT, Plastic, Uro, Ped) are left out for now.
   prompts/convert-notes.md. Review the result, then open a PR.
 - Read: start from synthesis/, digests/, and facts/<topic>/_merged.md.
   Open raw notes only when needed.
-- Exams: one folder per set in exams/. Original question numbers never change. MCQ, MEQ and
+- Exams: four folders in exams/ (gen-mcq, subspe-mcq, meq, osce), one folder per set inside. Original question numbers never change. MCQ, MEQ and
   OSCE each have a template.
 - Ward life: ward-guide/ holds survival guides and tips (daily routine, on-call, OR cases
   worth seeing, exam advice). Staff names are kept.
@@ -47,7 +47,7 @@ prompts/       the four prompts
 raw/<author>/  untouched originals (patient identifiers removed)
 notes/<topic>/ case notes and concept notes
 facts/<topic>/ one file per batch, plus _merged.md (generated)
-exams/<set>/   exam.md plus images/
+exams/<kind>/<set>/   exam.md plus images/  (kind = gen-mcq, subspe-mcq, meq or osce)
 digests/<topic>/   synthesis/<topic>/   textbook-map/<topic>.md
 ward-guide/    survival guides and rotation tips
 textbook/<book>/   full textbook extractions: _manifest.md, chapter files, images/

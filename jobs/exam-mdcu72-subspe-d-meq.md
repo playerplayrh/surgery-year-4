@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/1O3Lzx96AxXDUUrT7Vllrt14GERuJuFgG"
 source: "Drive: Surgery Group/job-files/exam-mdcu72-subspe-d-meq/paper - MEQ SSX Rotate D.pdf"
 key_sources: []
-output: exams/mdcu72-sx-d-meq/exam.md
+output: exams/meq/mdcu72-sx-d-meq/exam.md
 checkpoint: "all done: 14 questions, no key, 1 picture"
 updated: 2026-11-25
 ---

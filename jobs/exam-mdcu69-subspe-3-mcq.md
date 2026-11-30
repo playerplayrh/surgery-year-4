@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/1hBuprpSmKKa0yeP2BqiTrvPk4-CMQWl1"
 source: "Drive: Surgery Group/job-files/exam-mdcu69-subspe-3-mcq/paper - Copy of AC-Subspecialty-Surgery-R3.pdf"
 key_sources: []
-output: exams/mdcu69-subspe-3-mcq/exam.md
+output: exams/subspe-mcq/mdcu69-subspe-3-mcq/exam.md
 checkpoint: "all done: 34 questions (12 numbered + 22 unnumbered), no pictures"
 updated: 2026-11-25
 ---

@@ -108,179 +108,179 @@ Most cited reading: BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [★ mdcu79-gen-d Q303](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu79-gen-d-mcq/exam.md) | management | Hyperkalaemia: what to do among IV calcium, urgent dialysis and IV fluid resuscitation | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
-| [mdcu78-gen-d Q205](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-d-mcq/exam.md) | management | CKD stage 5 with potassium 7: first treatment (calcium, furosemide, dialysis, bicarbonate) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
-| [mdcu77-gen-c Q43](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-c-mcq/exam.md) | management | Hyperkalaemia with acute kidney injury: which treatment will not help (ECG monitoring, bicarbonate, insulin with glucose, furosemide, dialysis) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
-| [mdcu74-gen-d Q22](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu74-gen-d-mcq/exam.md) | management | Tall peaked T waves: which treatment shifts potassium into cells | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
-| [mdcu73-gen-c Q74](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu73-gen-c-mcq/exam.md) | management | Treatments for hyperkalaemia (bicarbonate with insulin and glucose, beta-agonist, hyperventilation, loop diuretic, dialysis): which cannot be used | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
-| [mdcu72-gen-a Q15](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-a-mcq/exam.md) | management | Hyperkalaemia treatment: which option is not a treatment (only dialysis and oral sodium phosphate recalled) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
-| [mdcu69-gen-1 Q15](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu69-gen-1-mcq/exam.md) | management | Treatment of hyperkalaemia: which listed agent is not a treatment (bicarbonate, glucose-insulin, resin, loop diuretic, sodium phosphate) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
+| [★ mdcu79-gen-d Q303](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu79-gen-d-mcq/exam.md) | management | Hyperkalaemia: what to do among IV calcium, urgent dialysis and IV fluid resuscitation | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
+| [mdcu78-gen-d Q205](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-d-mcq/exam.md) | management | CKD stage 5 with potassium 7: first treatment (calcium, furosemide, dialysis, bicarbonate) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
+| [mdcu77-gen-c Q43](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-c-mcq/exam.md) | management | Hyperkalaemia with acute kidney injury: which treatment will not help (ECG monitoring, bicarbonate, insulin with glucose, furosemide, dialysis) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
+| [mdcu74-gen-d Q22](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu74-gen-d-mcq/exam.md) | management | Tall peaked T waves: which treatment shifts potassium into cells | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
+| [mdcu73-gen-c Q74](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu73-gen-c-mcq/exam.md) | management | Treatments for hyperkalaemia (bicarbonate with insulin and glucose, beta-agonist, hyperventilation, loop diuretic, dialysis): which cannot be used | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
+| [mdcu72-gen-a Q15](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-a-mcq/exam.md) | management | Hyperkalaemia treatment: which option is not a treatment (only dialysis and oral sodium phosphate recalled) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
+| [mdcu69-gen-1 Q15](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu69-gen-1-mcq/exam.md) | management | Treatment of hyperkalaemia: which listed agent is not a treatment (bicarbonate, glucose-insulin, resin, loop diuretic, sodium phosphate) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
 
 ### Replacing GI losses: gastric loss, fistula, NG output · 7
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-d Q201](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-d-mcq/exam.md) | management | Resuscitation fluid for dehydration from repeated vomiting due to gastric outlet obstruction | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-205 |
-| [mdcu78-gen-a Q204](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-a-mcq/exam.md) | management | High-output enterocutaneous fistula over 1,000 mL: most appropriate IV fluid | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-205 |
-| [mdcu77-gen-b Q5](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-b-mcq/exam.md) | management | NG output of 800 mL in 4 hours on day 4 after surgery for ruptured appendicitis: best fluid to replace the loss | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-205 |
-| [mdcu76-gen-d Q42](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-d-mcq/exam.md) | management | Replacing losses from a high-output enterocutaneous fistula: choice of fluid | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-205 |
-| [mdcu76-gen-a Q48](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-a-mcq/exam.md) | management | Replacement fluid for loss of gastric contents | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-205 |
-| [mdcu76-gen-a Q15](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-a-mcq/exam.md) | management | Replacement fluid for losses from multiple enterocutaneous fistulas after trauma surgery | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-205; ch8 p390 |
-| [mdcu69-gen-1 Q16](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu69-gen-1-mcq/exam.md) | management | Replacing GI losses by source: matching fluid choice to small bowel fistula, gastric loss and pancreatic fistula (bicarbonate wasting) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-205 |
+| [mdcu78-gen-d Q201](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-d-mcq/exam.md) | management | Resuscitation fluid for dehydration from repeated vomiting due to gastric outlet obstruction | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-205 |
+| [mdcu78-gen-a Q204](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-a-mcq/exam.md) | management | High-output enterocutaneous fistula over 1,000 mL: most appropriate IV fluid | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-205 |
+| [mdcu77-gen-b Q5](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-b-mcq/exam.md) | management | NG output of 800 mL in 4 hours on day 4 after surgery for ruptured appendicitis: best fluid to replace the loss | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-205 |
+| [mdcu76-gen-d Q42](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-d-mcq/exam.md) | management | Replacing losses from a high-output enterocutaneous fistula: choice of fluid | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-205 |
+| [mdcu76-gen-a Q48](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-a-mcq/exam.md) | management | Replacement fluid for loss of gastric contents | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-205 |
+| [mdcu76-gen-a Q15](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-a-mcq/exam.md) | management | Replacement fluid for losses from multiple enterocutaneous fistulas after trauma surgery | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-205; ch8 p390 |
+| [mdcu69-gen-1 Q16](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu69-gen-1-mcq/exam.md) | management | Replacing GI losses by source: matching fluid choice to small bowel fistula, gastric loss and pancreatic fistula (bicarbonate wasting) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-205 |
 
 ### ★ Body water compartments: total body water 60%, intravascular volume · 6
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [★ mdcu79-gen-d Q301](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu79-gen-d-mcq/exam.md) | basic-science | Approximate intravascular volume of an 80 kg man (3, 5, 10, 15 or 20 litres) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166 |
-| [mdcu78-gen-d Q204](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-d-mcq/exam.md) | basic-science | Total body water of a 70 kg man in litres | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166 |
-| [mdcu76-gen-d Q41](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-d-mcq/exam.md) | basic-science | Intravascular volume of a 70 kg man | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166 |
-| [mdcu76-gen-c Q47](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-c-mcq/exam.md) | basic-science | Intravascular volume of a 70 kg man | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166 |
-| [mdcu74-gen-c Q25](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu74-gen-c-mcq/exam.md) | basic-science | Total body water as a percentage of body weight | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166 |
-| [mdcu69-gen-1 Q11](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu69-gen-1-mcq/exam.md) | basic-science | Total body water as a percentage of body weight in an adult man | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166 |
+| [★ mdcu79-gen-d Q301](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu79-gen-d-mcq/exam.md) | basic-science | Approximate intravascular volume of an 80 kg man (3, 5, 10, 15 or 20 litres) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166 |
+| [mdcu78-gen-d Q204](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-d-mcq/exam.md) | basic-science | Total body water of a 70 kg man in litres | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166 |
+| [mdcu76-gen-d Q41](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-d-mcq/exam.md) | basic-science | Intravascular volume of a 70 kg man | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166 |
+| [mdcu76-gen-c Q47](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-c-mcq/exam.md) | basic-science | Intravascular volume of a 70 kg man | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166 |
+| [mdcu74-gen-c Q25](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu74-gen-c-mcq/exam.md) | basic-science | Total body water as a percentage of body weight | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166 |
+| [mdcu69-gen-1 Q11](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu69-gen-1-mcq/exam.md) | basic-science | Total body water as a percentage of body weight in an adult man | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166 |
 
 ### ★ GI secretions: composition and which matches plasma · 6
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [★ mdcu79-gen-d Q302](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu79-gen-d-mcq/exam.md) | basic-science | Which gastrointestinal secretion has the highest chloride concentration: stomach, colon, small bowel or pancreas | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-200 |
-| [mdcu78-gen-d Q203](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-d-mcq/exam.md) | basic-science | GI fluid with the same osmolarity as plasma | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-200 |
-| [mdcu78-gen-a Q202](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-a-mcq/exam.md) | basic-science | Body fluid that resembles plasma most (only one choice recalled) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-200 |
-| [mdcu77-gen-d Q1](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-d-mcq/exam.md) | basic-science | GI secretion whose electrolyte content is closest to plasma (saliva, stomach, small bowel, pancreatic juice, colon) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-200 |
-| [mdcu74-gen-d Q27](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu74-gen-d-mcq/exam.md) | basic-science | GI secretion with the highest chloride (bile, stomach, small bowel, pancreas) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-200 |
-| [mdcu70-gen-a Q53](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-a-mcq/exam.md) | basic-science | Electrolyte content of GI secretions: which fluid has the highest chloride | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-200 |
+| [★ mdcu79-gen-d Q302](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu79-gen-d-mcq/exam.md) | basic-science | Which gastrointestinal secretion has the highest chloride concentration: stomach, colon, small bowel or pancreas | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-200 |
+| [mdcu78-gen-d Q203](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-d-mcq/exam.md) | basic-science | GI fluid with the same osmolarity as plasma | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-200 |
+| [mdcu78-gen-a Q202](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-a-mcq/exam.md) | basic-science | Body fluid that resembles plasma most (only one choice recalled) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-200 |
+| [mdcu77-gen-d Q1](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-d-mcq/exam.md) | basic-science | GI secretion whose electrolyte content is closest to plasma (saliva, stomach, small bowel, pancreatic juice, colon) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-200 |
+| [mdcu74-gen-d Q27](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu74-gen-d-mcq/exam.md) | basic-science | GI secretion with the highest chloride (bile, stomach, small bowel, pancreas) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-200 |
+| [mdcu70-gen-a Q53](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-a-mcq/exam.md) | basic-science | Electrolyte content of GI secretions: which fluid has the highest chloride | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-200 |
 
 ### Hyperkalaemia: ECG changes and VF · 4
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu77-gen-a Q29](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-a-mcq/exam.md) | diagnosis | ECG changes of hyperkalaemia: which listed changes belong to hypokalaemia instead | BR 01 (Fluid and Electrolyte Management); Chula ch4 p179-182 |
-| [mdcu76-gen-a Q24](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-a-mcq/exam.md) | diagnosis | Electrolyte disorder behind an arrhythmia with ventricular fibrillation (potassium high or low, magnesium) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p179-182 |
-| [mdcu74-gen-d Q23](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu74-gen-d-mcq/exam.md) | diagnosis | Electrolyte disorder that can cause VF or asystole and needs emergency treatment (only one choice recalled) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
-| [mdcu72-gen-c Q22](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-c-mcq/exam.md) | management | Which electrolyte value carries the greatest risk of fatal arrhythmia if not corrected at once (sodium, potassium and calcium values) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
+| [mdcu77-gen-a Q29](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-a-mcq/exam.md) | diagnosis | ECG changes of hyperkalaemia: which listed changes belong to hypokalaemia instead | BR 01 (Fluid and Electrolyte Management); Chula ch4 p179-182 |
+| [mdcu76-gen-a Q24](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-a-mcq/exam.md) | diagnosis | Electrolyte disorder behind an arrhythmia with ventricular fibrillation (potassium high or low, magnesium) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p179-182 |
+| [mdcu74-gen-d Q23](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu74-gen-d-mcq/exam.md) | diagnosis | Electrolyte disorder that can cause VF or asystole and needs emergency treatment (only one choice recalled) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
+| [mdcu72-gen-c Q22](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-c-mcq/exam.md) | management | Which electrolyte value carries the greatest risk of fatal arrhythmia if not corrected at once (sodium, potassium and calcium values) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
 
 ### Main intracellular (K) and extracellular (Na) ions · 4
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu74-gen-a Q9](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu74-gen-a-mcq/exam.md) | basic-science | Most abundant electrolyte in extracellular fluid | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166-167 |
-| [mdcu73-gen-c Q72](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu73-gen-c-mcq/exam.md) | basic-science | Main electrolyte of intracellular fluid | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166-167 |
-| [mdcu70-gen-2 Q1](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-2-mcq/exam.md) | basic-science | Main extracellular cation: comparing Na, K and Ca | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166-167 |
-| [mdcu69-gen-1 Q13](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu69-gen-1-mcq/exam.md) | basic-science | Main intracellular ion: comparing K, Na, HCO3, Cl and Mg | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166-167 |
+| [mdcu74-gen-a Q9](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu74-gen-a-mcq/exam.md) | basic-science | Most abundant electrolyte in extracellular fluid | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166-167 |
+| [mdcu73-gen-c Q72](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu73-gen-c-mcq/exam.md) | basic-science | Main electrolyte of intracellular fluid | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166-167 |
+| [mdcu70-gen-2 Q1](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-2-mcq/exam.md) | basic-science | Main extracellular cation: comparing Na, K and Ca | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166-167 |
+| [mdcu69-gen-1 Q13](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu69-gen-1-mcq/exam.md) | basic-science | Main intracellular ion: comparing K, Na, HCO3, Cl and Mg | BR 01 (Fluid and Electrolyte Management); Chula ch4 p166-167 |
 
 ### Maintenance fluid: 4-2-1 / Holliday-Segar and the day-0 order · 4
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu77-gen-d Q3](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-d-mcq/exam.md) | management | Maintenance fluid order (type, potassium, rate) for a 70 kg patient after appendectomy | BR 01 (Fluid and Electrolyte Management); Chula ch4 p194-197 |
-| [mdcu77-gen-c Q44](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-c-mcq/exam.md) | management | Daily maintenance fluid for a 60 kg man by the Holliday-Segar formula (calculation) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p194-197 |
-| [mdcu73-gen-c Q71](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu73-gen-c-mcq/exam.md) | management | Maintenance fluid on the day of operation for a 70 kg woman with no abnormal losses: fluid type, rate and whether potassium is needed | BR 01 (Fluid and Electrolyte Management); Chula ch4 p194-197 |
-| [mdcu70-gen-2 Q5](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-2-mcq/exam.md) | management | Calculating daily maintenance fluid volume for a 60 kg adult | BR 01 (Fluid and Electrolyte Management); Chula ch4 p194-197 |
+| [mdcu77-gen-d Q3](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-d-mcq/exam.md) | management | Maintenance fluid order (type, potassium, rate) for a 70 kg patient after appendectomy | BR 01 (Fluid and Electrolyte Management); Chula ch4 p194-197 |
+| [mdcu77-gen-c Q44](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-c-mcq/exam.md) | management | Daily maintenance fluid for a 60 kg man by the Holliday-Segar formula (calculation) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p194-197 |
+| [mdcu73-gen-c Q71](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu73-gen-c-mcq/exam.md) | management | Maintenance fluid on the day of operation for a 70 kg woman with no abnormal losses: fluid type, rate and whether potassium is needed | BR 01 (Fluid and Electrolyte Management); Chula ch4 p194-197 |
+| [mdcu70-gen-2 Q5](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-2-mcq/exam.md) | management | Calculating daily maintenance fluid volume for a 60 kg adult | BR 01 (Fluid and Electrolyte Management); Chula ch4 p194-197 |
 
 ### Serum osmolality: sodium dominates; normal range · 4
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-a Q201](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-a-mcq/exam.md) | basic-science | Normal range of serum osmolality (only one choice recalled) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p168-169 |
-| [mdcu77-gen-c Q6](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-c-mcq/exam.md) | basic-science | Solute with the greatest effect on serum osmolality (only one choice recalled) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p168-169 |
-| [mdcu76-gen-c Q68](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-c-mcq/exam.md) | basic-science | Which solute contributes most to serum osmolality | BR 01 (Fluid and Electrolyte Management); Chula ch4 p168-169 |
-| [mdcu72-gen-d Q33](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-d-mcq/exam.md) | basic-science | Main determinant of serum osmolality (BUN, glucose, chloride, sodium, calcium) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p168-169 |
+| [mdcu78-gen-a Q201](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-a-mcq/exam.md) | basic-science | Normal range of serum osmolality (only one choice recalled) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p168-169 |
+| [mdcu77-gen-c Q6](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-c-mcq/exam.md) | basic-science | Solute with the greatest effect on serum osmolality (only one choice recalled) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p168-169 |
+| [mdcu76-gen-c Q68](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-c-mcq/exam.md) | basic-science | Which solute contributes most to serum osmolality | BR 01 (Fluid and Electrolyte Management); Chula ch4 p168-169 |
+| [mdcu72-gen-d Q33](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-d-mcq/exam.md) | basic-science | Main determinant of serum osmolality (BUN, glucose, chloride, sodium, calcium) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p168-169 |
 
 ### Gastric outlet obstruction or vomiting: hypochloraemic hypokalaemic metabolic alkalosis · 3
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu77-gen-d Q5](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-d-mcq/exam.md) | management | Na 135, K 3.5 with low chloride: which fluid choice and reason is correct (stem cut off) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-205 |
-| [mdcu77-gen-d Q4](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-d-mcq/exam.md) | diagnosis | Vomiting after meals with dehydration, upper abdominal distension and a succussion splash: expected electrolyte and acid-base disorder (stem cut off) | BR 15; Chula ch4 p190-193 |
-| [mdcu77-gen-a Q44](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-a-mcq/exam.md) | diagnosis | Elderly woman vomiting for 2 days with concentrated urine: expected acid-base and electrolyte pattern | BR 01 (Fluid and Electrolyte Management); Chula ch4 p190-193 |
+| [mdcu77-gen-d Q5](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-d-mcq/exam.md) | management | Na 135, K 3.5 with low chloride: which fluid choice and reason is correct (stem cut off) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p198-205 |
+| [mdcu77-gen-d Q4](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-d-mcq/exam.md) | diagnosis | Vomiting after meals with dehydration, upper abdominal distension and a succussion splash: expected electrolyte and acid-base disorder (stem cut off) | BR 15; Chula ch4 p190-193 |
+| [mdcu77-gen-a Q44](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-a-mcq/exam.md) | diagnosis | Elderly woman vomiting for 2 days with concentrated urine: expected acid-base and electrolyte pattern | BR 01 (Fluid and Electrolyte Management); Chula ch4 p190-193 |
 
 ### Hypocalcaemia: Chvostek, Trousseau, perioral numbness · 3
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu74-gen-c Q23](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu74-gen-c-mcq/exam.md) | diagnosis | Chvostek sign: which electrolyte disorder it shows (no choices recalled) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p183-186 |
-| [mdcu74-gen-c Q21](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu74-gen-c-mcq/exam.md) | diagnosis | Signs and symptoms of hypocalcaemia: which is not one (no choices recalled) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p183-186 |
-| [mdcu72-gen-d Q35](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-d-mcq/exam.md) | diagnosis | Signs and symptoms of hypocalcaemia (laryngospasm, perioral numbness, Chvostek and Trousseau signs, QT prolongation): which is not one, if any | BR 01 (Fluid and Electrolyte Management); Chula ch4 p183-186 |
+| [mdcu74-gen-c Q23](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu74-gen-c-mcq/exam.md) | diagnosis | Chvostek sign: which electrolyte disorder it shows (no choices recalled) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p183-186 |
+| [mdcu74-gen-c Q21](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu74-gen-c-mcq/exam.md) | diagnosis | Signs and symptoms of hypocalcaemia: which is not one (no choices recalled) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p183-186 |
+| [mdcu72-gen-d Q35](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-d-mcq/exam.md) | diagnosis | Signs and symptoms of hypocalcaemia (laryngospasm, perioral numbness, Chvostek and Trousseau signs, QT prolongation): which is not one, if any | BR 01 (Fluid and Electrolyte Management); Chula ch4 p183-186 |
 
 ### Hyponatraemia: causes, SIADH · 3
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-a Q205](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-a-mcq/exam.md) | management | Brain-injured patient with Na 120, low serum osmolality and concentrated urine: fluid restriction vs hypertonic saline | BR 01 (Fluid and Electrolyte Management); Chula ch4 p169-175 |
-| [mdcu76-gen-a Q21](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-a-mcq/exam.md) | diagnosis | SIADH: which electrolyte is abnormal | BR 01 (Fluid and Electrolyte Management); Chula ch4 p169-175 |
-| [mdcu70-gen-1 Q23](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-1-mcq/exam.md) | basic-science | Causes of hyponatraemia (SIADH, diabetes insipidus, heart failure, GI losses): which one does not cause it | BR 01 (Fluid and Electrolyte Management); Chula ch4 p169-175 |
+| [mdcu78-gen-a Q205](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-a-mcq/exam.md) | management | Brain-injured patient with Na 120, low serum osmolality and concentrated urine: fluid restriction vs hypertonic saline | BR 01 (Fluid and Electrolyte Management); Chula ch4 p169-175 |
+| [mdcu76-gen-a Q21](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-a-mcq/exam.md) | diagnosis | SIADH: which electrolyte is abnormal | BR 01 (Fluid and Electrolyte Management); Chula ch4 p169-175 |
+| [mdcu70-gen-1 Q23](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-1-mcq/exam.md) | basic-science | Causes of hyponatraemia (SIADH, diabetes insipidus, heart failure, GI losses): which one does not cause it | BR 01 (Fluid and Electrolyte Management); Chula ch4 p169-175 |
 
 ### Insensible loss and hypotonic losses · 3
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu77-gen-a Q10](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-a-mcq/exam.md) | basic-science | Hypotonic vs isotonic losses (sweat, vomit, respiratory and skin insensible loss, urine in diabetes insipidus): which is not hypotonic | BR 01 (Fluid and Electrolyte Management); Chula ch4 p167-168 |
-| [mdcu72-gen-a Q12](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-a-mcq/exam.md) | basic-science | Definition of insensible water loss: which route counts | BR 01 (Fluid and Electrolyte Management); Chula ch4 p167-168 |
-| [mdcu69-gen-1 Q12](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu69-gen-1-mcq/exam.md) | basic-science | Definition of insensible water loss: which route counts (skin and breath vs urine, vomit, diarrhoea, sweating) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p167-168 |
+| [mdcu77-gen-a Q10](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-a-mcq/exam.md) | basic-science | Hypotonic vs isotonic losses (sweat, vomit, respiratory and skin insensible loss, urine in diabetes insipidus): which is not hypotonic | BR 01 (Fluid and Electrolyte Management); Chula ch4 p167-168 |
+| [mdcu72-gen-a Q12](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-a-mcq/exam.md) | basic-science | Definition of insensible water loss: which route counts | BR 01 (Fluid and Electrolyte Management); Chula ch4 p167-168 |
+| [mdcu69-gen-1 Q12](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu69-gen-1-mcq/exam.md) | basic-science | Definition of insensible water loss: which route counts (skin and breath vs urine, vomit, diarrhoea, sweating) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p167-168 |
 
 ### Urine output target 0.5-1 mL/kg/h · 3
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-c Q201](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-c-mcq/exam.md) | basic-science | Adequate urine output for a 60 kg patient | BR 01 (Fluid and Electrolyte Management); Chula ch4 p194-197 |
-| [mdcu77-gen-c Q65](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-c-mcq/exam.md) | basic-science | Adequate urine output range for a 60 kg man | BR 01 (Fluid and Electrolyte Management); Chula ch4 p194-197 |
-| [mdcu76-gen-a Q31](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-a-mcq/exam.md) | basic-science | Expected urine output per hour for a 50 kg adult | BR 01 (Fluid and Electrolyte Management); Chula ch4 p194-197 |
+| [mdcu78-gen-c Q201](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-c-mcq/exam.md) | basic-science | Adequate urine output for a 60 kg patient | BR 01 (Fluid and Electrolyte Management); Chula ch4 p194-197 |
+| [mdcu77-gen-c Q65](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-c-mcq/exam.md) | basic-science | Adequate urine output range for a 60 kg man | BR 01 (Fluid and Electrolyte Management); Chula ch4 p194-197 |
+| [mdcu76-gen-a Q31](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-a-mcq/exam.md) | basic-science | Expected urine output per hour for a 50 kg adult | BR 01 (Fluid and Electrolyte Management); Chula ch4 p194-197 |
 
 ### Correcting sodium too fast: central pontine myelinolysis · 2
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-c Q204](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-c-mcq/exam.md) | complication | Complication of raising sodium too quickly (only one choice recalled) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p169-175 |
-| [mdcu77-gen-d Q2](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-d-mcq/exam.md) | complication | Correcting a sodium of 125 too quickly: the complication | BR 01 (Fluid and Electrolyte Management); Chula ch4 p169-175 |
+| [mdcu78-gen-c Q204](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-c-mcq/exam.md) | complication | Complication of raising sodium too quickly (only one choice recalled) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p169-175 |
+| [mdcu77-gen-d Q2](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-d-mcq/exam.md) | complication | Correcting a sodium of 125 too quickly: the complication | BR 01 (Fluid and Electrolyte Management); Chula ch4 p169-175 |
 
 ### Fluid deficit and third-space losses · 2
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-c Q203](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-c-mcq/exam.md) | basic-science | Third-space losses (ascites, pleural effusion, oedema, bowel wall leak) vs an external loss: which is not third-space | BR 01 (Fluid and Electrolyte Management); Chula ch4 p167-168 |
-| [mdcu70-gen-a Q54](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-a-mcq/exam.md) | basic-science | Fluid deficit calculation: which loss is not counted as a deficit (vomiting, diarrhoea, urine output, increased insensible loss) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p195 |
+| [mdcu78-gen-c Q203](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-c-mcq/exam.md) | basic-science | Third-space losses (ascites, pleural effusion, oedema, bowel wall leak) vs an external loss: which is not third-space | BR 01 (Fluid and Electrolyte Management); Chula ch4 p167-168 |
+| [mdcu70-gen-a Q54](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-a-mcq/exam.md) | basic-science | Fluid deficit calculation: which loss is not counted as a deficit (vomiting, diarrhoea, urine output, increased insensible loss) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p195 |
 
 ### ★ Choice of crystalloid: Ringer lactate versus normal saline · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [★ mdcu79-gen-c Q301](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu79-gen-c-mcq/exam.md) | management | Fluid loss: choice between Ringer lactate and normal saline (only two choices and no further detail recalled) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
+| [★ mdcu79-gen-c Q301](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu79-gen-c-mcq/exam.md) | management | Fluid loss: choice between Ringer lactate and normal saline (only two choices and no further detail recalled) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p180-182 |
 
 ### Hypokalaemia features · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu74-gen-c Q22](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu74-gen-c-mcq/exam.md) | diagnosis | Features of hypokalaemia (arrhythmia, ileus, constipation, seizure, weakness): which is not one | BR 01 (Fluid and Electrolyte Management); Chula ch4 p179-180 |
+| [mdcu74-gen-c Q22](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu74-gen-c-mcq/exam.md) | diagnosis | Features of hypokalaemia (arrhythmia, ileus, constipation, seizure, weakness): which is not one | BR 01 (Fluid and Electrolyte Management); Chula ch4 p179-180 |
 
 ### Metabolic acidosis in hypovolaemic shock: give volume · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu70-gen-1 Q24](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-1-mcq/exam.md) | management | Metabolic acidosis in hypovolaemic shock: best treatment (bicarbonate, inotropes, vasopressors, volume, oxygen) | BR 01 (Fluid and Electrolyte; Shock); Chula ch4 p190-193 |
+| [mdcu70-gen-1 Q24](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-1-mcq/exam.md) | management | Metabolic acidosis in hypovolaemic shock: best treatment (bicarbonate, inotropes, vasopressors, volume, oxygen) | BR 01 (Fluid and Electrolyte; Shock); Chula ch4 p190-193 |
 
 ### Metabolic alkalosis causes · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-c Q202](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-c-mcq/exam.md) | basic-science | Causes of metabolic alkalosis (vomiting, diuretics, hypokalaemia, volume depletion) vs a cause of acidosis: which is least likely | BR 01 (Fluid and Electrolyte Management); Chula ch4 p190-193 |
+| [mdcu78-gen-c Q202](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-c-mcq/exam.md) | basic-science | Causes of metabolic alkalosis (vomiting, diuretics, hypokalaemia, volume depletion) vs a cause of acidosis: which is least likely | BR 01 (Fluid and Electrolyte Management); Chula ch4 p190-193 |
 
 ### Mixed acid-base disorder on ABG (expected compensation) · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu73-gen-c Q73](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu73-gen-c-mcq/exam.md) | diagnosis | Interpreting an arterial blood gas in sepsis (low pH, low HCO3, raised PCO2): naming the mixed disorder using expected compensation | BR 01 (Fluid and Electrolyte Management); Chula ch4 p190-193 |
+| [mdcu73-gen-c Q73](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu73-gen-c-mcq/exam.md) | diagnosis | Interpreting an arterial blood gas in sepsis (low pH, low HCO3, raised PCO2): naming the mixed disorder using expected compensation | BR 01 (Fluid and Electrolyte Management); Chula ch4 p190-193 |
 
 ### Osmotic diuresis in hyperglycaemia · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-d Q202](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-d-mcq/exam.md) | basic-science | Polyuria in a poorly controlled diabetic with glucose 600: mechanism | BR 01 (Fluid and Electrolyte Management); Chula ch4 p168-169 |
+| [mdcu78-gen-d Q202](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-d-mcq/exam.md) | basic-science | Polyuria in a poorly controlled diabetic with glucose 600: mechanism | BR 01 (Fluid and Electrolyte Management); Chula ch4 p168-169 |
 
 ### Potassium supplements: avoid in CKD · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu77-gen-b Q53](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-b-mcq/exam.md) | management | Who should not be given potassium supplements (CKD, diabetes on insulin, arrhythmia) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p179-182 |
+| [mdcu77-gen-b Q53](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-b-mcq/exam.md) | management | Who should not be given potassium supplements (CKD, diabetes on insulin, arrhythmia) | BR 01 (Fluid and Electrolyte Management); Chula ch4 p179-182 |
 
 ## surgical-infection
 
@@ -292,149 +292,149 @@ Most cited reading: BR 01 (Surgical Infections); Chula ch5 p227-229; Chula ch20 
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-d Q404](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-d-mcq/exam.md) | management | Tetanus immunoglobulin: which patient needs it by wound type and years since the last toxoid | BR 01 (Surgical Infections); Chula ch20 p715 |
-| [mdcu77-gen-b Q55](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-b-mcq/exam.md) | management | Abrasion after a motorcycle fall with the last tetanus toxoid 2 years ago: management | BR 01 (Surgical Infections); Chula ch20 p715 |
-| [mdcu76-gen-a Q46](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-a-mcq/exam.md) | management | Tetanus immunoglobulin for unvaccinated patients by wound type (glass penetrating wound vs abrasion) | BR 01 (Surgical Infections); Chula ch20 p715 |
-| [mdcu75-gen-c Q19](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu75-gen-c-mcq/exam.md) | management | Tetanus immunoglobulin: which patient needs it (repeat theme of Q18) | BR 01 (Surgical Infections); Chula ch20 p715 |
-| [mdcu75-gen-c Q18](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu75-gen-c-mcq/exam.md) | management | Tetanus immunoglobulin: which patient needs it (pregnancy check-up, unconscious with unknown history, bite with recent toxoid, abrasion, clean excision) | BR 01 (Surgical Infections); Chula ch20 p715 |
-| [mdcu73-gen-c Q67](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu73-gen-c-mcq/exam.md) | management | Tetanus immunoglobulin: which patient needs it by wound type and time since last toxoid | BR 01 (Surgical Infections); Chula ch20 p715 |
-| [mdcu72-gen-d Q90](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-d-mcq/exam.md) | management | Deep 3 cm laceration with the last tetanus toxoid 2 years ago: role of tetanus toxoid now (no choices recalled) | BR 01 (Surgical Infections); Chula ch20 p715 |
-| [mdcu72-gen-c Q14](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-c-mcq/exam.md) | management | Clean kitchen-knife cut with the last tetanus toxoid 5 years ago: what tetanus prophylaxis is needed | BR 01 (Surgical Infections); Chula ch20 p715 |
-| [mdcu70-gen-2 Q99](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-2-mcq/exam.md) | management | Tetanus immunoglobulin: which patient needs it, by wound type and years since the last toxoid dose | BR 01 (Surgical Infections); Chula ch20 p715 |
-| [mdcu69-gen-1 Q4](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu69-gen-1-mcq/exam.md) | management | Tetanus prophylaxis by wound type and years since the last dose: which patient needs a full 3-dose toxoid course | BR 01 (Surgical Infections); Chula ch20 p715 |
+| [mdcu78-gen-d Q404](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-d-mcq/exam.md) | management | Tetanus immunoglobulin: which patient needs it by wound type and years since the last toxoid | BR 01 (Surgical Infections); Chula ch20 p715 |
+| [mdcu77-gen-b Q55](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-b-mcq/exam.md) | management | Abrasion after a motorcycle fall with the last tetanus toxoid 2 years ago: management | BR 01 (Surgical Infections); Chula ch20 p715 |
+| [mdcu76-gen-a Q46](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-a-mcq/exam.md) | management | Tetanus immunoglobulin for unvaccinated patients by wound type (glass penetrating wound vs abrasion) | BR 01 (Surgical Infections); Chula ch20 p715 |
+| [mdcu75-gen-c Q19](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu75-gen-c-mcq/exam.md) | management | Tetanus immunoglobulin: which patient needs it (repeat theme of Q18) | BR 01 (Surgical Infections); Chula ch20 p715 |
+| [mdcu75-gen-c Q18](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu75-gen-c-mcq/exam.md) | management | Tetanus immunoglobulin: which patient needs it (pregnancy check-up, unconscious with unknown history, bite with recent toxoid, abrasion, clean excision) | BR 01 (Surgical Infections); Chula ch20 p715 |
+| [mdcu73-gen-c Q67](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu73-gen-c-mcq/exam.md) | management | Tetanus immunoglobulin: which patient needs it by wound type and time since last toxoid | BR 01 (Surgical Infections); Chula ch20 p715 |
+| [mdcu72-gen-d Q90](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-d-mcq/exam.md) | management | Deep 3 cm laceration with the last tetanus toxoid 2 years ago: role of tetanus toxoid now (no choices recalled) | BR 01 (Surgical Infections); Chula ch20 p715 |
+| [mdcu72-gen-c Q14](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-c-mcq/exam.md) | management | Clean kitchen-knife cut with the last tetanus toxoid 5 years ago: what tetanus prophylaxis is needed | BR 01 (Surgical Infections); Chula ch20 p715 |
+| [mdcu70-gen-2 Q99](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-2-mcq/exam.md) | management | Tetanus immunoglobulin: which patient needs it, by wound type and years since the last toxoid dose | BR 01 (Surgical Infections); Chula ch20 p715 |
+| [mdcu69-gen-1 Q4](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu69-gen-1-mcq/exam.md) | management | Tetanus prophylaxis by wound type and years since the last dose: which patient needs a full 3-dose toxoid course | BR 01 (Surgical Infections); Chula ch20 p715 |
 
 ### Prophylaxis by operation: cefazolin for clean and clean-contaminated cases · 8
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-a Q401](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-a-mcq/exam.md) | management | Open hernia repair with mesh: appropriate antibiotic prophylaxis (none, which drug, timing) | BR 01 (Surgical Infections); Chula ch5 p227-229 |
-| [mdcu77-gen-a Q39](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-a-mcq/exam.md) | management | Matching operations to prophylactic antibiotics (hernioplasty, lipoma, laparoscopic cholecystectomy, colonoscopy): which pairing is appropriate | BR 01 (Surgical Infections); Chula ch5 p227-229 |
-| [mdcu76-gen-a Q20](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-a-mcq/exam.md) | basic-science | What counts as prophylactic antibiotics vs treatment (appendicitis antibiotics, vancomycin before mesh repair, cefazolin before arthroplasty) | BR 01 (Surgical Infections); Chula ch5 p227-229 |
-| [mdcu73-gen-c Q61](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu73-gen-c-mcq/exam.md) | management | Matching prophylactic antibiotics to procedures (BCT, lipoma excision, colonoscopy, herniorrhaphy, hepatectomy): which pairing is right | BR 01 (Surgical Infections); Chula ch5 p227-229 |
-| [mdcu72-gen-a Q22](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-a-mcq/exam.md) | management | Matching operations to prophylactic antibiotics (mastectomy, appendectomy, sigmoid colectomy, necrotising fasciitis, AAA): which pairing is right | BR 01 (Surgical Infections); Chula ch5 p227-229 |
-| [mdcu70-gen-a Q88](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-a-mcq/exam.md) | basic-science | Which operation has a higher SSI rate when prophylaxis is omitted (cholecystectomy, appendectomy, lipoma excision, thyroidectomy, vein stripping) | BR 01 (Surgical Infections); Chula ch5 p223-229 |
-| [mdcu70-gen-2 Q100](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-2-mcq/exam.md) | management | Matching operations to the right prophylactic antibiotic (open-ended, written answer) | BR 01 (Surgical Infections); Chula ch5 p227-229 |
-| [mdcu70-gen-2 Q98](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-2-mcq/exam.md) | management | Which operation does not need prophylactic antibiotics (open-ended, written answer) | BR 01 (Surgical Infections); Chula ch5 p227-229 |
+| [mdcu78-gen-a Q401](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-a-mcq/exam.md) | management | Open hernia repair with mesh: appropriate antibiotic prophylaxis (none, which drug, timing) | BR 01 (Surgical Infections); Chula ch5 p227-229 |
+| [mdcu77-gen-a Q39](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-a-mcq/exam.md) | management | Matching operations to prophylactic antibiotics (hernioplasty, lipoma, laparoscopic cholecystectomy, colonoscopy): which pairing is appropriate | BR 01 (Surgical Infections); Chula ch5 p227-229 |
+| [mdcu76-gen-a Q20](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-a-mcq/exam.md) | basic-science | What counts as prophylactic antibiotics vs treatment (appendicitis antibiotics, vancomycin before mesh repair, cefazolin before arthroplasty) | BR 01 (Surgical Infections); Chula ch5 p227-229 |
+| [mdcu73-gen-c Q61](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu73-gen-c-mcq/exam.md) | management | Matching prophylactic antibiotics to procedures (BCT, lipoma excision, colonoscopy, herniorrhaphy, hepatectomy): which pairing is right | BR 01 (Surgical Infections); Chula ch5 p227-229 |
+| [mdcu72-gen-a Q22](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-a-mcq/exam.md) | management | Matching operations to prophylactic antibiotics (mastectomy, appendectomy, sigmoid colectomy, necrotising fasciitis, AAA): which pairing is right | BR 01 (Surgical Infections); Chula ch5 p227-229 |
+| [mdcu70-gen-a Q88](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-a-mcq/exam.md) | basic-science | Which operation has a higher SSI rate when prophylaxis is omitted (cholecystectomy, appendectomy, lipoma excision, thyroidectomy, vein stripping) | BR 01 (Surgical Infections); Chula ch5 p223-229 |
+| [mdcu70-gen-2 Q100](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-2-mcq/exam.md) | management | Matching operations to the right prophylactic antibiotic (open-ended, written answer) | BR 01 (Surgical Infections); Chula ch5 p227-229 |
+| [mdcu70-gen-2 Q98](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-2-mcq/exam.md) | management | Which operation does not need prophylactic antibiotics (open-ended, written answer) | BR 01 (Surgical Infections); Chula ch5 p227-229 |
 
 ### Catheter-related bloodstream infection: coagulase-negative staph and line removal · 6
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu77-gen-c Q76](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-c-mcq/exam.md) | diagnosis | Fever of 39 C with a PICC for 6 days, catheter out 2 days ago and a painless wound: most likely source (no choices recalled) | BR 01 (Surgical Infections); lecture notes |
-| [mdcu77-gen-b Q33](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-b-mcq/exam.md) | management | New fever on day 7 in the ICU after septic shock with a central line since day 1: what to do first (stem cut off) | BR 01 (Surgical Infections); lecture notes |
-| [mdcu76-gen-d Q50](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-d-mcq/exam.md) | diagnosis | Catheter-related bloodstream infection: most common organism group | BR 01 (Surgical Infections); lecture notes |
-| [mdcu75-gen-c Q5](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu75-gen-c-mcq/exam.md) | diagnosis | Fever after a central catheter has been in place for 3 weeks (only one choice recalled) | BR 01 (Surgical Infections); lecture notes |
-| [mdcu72-gen-a Q3](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-a-mcq/exam.md) | diagnosis | Spiking fever on day 6 of preoperative TPN through a central line before a Whipple operation: most likely organism of the catheter infection | BR 01 (Surgical Infections); lecture notes |
-| [mdcu69-gen-1 Q3](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu69-gen-1-mcq/exam.md) | diagnosis | Fever on TPN through a central line in a pre-Whipple patient: most likely organism of a catheter-related bloodstream infection | BR 01 (Surgical Infections); lecture notes |
+| [mdcu77-gen-c Q76](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-c-mcq/exam.md) | diagnosis | Fever of 39 C with a PICC for 6 days, catheter out 2 days ago and a painless wound: most likely source (no choices recalled) | BR 01 (Surgical Infections); lecture notes |
+| [mdcu77-gen-b Q33](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-b-mcq/exam.md) | management | New fever on day 7 in the ICU after septic shock with a central line since day 1: what to do first (stem cut off) | BR 01 (Surgical Infections); lecture notes |
+| [mdcu76-gen-d Q50](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-d-mcq/exam.md) | diagnosis | Catheter-related bloodstream infection: most common organism group | BR 01 (Surgical Infections); lecture notes |
+| [mdcu75-gen-c Q5](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu75-gen-c-mcq/exam.md) | diagnosis | Fever after a central catheter has been in place for 3 weeks (only one choice recalled) | BR 01 (Surgical Infections); lecture notes |
+| [mdcu72-gen-a Q3](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-a-mcq/exam.md) | diagnosis | Spiking fever on day 6 of preoperative TPN through a central line before a Whipple operation: most likely organism of the catheter infection | BR 01 (Surgical Infections); lecture notes |
+| [mdcu69-gen-1 Q3](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu69-gen-1-mcq/exam.md) | diagnosis | Fever on TPN through a central line in a pre-Whipple patient: most likely organism of a catheter-related bloodstream infection | BR 01 (Surgical Infections); lecture notes |
 
 ### Hand hygiene and infection control · 5
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu77-gen-d Q12](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-d-mcq/exam.md) | basic-science | Agent for the surgical hand scrub before entering the operative field | BR 01 (Surgical Infections); Chula ch5 p229-231 |
-| [mdcu77-gen-c Q4](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-c-mcq/exam.md) | basic-science | Main measure to prevent hospital-acquired infection | BR 01 (Surgical Infections); Chula ch5 p229-231 |
-| [mdcu76-gen-a Q75](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-a-mcq/exam.md) | basic-science | Correct hand-hygiene and glove sequence between patients | BR 01 (Surgical Infections); Chula ch5 p229-231 |
-| [mdcu73-gen-c Q64](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu73-gen-c-mcq/exam.md) | basic-science | Main measure to prevent transmission between doctor and patient | BR 01 (Surgical Infections); Chula ch5 p229-231 |
-| [mdcu72-gen-a Q73](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-a-mcq/exam.md) | basic-science | Most important measure to prevent infection in health-care workers (hand hygiene, PPE, prophylactic antibiotics) | BR 01 (Surgical Infections); Chula ch5 p229-231 |
+| [mdcu77-gen-d Q12](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-d-mcq/exam.md) | basic-science | Agent for the surgical hand scrub before entering the operative field | BR 01 (Surgical Infections); Chula ch5 p229-231 |
+| [mdcu77-gen-c Q4](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-c-mcq/exam.md) | basic-science | Main measure to prevent hospital-acquired infection | BR 01 (Surgical Infections); Chula ch5 p229-231 |
+| [mdcu76-gen-a Q75](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-a-mcq/exam.md) | basic-science | Correct hand-hygiene and glove sequence between patients | BR 01 (Surgical Infections); Chula ch5 p229-231 |
+| [mdcu73-gen-c Q64](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu73-gen-c-mcq/exam.md) | basic-science | Main measure to prevent transmission between doctor and patient | BR 01 (Surgical Infections); Chula ch5 p229-231 |
+| [mdcu72-gen-a Q73](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-a-mcq/exam.md) | basic-science | Most important measure to prevent infection in health-care workers (hand hygiene, PPE, prophylactic antibiotics) | BR 01 (Surgical Infections); Chula ch5 p229-231 |
 
 ### ★ Preventing SSI: technique, irrigation, delayed closure · 5
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [★ mdcu79-gen-d Q601](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu79-gen-d-mcq/exam.md) | basic-science | Which measure is least likely to prevent surgical site infection: skin cleaning outward, body temperature above 36, avoiding hypoglycaemia and hypokalaemia, prophylactic antibiotics, scrub technique | BR 01 (Surgical Infections); Chula ch5 |
-| [mdcu78-gen-c Q403](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-c-mcq/exam.md) | management | Which intraoperative measure lowers SSI most (saline irrigation vs chlorhexidine wiping of the wound) | BR 01 (Surgical Infections); Chula ch5 |
-| [mdcu78-gen-c Q401](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-c-mcq/exam.md) | management | Ruptured appendicitis: the most important measure to reduce superficial SSI (delayed closure with wet dressing vs prolonged antibiotics and others) | BR 01 (Surgical Infections); Chula ch5 p223-224 |
-| [mdcu77-gen-c Q3](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-c-mcq/exam.md) | management | Skin closure after appendectomy for gangrenous (not ruptured) appendicitis with reactive fluid: primary, secondary or delayed primary closure | BR 01 (Surgical Infections; Wound Healing); Chula ch5 p223-224 |
-| [mdcu76-gen-c Q55](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-c-mcq/exam.md) | basic-science | Best option for preventing surgical site infection (technology vs technique) | BR 01 (Surgical Infections); Chula ch5 |
+| [★ mdcu79-gen-d Q601](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu79-gen-d-mcq/exam.md) | basic-science | Which measure is least likely to prevent surgical site infection: skin cleaning outward, body temperature above 36, avoiding hypoglycaemia and hypokalaemia, prophylactic antibiotics, scrub technique | BR 01 (Surgical Infections); Chula ch5 |
+| [mdcu78-gen-c Q403](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-c-mcq/exam.md) | management | Which intraoperative measure lowers SSI most (saline irrigation vs chlorhexidine wiping of the wound) | BR 01 (Surgical Infections); Chula ch5 |
+| [mdcu78-gen-c Q401](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-c-mcq/exam.md) | management | Ruptured appendicitis: the most important measure to reduce superficial SSI (delayed closure with wet dressing vs prolonged antibiotics and others) | BR 01 (Surgical Infections); Chula ch5 p223-224 |
+| [mdcu77-gen-c Q3](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-c-mcq/exam.md) | management | Skin closure after appendectomy for gangrenous (not ruptured) appendicitis with reactive fluid: primary, secondary or delayed primary closure | BR 01 (Surgical Infections; Wound Healing); Chula ch5 p223-224 |
+| [mdcu76-gen-c Q55](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-c-mcq/exam.md) | basic-science | Best option for preventing surgical site infection (technology vs technique) | BR 01 (Surgical Infections); Chula ch5 |
 
 ### ★ Wound infection: open the wound and drain · 5
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [★ mdcu79-gen-d Q402](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu79-gen-d-mcq/exam.md) | management | Red skin and purulent discharge after hernia repair with mesh: next step among IV antibiotic, wound exploration with drainage, and mesh removal | BR 01 (Surgical Infections); Chula ch5 p219-223 |
-| [mdcu78-gen-d Q405](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-d-mcq/exam.md) | management | Wound that looks infected with serous discharge: what to do (stem cut off, repeat of an old paper) | BR 01 (Surgical Infections); Chula ch5 p219-223 |
-| [mdcu78-gen-c Q402](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-c-mcq/exam.md) | complication | Diabetic patient with serous discharge from a wound after surgery: the complication most at risk (stem cut off) | BR 01 (Surgical Infections; Wound Healing); Chula ch5 |
-| [mdcu76-gen-c Q56](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-c-mcq/exam.md) | management | Fever with a red swollen wound after surgery: ointment and dressing vs IV antibiotics vs opening the wound | BR 01 (Surgical Infections); Chula ch5 p219-223 |
-| [mdcu70-gen-2 Q97](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-2-mcq/exam.md) | management | Wound infection with purulent partial dehiscence 1 week after mesh inguinal hernia repair: how far to treat (dressings, IV antibiotics, open drainage, mesh removal) | BR 01 (Surgical Infections); Chula ch14 p552-553; ch5 |
+| [★ mdcu79-gen-d Q402](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu79-gen-d-mcq/exam.md) | management | Red skin and purulent discharge after hernia repair with mesh: next step among IV antibiotic, wound exploration with drainage, and mesh removal | BR 01 (Surgical Infections); Chula ch5 p219-223 |
+| [mdcu78-gen-d Q405](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-d-mcq/exam.md) | management | Wound that looks infected with serous discharge: what to do (stem cut off, repeat of an old paper) | BR 01 (Surgical Infections); Chula ch5 p219-223 |
+| [mdcu78-gen-c Q402](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-c-mcq/exam.md) | complication | Diabetic patient with serous discharge from a wound after surgery: the complication most at risk (stem cut off) | BR 01 (Surgical Infections; Wound Healing); Chula ch5 |
+| [mdcu76-gen-c Q56](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-c-mcq/exam.md) | management | Fever with a red swollen wound after surgery: ointment and dressing vs IV antibiotics vs opening the wound | BR 01 (Surgical Infections); Chula ch5 p219-223 |
+| [mdcu70-gen-2 Q97](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-2-mcq/exam.md) | management | Wound infection with purulent partial dehiscence 1 week after mesh inguinal hernia repair: how far to treat (dressings, IV antibiotics, open drainage, mesh removal) | BR 01 (Surgical Infections); Chula ch14 p552-553; ch5 |
 
 ### ★ Antibiotic prophylaxis: timing 30-60 min before incision, single dose · 3
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [★ mdcu79-gen-d Q102](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu79-gen-d-mcq/exam.md) | management | Antibiotic prophylaxis for open mesh hernia repair: drug, route and timing | BR 01 (Surgical Infections); Chula ch5 p227-229 |
-| [mdcu74-gen-c Q8](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu74-gen-c-mcq/exam.md) | management | Timing of prophylactic antibiotic before elective laparoscopic cholecystectomy | BR 01 (Surgical Infections); Chula ch5 p227-229 |
-| [mdcu69-gen-1 Q1](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu69-gen-1-mcq/exam.md) | management | Surgical antimicrobial prophylaxis: which statement is right on timing before incision, spectrum, redosing interval and when to stop after surgery | BR 01 (Surgical Infections); Chula ch5 p227-229 |
+| [★ mdcu79-gen-d Q102](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu79-gen-d-mcq/exam.md) | management | Antibiotic prophylaxis for open mesh hernia repair: drug, route and timing | BR 01 (Surgical Infections); Chula ch5 p227-229 |
+| [mdcu74-gen-c Q8](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu74-gen-c-mcq/exam.md) | management | Timing of prophylactic antibiotic before elective laparoscopic cholecystectomy | BR 01 (Surgical Infections); Chula ch5 p227-229 |
+| [mdcu69-gen-1 Q1](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu69-gen-1-mcq/exam.md) | management | Surgical antimicrobial prophylaxis: which statement is right on timing before incision, spectrum, redosing interval and when to stop after surgery | BR 01 (Surgical Infections); Chula ch5 p227-229 |
 
 ### SSI risk factors (shaving, hypothermia, carriage, hyperglycaemia) · 3
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu72-gen-c Q98](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-c-mcq/exam.md) | basic-science | SSI risk in modified radical mastectomy: which factor is least likely to contribute (glove perforation, recent biopsy, no laminar flow, shaving the night before, long operation) | BR 01 (Surgical Infections); Chula ch5 p224-226 |
-| [mdcu70-gen-a Q90](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-a-mcq/exam.md) | basic-science | SSI risk factors: which listed factor is not associated (hypothermia, S. aureus carriage, hyperglycaemia, positive-pressure theatre air, razor shaving) | BR 01 (Surgical Infections); Chula ch5 p224-226 |
-| [mdcu69-gen-1 Q2](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu69-gen-1-mcq/exam.md) | basic-science | Risk factors for surgical site infection: pick the one that does not raise SSI risk (hypothermia, S. aureus carriage, theatre air flow, hair shaving) | BR 01 (Surgical Infections); Chula ch5 p224-226 |
+| [mdcu72-gen-c Q98](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-c-mcq/exam.md) | basic-science | SSI risk in modified radical mastectomy: which factor is least likely to contribute (glove perforation, recent biopsy, no laminar flow, shaving the night before, long operation) | BR 01 (Surgical Infections); Chula ch5 p224-226 |
+| [mdcu70-gen-a Q90](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-a-mcq/exam.md) | basic-science | SSI risk factors: which listed factor is not associated (hypothermia, S. aureus carriage, hyperglycaemia, positive-pressure theatre air, razor shaving) | BR 01 (Surgical Infections); Chula ch5 p224-226 |
+| [mdcu69-gen-1 Q2](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu69-gen-1-mcq/exam.md) | basic-science | Risk factors for surgical site infection: pick the one that does not raise SSI risk (hypothermia, S. aureus carriage, theatre air flow, hair shaving) | BR 01 (Surgical Infections); Chula ch5 p224-226 |
 
 ### PPE by situation · 2
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-c Q605](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-c-mcq/exam.md) | management | PPE for passing an NG tube in massive upper GI bleeding: which combination (face shield, apron, gloves, masks) | BR 01 (Surgical Infections); lecture notes |
-| [mdcu77-gen-d Q17](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-d-mcq/exam.md) | management | PPE for caring for a patient with nosocomial pneumonia who is COVID-negative (no lettered choices) | BR 01 (Surgical Infections); lecture notes |
+| [mdcu78-gen-c Q605](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-c-mcq/exam.md) | management | PPE for passing an NG tube in massive upper GI bleeding: which combination (face shield, apron, gloves, masks) | BR 01 (Surgical Infections); lecture notes |
+| [mdcu77-gen-d Q17](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-d-mcq/exam.md) | management | PPE for caring for a patient with nosocomial pneumonia who is COVID-negative (no lettered choices) | BR 01 (Surgical Infections); lecture notes |
 
 ### SIRS, sepsis and septic shock definitions · 2
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu72-gen-c Q3](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-c-mcq/exam.md) | diagnosis | Fever, tachycardia and tachypnoea with no infection source found: SIRS vs sepsis vs septic shock vs fever of unknown cause | BR 01 (Surgical Infections; Shock); Chula ch1 p77 |
-| [mdcu70-gen-1 Q41](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-1-mcq/exam.md) | diagnosis | Confused, febrile, hypotensive elderly man with catheter-associated UTI after hernia repair: classifying UTI with SIRS, sepsis or septic shock | BR 01 (Surgical Infections; Shock); Chula ch1 p77 |
+| [mdcu72-gen-c Q3](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-c-mcq/exam.md) | diagnosis | Fever, tachycardia and tachypnoea with no infection source found: SIRS vs sepsis vs septic shock vs fever of unknown cause | BR 01 (Surgical Infections; Shock); Chula ch1 p77 |
+| [mdcu70-gen-1 Q41](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-1-mcq/exam.md) | diagnosis | Confused, febrile, hypotensive elderly man with catheter-associated UTI after hernia repair: classifying UTI with SIRS, sepsis or septic shock | BR 01 (Surgical Infections; Shock); Chula ch1 p77 |
 
 ### SSI organism: Staphylococcus aureus (gram-positive cocci) · 2
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu75-gen-c Q35](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu75-gen-c-mcq/exam.md) | diagnosis | Purulent discharge 5 days after lipoma excision: most likely organism group | BR 01 (Surgical Infections); Chula ch5 p219-223 |
-| [mdcu73-gen-c Q63](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu73-gen-c-mcq/exam.md) | diagnosis | Wound redness and swelling after mastectomy once the vacuum drain is removed: most common organism group | BR 01 (Surgical Infections); Chula ch5 p219-223 |
+| [mdcu75-gen-c Q35](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu75-gen-c-mcq/exam.md) | diagnosis | Purulent discharge 5 days after lipoma excision: most likely organism group | BR 01 (Surgical Infections); Chula ch5 p219-223 |
+| [mdcu73-gen-c Q63](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu73-gen-c-mcq/exam.md) | diagnosis | Wound redness and swelling after mastectomy once the vacuum drain is removed: most common organism group | BR 01 (Surgical Infections); Chula ch5 p219-223 |
 
 ### ★ Antibiotic-associated diarrhoea after surgery: C. difficile colitis · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [★ mdcu79-gen-c Q402](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu79-gen-c-mcq/exam.md) | management | Loose mucous bloody diarrhoea 3 days after hernia repair with cefazolin prophylaxis: next treatment among ORS, IV vancomycin, oral metronidazole, colectomy and loperamide | BR 01 (Surgical Infections); Chula ch5 p227-229 |
+| [★ mdcu79-gen-c Q402](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu79-gen-c-mcq/exam.md) | management | Loose mucous bloody diarrhoea 3 days after hernia repair with cefazolin prophylaxis: next treatment among ORS, IV vancomycin, oral metronidazole, colectomy and loperamide | BR 01 (Surgical Infections); Chula ch5 p227-229 |
 
 ### C. difficile colitis: toxin test · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu76-gen-d Q49](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-d-mcq/exam.md) | investigation | Suspected C. difficile colitis after a full antibiotic course: fastest diagnostic test | BR 01 (Surgical Infections); BR 24 |
+| [mdcu76-gen-d Q49](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-d-mcq/exam.md) | investigation | Suspected C. difficile colitis after a full antibiotic course: fastest diagnostic test | BR 01 (Surgical Infections); BR 24 |
 
 ### Hospital waste sorting by colour · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu76-gen-d Q2](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-d-mcq/exam.md) | other | Hospital waste sorting by bin colour (recycle, wet, general, hazardous) | BR 01 (Surgical Infections); lecture notes |
+| [mdcu76-gen-d Q2](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-d-mcq/exam.md) | other | Hospital waste sorting by bin colour (recycle, wet, general, hazardous) | BR 01 (Surgical Infections); lecture notes |
 
 ### Postoperative intra-abdominal collection: percutaneous drainage · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu72-gen-c Q15](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-c-mcq/exam.md) | management | Fever and RUQ pain 5 days after right hepatectomy with a 5 cm subdiaphragmatic collection: management of the collection | BR 01 (Surgical Infections); BR 31 |
+| [mdcu72-gen-c Q15](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-c-mcq/exam.md) | management | Fever and RUQ pain 5 days after right hepatectomy with a 5 cm subdiaphragmatic collection: management of the collection | BR 01 (Surgical Infections); BR 31 |
 
 ### Prophylaxis in penicillin allergy · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu76-gen-c Q30](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-c-mcq/exam.md) | management | Prophylactic antibiotic for a penicillin-allergic patient having mitral valve repair | BR 01 (Surgical Infections); Chula ch5 p227-229 |
+| [mdcu76-gen-c Q30](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-c-mcq/exam.md) | management | Prophylactic antibiotic for a penicillin-allergic patient having mitral valve repair | BR 01 (Surgical Infections); Chula ch5 p227-229 |
 
 ### Ruptured appendicitis: antibiotic regimen and duration · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu75-gen-c Q37](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu75-gen-c-mcq/exam.md) | management | Antibiotic regimen for ruptured appendicitis with pus: timing, generation and duration after surgery | BR 01 (Surgical Infections); BR 26; Chula ch5 |
+| [mdcu75-gen-c Q37](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu75-gen-c-mcq/exam.md) | management | Antibiotic regimen for ruptured appendicitis with pus: timing, generation and duration after surgery | BR 01 (Surgical Infections); BR 26; Chula ch5 |
 
 ### Wound classification: clean to dirty · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu77-gen-c Q2](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-c-mcq/exam.md) | basic-science | Wound class when small bowel content spills during resection of gangrenous bowel | BR 01 (Surgical Infections); Chula ch5 p223-224 |
+| [mdcu77-gen-c Q2](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-c-mcq/exam.md) | basic-science | Wound class when small bowel content spills during resection of gangrenous bowel | BR 01 (Surgical Infections); Chula ch5 p223-224 |
 
 ## hemostasis-transfusion
 
@@ -446,146 +446,146 @@ Most cited reading: BR 01 (Hemostasis, Transfusion); Chula ch3 part 2; BR 01 (He
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [★ mdcu79-gen-d Q232](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu79-gen-d-mcq/exam.md) | management | Haemophilia A patient going to surgery: give FFP or factor VIII before operating (two choices recalled) | BR 01 (Hemostasis); Chula ch3 p118-131 |
-| [★ mdcu79-gen-c Q201](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu79-gen-c-mcq/exam.md) | management | Haemophilia A patient injured in a road crash and needing surgery: what to give before the operation | BR 01 (Hemostasis); Chula ch3 p118-131 |
-| [mdcu78-gen-d Q101](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-d-mcq/exam.md) | diagnosis | Boy with joint bleeding and affected maternal uncle and male cousin: which factor is deficient | BR 01 (Hemostasis); Chula ch3 p118-131 |
-| [mdcu78-gen-a Q101](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-a-mcq/exam.md) | management | Haemophilia A with a swollen joint: cryoprecipitate, FFP, factor VIII concentrate or platelets, with which supportive care | BR 01 (Hemostasis, Transfusion); Chula ch3 |
-| [mdcu77-gen-b Q54](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-b-mcq/exam.md) | management | Haemophilia B patient with a knife cut needing sutures: which product to give before suturing (no answer in the key) | BR 01 (Hemostasis, Transfusion); Chula ch3 |
-| [mdcu76-gen-d Q6](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-d-mcq/exam.md) | management | Haemarthrosis in a footballer with haemophilia A: least useful product (FFP, cryoprecipitate, factor IX, platelets, desmopressin) | BR 01 (Hemostasis, Transfusion); Chula ch3 |
-| [mdcu75-gen-c Q23](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu75-gen-c-mcq/exam.md) | management | Haemophilia A with a rectus sheath haematoma: conservative care vs factor replacement vs evacuation, and which product | BR 01 (Hemostasis, Transfusion); Chula ch3 |
-| [mdcu72-gen-c Q45](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-c-mcq/exam.md) | management | Haemophilia patient after ORIF of a femoral fracture: which blood component is needed next | BR 01 (Hemostasis, Transfusion); Chula ch3 |
-| [mdcu70-gen-a Q74](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-a-mcq/exam.md) | management | Haemophilic man with an expanding thigh haematoma after a blow: which step is appropriate (labs, drainage, transfusion, factor concentrate vs cryoprecipitate, mobilisation) | BR 01 (Hemostasis, Transfusion); Chula ch3 |
+| [★ mdcu79-gen-d Q232](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu79-gen-d-mcq/exam.md) | management | Haemophilia A patient going to surgery: give FFP or factor VIII before operating (two choices recalled) | BR 01 (Hemostasis); Chula ch3 p118-131 |
+| [★ mdcu79-gen-c Q201](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu79-gen-c-mcq/exam.md) | management | Haemophilia A patient injured in a road crash and needing surgery: what to give before the operation | BR 01 (Hemostasis); Chula ch3 p118-131 |
+| [mdcu78-gen-d Q101](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-d-mcq/exam.md) | diagnosis | Boy with joint bleeding and affected maternal uncle and male cousin: which factor is deficient | BR 01 (Hemostasis); Chula ch3 p118-131 |
+| [mdcu78-gen-a Q101](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-a-mcq/exam.md) | management | Haemophilia A with a swollen joint: cryoprecipitate, FFP, factor VIII concentrate or platelets, with which supportive care | BR 01 (Hemostasis, Transfusion); Chula ch3 |
+| [mdcu77-gen-b Q54](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-b-mcq/exam.md) | management | Haemophilia B patient with a knife cut needing sutures: which product to give before suturing (no answer in the key) | BR 01 (Hemostasis, Transfusion); Chula ch3 |
+| [mdcu76-gen-d Q6](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-d-mcq/exam.md) | management | Haemarthrosis in a footballer with haemophilia A: least useful product (FFP, cryoprecipitate, factor IX, platelets, desmopressin) | BR 01 (Hemostasis, Transfusion); Chula ch3 |
+| [mdcu75-gen-c Q23](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu75-gen-c-mcq/exam.md) | management | Haemophilia A with a rectus sheath haematoma: conservative care vs factor replacement vs evacuation, and which product | BR 01 (Hemostasis, Transfusion); Chula ch3 |
+| [mdcu72-gen-c Q45](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-c-mcq/exam.md) | management | Haemophilia patient after ORIF of a femoral fracture: which blood component is needed next | BR 01 (Hemostasis, Transfusion); Chula ch3 |
+| [mdcu70-gen-a Q74](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-a-mcq/exam.md) | management | Haemophilic man with an expanding thigh haematoma after a blow: which step is appropriate (labs, drainage, transfusion, factor concentrate vs cryoprecipitate, mobilisation) | BR 01 (Hemostasis, Transfusion); Chula ch3 |
 
 ### ★ Acute haemolytic transfusion reaction: stop and notify the blood bank · 7
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [★ mdcu79-gen-d Q202](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu79-gen-d-mcq/exam.md) | diagnosis | Oozing, dark (coke-coloured) urine, fever and hypotension 30 minutes into a transfusion with normal lung and heart: which transfusion reaction | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
-| [mdcu77-gen-c Q47](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-c-mcq/exam.md) | complication | Oozing, fever and hypotension 5 minutes into a transfusion during liver transplantation: what to do (only one choice recalled) | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
-| [mdcu77-gen-a Q7](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-a-mcq/exam.md) | complication | Fever and chills during transfusion: which step should not be done (slowing the rate, crystalloid, steroid, notifying the blood bank, preparing for anaphylaxis) | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
-| [mdcu76-gen-c Q21](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-c-mcq/exam.md) | complication | Flank pain and dark brown urine 2 hours after transfusion: most common cause | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
-| [mdcu73-gen-c Q28](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu73-gen-c-mcq/exam.md) | complication | Fever, chills and tachycardia during transfusion: which step is not appropriate (slowing the rate, diuretic, oxygen, saline, notifying the blood bank) | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
-| [mdcu72-gen-a Q20](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-a-mcq/exam.md) | complication | Fever, flank pain, brown urine and oliguria after a red cell unit following hip arthroplasty: immediate management of a suspected haemolytic reaction | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
-| [mdcu70-gen-a Q75](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-a-mcq/exam.md) | complication | Fever, flank pain and low brown urine soon after red cell transfusion: immediate management | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
+| [★ mdcu79-gen-d Q202](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu79-gen-d-mcq/exam.md) | diagnosis | Oozing, dark (coke-coloured) urine, fever and hypotension 30 minutes into a transfusion with normal lung and heart: which transfusion reaction | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
+| [mdcu77-gen-c Q47](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-c-mcq/exam.md) | complication | Oozing, fever and hypotension 5 minutes into a transfusion during liver transplantation: what to do (only one choice recalled) | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
+| [mdcu77-gen-a Q7](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-a-mcq/exam.md) | complication | Fever and chills during transfusion: which step should not be done (slowing the rate, crystalloid, steroid, notifying the blood bank, preparing for anaphylaxis) | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
+| [mdcu76-gen-c Q21](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-c-mcq/exam.md) | complication | Flank pain and dark brown urine 2 hours after transfusion: most common cause | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
+| [mdcu73-gen-c Q28](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu73-gen-c-mcq/exam.md) | complication | Fever, chills and tachycardia during transfusion: which step is not appropriate (slowing the rate, diuretic, oxygen, saline, notifying the blood bank) | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
+| [mdcu72-gen-a Q20](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-a-mcq/exam.md) | complication | Fever, flank pain, brown urine and oliguria after a red cell unit following hip arthroplasty: immediate management of a suspected haemolytic reaction | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
+| [mdcu70-gen-a Q75](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-a-mcq/exam.md) | complication | Fever, flank pain and low brown urine soon after red cell transfusion: immediate management | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
 
 ### ★ Coagulation tests: PT, aPTT, heparin monitoring, warfarin factors · 6
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [★ mdcu79-gen-d Q201](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu79-gen-d-mcq/exam.md) | basic-science | Normal aPTT with abnormal PT: which part of the coagulation pathway is defective | BR 01 (Hemostasis); Chula ch3 p118-131 |
-| [mdcu78-gen-c Q103](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-c-mcq/exam.md) | investigation | Test to monitor heparin (aPTT vs PT) | BR 01 (Hemostasis); Chula ch3 |
-| [mdcu78-gen-c Q102](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-c-mcq/exam.md) | basic-science | Clotting factors affected by warfarin | BR 01 (Hemostasis); Chula ch3 p118-131 |
-| [mdcu78-gen-a Q102](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-a-mcq/exam.md) | basic-science | Prolonged aPTT with normal PT and platelets: which pathway and factors are abnormal | BR 01 (Hemostasis); Chula ch3 p118-131 |
-| [mdcu77-gen-d Q14](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-d-mcq/exam.md) | investigation | Test to monitor intravenous unfractionated heparin | BR 01 (Hemostasis); Chula ch3; BR 12 |
-| [mdcu70-gen-1 Q39](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-1-mcq/exam.md) | basic-science | Causes of a prolonged prothrombin time: which condition does not prolong PT (vitamin K deficiency, liver disease, warfarin, DIC, raised fibrinogen) | BR 01 (Hemostasis); Chula ch3 p118-131 |
+| [★ mdcu79-gen-d Q201](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu79-gen-d-mcq/exam.md) | basic-science | Normal aPTT with abnormal PT: which part of the coagulation pathway is defective | BR 01 (Hemostasis); Chula ch3 p118-131 |
+| [mdcu78-gen-c Q103](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-c-mcq/exam.md) | investigation | Test to monitor heparin (aPTT vs PT) | BR 01 (Hemostasis); Chula ch3 |
+| [mdcu78-gen-c Q102](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-c-mcq/exam.md) | basic-science | Clotting factors affected by warfarin | BR 01 (Hemostasis); Chula ch3 p118-131 |
+| [mdcu78-gen-a Q102](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-a-mcq/exam.md) | basic-science | Prolonged aPTT with normal PT and platelets: which pathway and factors are abnormal | BR 01 (Hemostasis); Chula ch3 p118-131 |
+| [mdcu77-gen-d Q14](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-d-mcq/exam.md) | investigation | Test to monitor intravenous unfractionated heparin | BR 01 (Hemostasis); Chula ch3; BR 12 |
+| [mdcu70-gen-1 Q39](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-1-mcq/exam.md) | basic-science | Causes of a prolonged prothrombin time: which condition does not prolong PT (vitamin K deficiency, liver disease, warfarin, DIC, raised fibrinogen) | BR 01 (Hemostasis); Chula ch3 p118-131 |
 
 ### ★ Steps of haemostasis: vasoconstriction, platelet plug, coagulation · 5
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [★ mdcu79-gen-c Q203](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu79-gen-c-mcq/exam.md) | basic-science | Put four events in order: vasoconstriction, coagulation, fibrin formation and platelet aggregation | BR 01 (Hemostasis); Chula ch3 p110-118 |
-| [mdcu77-gen-c Q12](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-c-mcq/exam.md) | basic-science | First event in haemostasis (only one choice recalled) | BR 01 (Hemostasis); Chula ch3 p110-118 |
-| [mdcu76-gen-a Q45](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-a-mcq/exam.md) | basic-science | Correct order of the steps of haemostasis (only one choice recalled) | BR 01 (Hemostasis); Chula ch3 p110-118 |
-| [mdcu75-gen-d Q4](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu75-gen-d-mcq/exam.md) | basic-science | Ordering the steps of haemostasis (vasoconstriction, platelet aggregation, coagulation cascade, fibrin formation) | BR 01 (Hemostasis); Chula ch3 p110-118 |
-| [mdcu73-gen-c Q27](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu73-gen-c-mcq/exam.md) | basic-science | Order of the steps of haemostasis (vasoconstriction, platelet plug, coagulation) | BR 01 (Hemostasis); Chula ch3 p110-118 |
+| [★ mdcu79-gen-c Q203](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu79-gen-c-mcq/exam.md) | basic-science | Put four events in order: vasoconstriction, coagulation, fibrin formation and platelet aggregation | BR 01 (Hemostasis); Chula ch3 p110-118 |
+| [mdcu77-gen-c Q12](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-c-mcq/exam.md) | basic-science | First event in haemostasis (only one choice recalled) | BR 01 (Hemostasis); Chula ch3 p110-118 |
+| [mdcu76-gen-a Q45](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-a-mcq/exam.md) | basic-science | Correct order of the steps of haemostasis (only one choice recalled) | BR 01 (Hemostasis); Chula ch3 p110-118 |
+| [mdcu75-gen-d Q4](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu75-gen-d-mcq/exam.md) | basic-science | Ordering the steps of haemostasis (vasoconstriction, platelet aggregation, coagulation cascade, fibrin formation) | BR 01 (Hemostasis); Chula ch3 p110-118 |
+| [mdcu73-gen-c Q27](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu73-gen-c-mcq/exam.md) | basic-science | Order of the steps of haemostasis (vasoconstriction, platelet plug, coagulation) | BR 01 (Hemostasis); Chula ch3 p110-118 |
 
 ### ★ Massive transfusion: ratios, citrate, hypocalcaemia, hyperkalaemia · 4
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [★ mdcu79-gen-c Q202](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu79-gen-c-mcq/exam.md) | complication | Abnormal oozing from the incision after hepatectomy with red cell transfusion: cause among dilutional coagulopathy, transfusion mismatch and anaemia | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
-| [mdcu77-gen-d Q15](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-d-mcq/exam.md) | complication | Massive transfusion for hypovolaemic shock after a crash: which complication is least likely (air embolism, hyperkalaemia, hypothermia, hypercalcaemia, dilution) | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
-| [mdcu74-gen-c Q20](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu74-gen-c-mcq/exam.md) | complication | Metabolic complications of massive transfusion (potassium and calcium changes): which is not one | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
-| [mdcu69-gen-1 Q67](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu69-gen-1-mcq/exam.md) | management | Massive transfusion for acute blood loss: correct ratios of platelets and FFP to red cells, crystalloid use and whole blood | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
+| [★ mdcu79-gen-c Q202](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu79-gen-c-mcq/exam.md) | complication | Abnormal oozing from the incision after hepatectomy with red cell transfusion: cause among dilutional coagulopathy, transfusion mismatch and anaemia | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
+| [mdcu77-gen-d Q15](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-d-mcq/exam.md) | complication | Massive transfusion for hypovolaemic shock after a crash: which complication is least likely (air embolism, hyperkalaemia, hypothermia, hypercalcaemia, dilution) | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
+| [mdcu74-gen-c Q20](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu74-gen-c-mcq/exam.md) | complication | Metabolic complications of massive transfusion (potassium and calcium changes): which is not one | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
+| [mdcu69-gen-1 Q67](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu69-gen-1-mcq/exam.md) | management | Massive transfusion for acute blood loss: correct ratios of platelets and FFP to red cells, crystalloid use and whole blood | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
 
 ### Platelet adhesion and aggregation: vWF and GP IIb/IIIa · 4
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu77-gen-d Q16](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-d-mcq/exam.md) | basic-science | Molecule used for platelet adhesion (vWF vs GP IIb/IIIa) | BR 01 (Hemostasis); Chula ch3 p110-118 |
-| [mdcu77-gen-b Q65](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-b-mcq/exam.md) | basic-science | Factor important for platelet plug formation (vWF, plasmin, fibrin, prothrombin) | BR 01 (Hemostasis); Chula ch3 p110-118 |
-| [mdcu77-gen-a Q28](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-a-mcq/exam.md) | basic-science | Function of von Willebrand factor (platelet adhesion, aggregation, factor carrier, factor activation) | BR 01 (Hemostasis); Chula ch3 p110-118 |
-| [mdcu72-gen-d Q36](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-d-mcq/exam.md) | basic-science | Platelet function and primary haemostasis (thromboxane A2, GP IIb/IIIa aggregation, vWF adhesion, platelet count vs function): which statement is wrong | BR 01 (Hemostasis); Chula ch3 p110-118 |
+| [mdcu77-gen-d Q16](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-d-mcq/exam.md) | basic-science | Molecule used for platelet adhesion (vWF vs GP IIb/IIIa) | BR 01 (Hemostasis); Chula ch3 p110-118 |
+| [mdcu77-gen-b Q65](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-b-mcq/exam.md) | basic-science | Factor important for platelet plug formation (vWF, plasmin, fibrin, prothrombin) | BR 01 (Hemostasis); Chula ch3 p110-118 |
+| [mdcu77-gen-a Q28](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-a-mcq/exam.md) | basic-science | Function of von Willebrand factor (platelet adhesion, aggregation, factor carrier, factor activation) | BR 01 (Hemostasis); Chula ch3 p110-118 |
+| [mdcu72-gen-d Q36](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-d-mcq/exam.md) | basic-science | Platelet function and primary haemostasis (thromboxane A2, GP IIb/IIIa aggregation, vWF adhesion, platelet count vs function): which statement is wrong | BR 01 (Hemostasis); Chula ch3 p110-118 |
 
 ### Urgent warfarin reversal before surgery: FFP (and vitamin K) · 4
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-d Q102](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-d-mcq/exam.md) | management | Patient after cardiac stenting on warfarin presenting with an epidural haematoma: how to reverse before emergency surgery (FFP, platelets, others) | BR 01 (Hemostasis, Transfusion); Chula ch3 |
-| [mdcu76-gen-a Q74](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-a-mcq/exam.md) | management | Patient on warfarin with an expanding epidural haematoma after a crash: what to give before surgery (repeat theme of Q44) | BR 01 (Hemostasis, Transfusion); Chula ch3 |
-| [mdcu76-gen-a Q44](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-a-mcq/exam.md) | management | Expanding epidural haematoma in a patient on warfarin needing emergency surgery: fastest way to reverse anticoagulation | BR 01 (Hemostasis, Transfusion); Chula ch3 |
-| [mdcu70-gen-a Q73](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-a-mcq/exam.md) | management | Cirrhotic patient with INR 2.5 who needs emergency craniotomy: how to correct the coagulopathy before surgery | BR 01 (Hemostasis, Transfusion); Chula ch3 |
+| [mdcu78-gen-d Q102](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-d-mcq/exam.md) | management | Patient after cardiac stenting on warfarin presenting with an epidural haematoma: how to reverse before emergency surgery (FFP, platelets, others) | BR 01 (Hemostasis, Transfusion); Chula ch3 |
+| [mdcu76-gen-a Q74](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-a-mcq/exam.md) | management | Patient on warfarin with an expanding epidural haematoma after a crash: what to give before surgery (repeat theme of Q44) | BR 01 (Hemostasis, Transfusion); Chula ch3 |
+| [mdcu76-gen-a Q44](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-a-mcq/exam.md) | management | Expanding epidural haematoma in a patient on warfarin needing emergency surgery: fastest way to reverse anticoagulation | BR 01 (Hemostasis, Transfusion); Chula ch3 |
+| [mdcu70-gen-a Q73](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-a-mcq/exam.md) | management | Cirrhotic patient with INR 2.5 who needs emergency craniotomy: how to correct the coagulopathy before surgery | BR 01 (Hemostasis, Transfusion); Chula ch3 |
 
 ### ABO compatibility, universal donors and O negative · 3
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-d Q2302](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-d-mcq/exam.md) | basic-science | Universal plasma donor blood group | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
-| [mdcu78-gen-c Q2305](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-c-mcq/exam.md) | management | Safest red cells when the recipient's blood group is unknown | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
-| [mdcu74-gen-c Q4](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu74-gen-c-mcq/exam.md) | basic-science | ABO compatibility: which red cell groups a group O recipient can receive (no choices recalled) | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
+| [mdcu78-gen-d Q2302](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-d-mcq/exam.md) | basic-science | Universal plasma donor blood group | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
+| [mdcu78-gen-c Q2305](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-c-mcq/exam.md) | management | Safest red cells when the recipient's blood group is unknown | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
+| [mdcu74-gen-c Q4](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu74-gen-c-mcq/exam.md) | basic-science | ABO compatibility: which red cell groups a group O recipient can receive (no choices recalled) | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
 
 ### Lethal triad: hypothermia, acidosis, coagulopathy · 3
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu75-gen-c Q30](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu75-gen-c-mcq/exam.md) | management | Bleeding trauma patient who is cold, tachycardic and acidotic: which statement on warming, bicarbonate, coagulopathy and blood is false | BR 01 (Hemostasis; Shock); BR 43-01 |
-| [mdcu72-gen-c Q42](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-c-mcq/exam.md) | management | Lethal triad of trauma (acidosis, bleeding, hypothermia): which part is easiest to correct and how | BR 01 (Hemostasis; Trauma); BR 43-01 |
-| [mdcu70-gen-2 Q7](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-2-mcq/exam.md) | basic-science | Bleeding trauma patient who is cold and acidotic: which statement about the lethal triad and transfusion is false | BR 01 (Hemostasis; Trauma); Chula ch3; BR 43-01 |
+| [mdcu75-gen-c Q30](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu75-gen-c-mcq/exam.md) | management | Bleeding trauma patient who is cold, tachycardic and acidotic: which statement on warming, bicarbonate, coagulopathy and blood is false | BR 01 (Hemostasis; Shock); BR 43-01 |
+| [mdcu72-gen-c Q42](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-c-mcq/exam.md) | management | Lethal triad of trauma (acidosis, bleeding, hypothermia): which part is easiest to correct and how | BR 01 (Hemostasis; Trauma); BR 43-01 |
+| [mdcu70-gen-2 Q7](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-2-mcq/exam.md) | basic-science | Bleeding trauma patient who is cold and acidotic: which statement about the lethal triad and transfusion is false | BR 01 (Hemostasis; Trauma); Chula ch3; BR 43-01 |
 
 ### TRALI vs circulatory overload · 2
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-d Q103](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-d-mcq/exam.md) | complication | Fever and dyspnoea 2 hours after 12 units of red cells for trauma: ARDS vs TRALI vs sepsis vs anaphylaxis | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
-| [mdcu74-gen-d Q15](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu74-gen-d-mcq/exam.md) | complication | Bilateral crackles after transfusion for massive rectal bleeding: lung injury vs circulatory overload | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
+| [mdcu78-gen-d Q103](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-d-mcq/exam.md) | complication | Fever and dyspnoea 2 hours after 12 units of red cells for trauma: ARDS vs TRALI vs sepsis vs anaphylaxis | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
+| [mdcu74-gen-d Q15](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu74-gen-d-mcq/exam.md) | complication | Bilateral crackles after transfusion for massive rectal bleeding: lung injury vs circulatory overload | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
 
 ### Alloimmunisation after multiple pregnancies · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-c Q2304](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-c-mcq/exam.md) | complication | Multiparous woman needing transfusion found incompatible with many ABO-matched donors: mechanism (alloimmunisation to minor antigens) | BR 01 (Hemostasis, Transfusion); BR 02 |
+| [mdcu78-gen-c Q2304](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-c-mcq/exam.md) | complication | Multiparous woman needing transfusion found incompatible with many ABO-matched donors: mechanism (alloimmunisation to minor antigens) | BR 01 (Hemostasis, Transfusion); BR 02 |
 
 ### Bleeding liver laceration: blood products · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu76-gen-d Q22](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-d-mcq/exam.md) | management | Liver laceration with haemoperitoneum after 3 L Ringer's: next step (labs and CT, laparotomy, FFP and vitamin K, red cells with FFP) | BR 01 (Hemostasis, Transfusion); BR 43-14 |
+| [mdcu76-gen-d Q22](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-d-mcq/exam.md) | management | Liver laceration with haemoperitoneum after 3 L Ringer's: next step (labs and CT, laparotomy, FFP and vitamin K, red cells with FFP) | BR 01 (Hemostasis, Transfusion); BR 43-14 |
 
 ### Coagulopathy after transfusion during surgery · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu70-gen-1 Q40](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-1-mcq/exam.md) | complication | Diffuse oozing from wound and liver cut surface after red cell transfusion during hepatectomy: cause of the bleeding | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
+| [mdcu70-gen-1 Q40](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-1-mcq/exam.md) | complication | Diffuse oozing from wound and liver cut surface after red cell transfusion during hepatectomy: cause of the bleeding | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
 
 ### Delayed haemolytic reaction · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu72-gen-d Q40](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-d-mcq/exam.md) | complication | Fever, fatigue, mild hyperbilirubinaemia, falling haematocrit and haemolysis a few days after transfusion following liver surgery: diagnosis | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
+| [mdcu72-gen-d Q40](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-d-mcq/exam.md) | complication | Fever, fatigue, mild hyperbilirubinaemia, falling haematocrit and haemolysis a few days after transfusion following liver surgery: diagnosis | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
 
 ### Heparin and surgery for a haematoma · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu76-gen-c Q34](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-c-mcq/exam.md) | management | Patient on heparin for DVT who falls and needs surgery for an epidural haematoma: how to handle anticoagulation before operating | BR 01 (Hemostasis, Transfusion); Chula ch3 |
+| [mdcu76-gen-c Q34](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-c-mcq/exam.md) | management | Patient on heparin for DVT who falls and needs surgery for an epidural haematoma: how to handle anticoagulation before operating | BR 01 (Hemostasis, Transfusion); Chula ch3 |
 
 ### Patient refusing donor blood: autologous donation · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu72-gen-c Q44](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-c-mcq/exam.md) | management | Healthy patient with an infrarenal AAA who refuses donor blood: what to recommend (autologous donation, transfusion threshold, EVAR) | BR 01 (Hemostasis, Transfusion); BR 11 |
+| [mdcu72-gen-c Q44](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-c-mcq/exam.md) | management | Healthy patient with an infrarenal AAA who refuses donor blood: what to recommend (autologous donation, transfusion threshold, EVAR) | BR 01 (Hemostasis, Transfusion); BR 11 |
 
 ### Transfusion-related sepsis · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu76-gen-d Q19](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-d-mcq/exam.md) | complication | Fever and desaturation 6 hours after intraoperative transfusion: anaphylaxis vs transfusion-related sepsis vs PE vs pulmonary oedema | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
+| [mdcu76-gen-d Q19](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-d-mcq/exam.md) | complication | Fever and desaturation 6 hours after intraoperative transfusion: anaphylaxis vs transfusion-related sepsis vs PE vs pulmonary oedema | BR 01 (Hemostasis, Transfusion); Chula ch3 part 2 |
 
 ### Uraemic platelet dysfunction · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-c Q105](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-c-mcq/exam.md) | diagnosis | ESRD patient with normal aPTT, PT and platelet count but a prolonged bleeding time: cause | BR 01 (Hemostasis); Chula ch3 p118-131 |
+| [mdcu78-gen-c Q105](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-c-mcq/exam.md) | diagnosis | ESRD patient with normal aPTT, PT and platelet count but a prolonged bleeding time: cause | BR 01 (Hemostasis); Chula ch3 p118-131 |
 
 ## systemic-response-to-injury
 
@@ -597,77 +597,77 @@ Most cited reading: BR 01 (Systemic Response to Injury); Chula ch1 p51-66; Chula
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [★ mdcu79-gen-c Q901](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu79-gen-c-mcq/exam.md) | basic-science | Metabolic state 24-48 hours after injury or surgery: anabolic or catabolic | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
-| [mdcu78-gen-c Q701](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-c-mcq/exam.md) | basic-science | Metabolic state after a road accident (metabolic rate, glucose, nitrogen balance) | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
-| [mdcu77-gen-c Q8](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-c-mcq/exam.md) | basic-science | Metabolic response in a critically ill man with ARDS (only one choice recalled) | BR 01 (Systemic Response to Injury); Chula ch1 |
-| [mdcu77-gen-b Q68](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-b-mcq/exam.md) | basic-science | Metabolic response to injury in a patient with ARDS in the ICU (only one choice recalled) | BR 01 (Systemic Response to Injury); Chula ch1 |
-| [mdcu76-gen-c Q70](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-c-mcq/exam.md) | basic-science | Metabolic state after injury (catabolism and its drivers, glucose, lipolysis, lactate): which statement is correct | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
-| [mdcu76-gen-a Q67](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-a-mcq/exam.md) | basic-science | Measurable metabolic change after an operation (proteolysis, gluconeogenesis, ketogenesis, cytokines) | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
-| [mdcu73-gen-c Q75](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu73-gen-c-mcq/exam.md) | basic-science | Metabolic response to trauma: which change is not part of it | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
-| [mdcu72-gen-d Q21](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-d-mcq/exam.md) | basic-science | Metabolic response to trauma: which change does not occur (protein breakdown, gluconeogenesis, hypoglycaemia, raised metabolism, lipolysis) | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
-| [mdcu70-gen-1 Q86](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-1-mcq/exam.md) | basic-science | Metabolic processes after acute trauma: which does not occur (ketogenesis, proteolysis, gluconeogenesis, lipolysis, glycolysis) | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
-| [mdcu69-gen-1 Q6](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu69-gen-1-mcq/exam.md) | basic-science | Catabolic (ebb-flow) phase after injury: which body-composition change does not occur (lean mass, body water, lipolysis, proteolysis, nitrogen balance) | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
+| [★ mdcu79-gen-c Q901](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu79-gen-c-mcq/exam.md) | basic-science | Metabolic state 24-48 hours after injury or surgery: anabolic or catabolic | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
+| [mdcu78-gen-c Q701](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-c-mcq/exam.md) | basic-science | Metabolic state after a road accident (metabolic rate, glucose, nitrogen balance) | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
+| [mdcu77-gen-c Q8](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-c-mcq/exam.md) | basic-science | Metabolic response in a critically ill man with ARDS (only one choice recalled) | BR 01 (Systemic Response to Injury); Chula ch1 |
+| [mdcu77-gen-b Q68](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-b-mcq/exam.md) | basic-science | Metabolic response to injury in a patient with ARDS in the ICU (only one choice recalled) | BR 01 (Systemic Response to Injury); Chula ch1 |
+| [mdcu76-gen-c Q70](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-c-mcq/exam.md) | basic-science | Metabolic state after injury (catabolism and its drivers, glucose, lipolysis, lactate): which statement is correct | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
+| [mdcu76-gen-a Q67](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-a-mcq/exam.md) | basic-science | Measurable metabolic change after an operation (proteolysis, gluconeogenesis, ketogenesis, cytokines) | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
+| [mdcu73-gen-c Q75](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu73-gen-c-mcq/exam.md) | basic-science | Metabolic response to trauma: which change is not part of it | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
+| [mdcu72-gen-d Q21](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-d-mcq/exam.md) | basic-science | Metabolic response to trauma: which change does not occur (protein breakdown, gluconeogenesis, hypoglycaemia, raised metabolism, lipolysis) | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
+| [mdcu70-gen-1 Q86](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-1-mcq/exam.md) | basic-science | Metabolic processes after acute trauma: which does not occur (ketogenesis, proteolysis, gluconeogenesis, lipolysis, glycolysis) | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
+| [mdcu69-gen-1 Q6](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu69-gen-1-mcq/exam.md) | basic-science | Catabolic (ebb-flow) phase after injury: which body-composition change does not occur (lean mass, body water, lipolysis, proteolysis, nitrogen balance) | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
 
 ### ★ Stress hyperglycaemia: cortisol, catecholamines, insulin resistance · 7
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [★ mdcu79-gen-d Q902](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu79-gen-d-mcq/exam.md) | basic-science | Hyperglycaemia after surgery on 5% dextrose in normal saline at 80 cc/hour: cause among insulin resistance, glucagon-driven gluconeogenesis and too much IV fluid | BR 01 (Systemic Response to Injury); Chula ch1 |
-| [mdcu78-gen-d Q702](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-d-mcq/exam.md) | basic-science | Cause of hyperglycaemia after trauma (only one choice recalled) | BR 01 (Systemic Response to Injury); Chula ch1 |
-| [mdcu78-gen-a Q702](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-a-mcq/exam.md) | basic-science | Mechanism of stress hyperglycaemia after injury in a non-diabetic | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
-| [mdcu75-gen-d Q19](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu75-gen-d-mcq/exam.md) | basic-science | ICU patient after laparotomy for abdominal sepsis with persistent hyperglycaemia despite sliding-scale insulin: why glucose stays high | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
-| [mdcu75-gen-c Q1](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu75-gen-c-mcq/exam.md) | basic-science | Stress hyperglycaemia on day 2 after surgery in a non-diabetic: the cytokine-hormone pathway that explains it | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
-| [mdcu74-gen-c Q28](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu74-gen-c-mcq/exam.md) | basic-science | Follow-on of Q27: why blood glucose rises in the stressed patient (only one choice recalled) | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
-| [mdcu74-gen-c Q27](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu74-gen-c-mcq/exam.md) | basic-science | Early metabolic response to stress: gluconeogenesis driven by catecholamines and cortisol (only one choice recalled) | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
+| [★ mdcu79-gen-d Q902](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu79-gen-d-mcq/exam.md) | basic-science | Hyperglycaemia after surgery on 5% dextrose in normal saline at 80 cc/hour: cause among insulin resistance, glucagon-driven gluconeogenesis and too much IV fluid | BR 01 (Systemic Response to Injury); Chula ch1 |
+| [mdcu78-gen-d Q702](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-d-mcq/exam.md) | basic-science | Cause of hyperglycaemia after trauma (only one choice recalled) | BR 01 (Systemic Response to Injury); Chula ch1 |
+| [mdcu78-gen-a Q702](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-a-mcq/exam.md) | basic-science | Mechanism of stress hyperglycaemia after injury in a non-diabetic | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
+| [mdcu75-gen-d Q19](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu75-gen-d-mcq/exam.md) | basic-science | ICU patient after laparotomy for abdominal sepsis with persistent hyperglycaemia despite sliding-scale insulin: why glucose stays high | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
+| [mdcu75-gen-c Q1](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu75-gen-c-mcq/exam.md) | basic-science | Stress hyperglycaemia on day 2 after surgery in a non-diabetic: the cytokine-hormone pathway that explains it | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
+| [mdcu74-gen-c Q28](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu74-gen-c-mcq/exam.md) | basic-science | Follow-on of Q27: why blood glucose rises in the stressed patient (only one choice recalled) | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
+| [mdcu74-gen-c Q27](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu74-gen-c-mcq/exam.md) | basic-science | Early metabolic response to stress: gluconeogenesis driven by catecholamines and cortisol (only one choice recalled) | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
 
 ### Starvation vs stress: ketogenesis in starvation · 5
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu77-gen-d Q6](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-d-mcq/exam.md) | basic-science | Patient NPO for 5 days awaiting appendectomy: which metabolic processes increase in starvation | BR 01 (Systemic Response to Injury); Chula ch1 |
-| [mdcu77-gen-c Q10](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-c-mcq/exam.md) | basic-science | Starvation vs stress compared on cytokines, gluconeogenesis and ketogenesis (choices not recalled) | BR 01 (Systemic Response to Injury); Chula ch1 |
-| [mdcu77-gen-a Q71](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-a-mcq/exam.md) | basic-science | Starvation vs stress compared on basal metabolic rate, ketones, ureagenesis, gluconeogenesis and muscle proteolysis: which table is right | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
-| [mdcu76-gen-d Q34](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-d-mcq/exam.md) | basic-science | Dominant metabolic feature of fasting (ketogenesis, cytokines, proteolysis): compare with the stress response | BR 01 (Systemic Response to Injury); Chula ch1 |
-| [mdcu76-gen-d Q28](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-d-mcq/exam.md) | basic-science | Metabolic change in simple starvation over a few days (gluconeogenesis, ketogenesis, proteolysis) | BR 01 (Systemic Response to Injury); Chula ch1 |
+| [mdcu77-gen-d Q6](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-d-mcq/exam.md) | basic-science | Patient NPO for 5 days awaiting appendectomy: which metabolic processes increase in starvation | BR 01 (Systemic Response to Injury); Chula ch1 |
+| [mdcu77-gen-c Q10](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-c-mcq/exam.md) | basic-science | Starvation vs stress compared on cytokines, gluconeogenesis and ketogenesis (choices not recalled) | BR 01 (Systemic Response to Injury); Chula ch1 |
+| [mdcu77-gen-a Q71](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-a-mcq/exam.md) | basic-science | Starvation vs stress compared on basal metabolic rate, ketones, ureagenesis, gluconeogenesis and muscle proteolysis: which table is right | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
+| [mdcu76-gen-d Q34](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-d-mcq/exam.md) | basic-science | Dominant metabolic feature of fasting (ketogenesis, cytokines, proteolysis): compare with the stress response | BR 01 (Systemic Response to Injury); Chula ch1 |
+| [mdcu76-gen-d Q28](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-d-mcq/exam.md) | basic-science | Metabolic change in simple starvation over a few days (gluconeogenesis, ketogenesis, proteolysis) | BR 01 (Systemic Response to Injury); Chula ch1 |
 
 ### Managing stress hyperglycaemia: insulin infusion vs observation · 3
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu77-gen-d Q7](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-d-mcq/exam.md) | management | Blood glucose 220 on postoperative day 3 while NPO: insulin with dextrose vs leave it as a normal stress response | BR 01 (Systemic Response and Metabolic Support); Chula ch1 |
-| [mdcu76-gen-c Q25](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-c-mcq/exam.md) | management | Non-diabetic patient on day 4 after repair of multiple bowel perforations, NPO and stable, with glucose of 140: appropriate management | BR 01 (Systemic Response and Metabolic Support); Chula ch1 |
-| [mdcu74-gen-c Q29](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu74-gen-c-mcq/exam.md) | management | Follow-on of Q28: stress hyperglycaemia not controlled by subcutaneous insulin, next step (only one choice recalled) | BR 01 (Systemic Response and Metabolic Support); lecture notes |
+| [mdcu77-gen-d Q7](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-d-mcq/exam.md) | management | Blood glucose 220 on postoperative day 3 while NPO: insulin with dextrose vs leave it as a normal stress response | BR 01 (Systemic Response and Metabolic Support); Chula ch1 |
+| [mdcu76-gen-c Q25](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-c-mcq/exam.md) | management | Non-diabetic patient on day 4 after repair of multiple bowel perforations, NPO and stable, with glucose of 140: appropriate management | BR 01 (Systemic Response and Metabolic Support); Chula ch1 |
+| [mdcu74-gen-c Q29](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu74-gen-c-mcq/exam.md) | management | Follow-on of Q28: stress hyperglycaemia not controlled by subcutaneous insulin, next step (only one choice recalled) | BR 01 (Systemic Response and Metabolic Support); lecture notes |
 
 ### Cytokines after injury: IL-1, TNF-alpha pro-inflammatory · 2
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-a Q701](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-a-mcq/exam.md) | basic-science | Pro-inflammatory vs anti-inflammatory cytokines after injury | BR 01 (Systemic Response to Injury); Chula ch1 p66 |
-| [mdcu76-gen-c Q48](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-c-mcq/exam.md) | basic-science | Most important pro-inflammatory cytokines after injury | BR 01 (Systemic Response to Injury); Chula ch1 p66 |
+| [mdcu78-gen-a Q701](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-a-mcq/exam.md) | basic-science | Pro-inflammatory vs anti-inflammatory cytokines after injury | BR 01 (Systemic Response to Injury); Chula ch1 p66 |
+| [mdcu76-gen-c Q48](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-c-mcq/exam.md) | basic-science | Most important pro-inflammatory cytokines after injury | BR 01 (Systemic Response to Injury); Chula ch1 p66 |
 
 ### Burns raise metabolic rate most · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu76-gen-d Q33](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-d-mcq/exam.md) | basic-science | Which condition raises the basal metabolic rate most (major burn, starvation, perforation) | BR 01 (Systemic Response to Injury; Burns); Chula ch1 |
+| [mdcu76-gen-d Q33](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-d-mcq/exam.md) | basic-science | Which condition raises the basal metabolic rate most (major burn, starvation, perforation) | BR 01 (Systemic Response to Injury; Burns); Chula ch1 |
 
 ### Cori cycle: lactate back to glucose · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-c Q702](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-c-mcq/exam.md) | basic-science | Pathway by which lactate from muscle glycolysis is turned back into glucose | BR 01 (Systemic Response to Injury); Chula ch1 |
+| [mdcu78-gen-c Q702](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-c-mcq/exam.md) | basic-science | Pathway by which lactate from muscle glycolysis is turned back into glucose | BR 01 (Systemic Response to Injury); Chula ch1 |
 
 ### Counter-regulatory hormones · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-d Q701](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-d-mcq/exam.md) | basic-science | Hormones in the counter-regulatory response to injury: which has the least role | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
+| [mdcu78-gen-d Q701](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-d-mcq/exam.md) | basic-science | Hormones in the counter-regulatory response to injury: which has the least role | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
 
 ### ★ Ebb and flow phases of the metabolic response · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [★ mdcu79-gen-d Q901](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu79-gen-d-mcq/exam.md) | basic-science | Motorcycle collision, first 12 hours: which phase of the metabolic response (ebb, catabolic flow or anabolic flow) | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
+| [★ mdcu79-gen-d Q901](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu79-gen-d-mcq/exam.md) | basic-science | Motorcycle collision, first 12 hours: which phase of the metabolic response (ebb, catabolic flow or anabolic flow) | BR 01 (Systemic Response to Injury); Chula ch1 p51-66 |
 
 ## shock
 
@@ -679,37 +679,37 @@ Most cited reading: Chula ch4 p190-193; BR 01 (Shock); BR 01 (Shock; Fluid and E
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-a Q203](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-a-mcq/exam.md) | diagnosis | Tachycardic hypotensive trauma patient: which acid-base disorder and mechanism to expect | BR 01 (Shock); Chula ch4 p190-193 |
-| [mdcu75-gen-d Q30](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu75-gen-d-mcq/exam.md) | diagnosis | Acid-base disturbance in intra-abdominal bleeding (repeat of Q6) | BR 01 (Shock); Chula ch4 p190-193 |
-| [mdcu75-gen-d Q23](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu75-gen-d-mcq/exam.md) | diagnosis | Acid-base disturbance in haemorrhage from a liver laceration (repeat of Q6) | BR 01 (Shock); Chula ch4 p190-193 |
-| [mdcu75-gen-d Q6](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu75-gen-d-mcq/exam.md) | diagnosis | Hypotensive tachycardic patient bleeding from a liver laceration: acid-base disturbance and its cause | BR 01 (Shock); Chula ch4 p190-193 |
-| [mdcu74-gen-d Q26](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu74-gen-d-mcq/exam.md) | basic-science | Acid-base disorder expected in hypovolaemic shock (no choices recalled) | BR 01 (Shock); Chula ch4 p190-193 |
-| [mdcu70-gen-a Q55](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-a-mcq/exam.md) | management | Best treatment of metabolic acidosis from hypovolaemic shock (bicarbonate, vasopressor, dextrose-saline, normal saline load) | BR 01 (Shock; Fluid and Electrolyte); Chula ch4 p190-193 |
+| [mdcu78-gen-a Q203](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-a-mcq/exam.md) | diagnosis | Tachycardic hypotensive trauma patient: which acid-base disorder and mechanism to expect | BR 01 (Shock); Chula ch4 p190-193 |
+| [mdcu75-gen-d Q30](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu75-gen-d-mcq/exam.md) | diagnosis | Acid-base disturbance in intra-abdominal bleeding (repeat of Q6) | BR 01 (Shock); Chula ch4 p190-193 |
+| [mdcu75-gen-d Q23](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu75-gen-d-mcq/exam.md) | diagnosis | Acid-base disturbance in haemorrhage from a liver laceration (repeat of Q6) | BR 01 (Shock); Chula ch4 p190-193 |
+| [mdcu75-gen-d Q6](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu75-gen-d-mcq/exam.md) | diagnosis | Hypotensive tachycardic patient bleeding from a liver laceration: acid-base disturbance and its cause | BR 01 (Shock); Chula ch4 p190-193 |
+| [mdcu74-gen-d Q26](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu74-gen-d-mcq/exam.md) | basic-science | Acid-base disorder expected in hypovolaemic shock (no choices recalled) | BR 01 (Shock); Chula ch4 p190-193 |
+| [mdcu70-gen-a Q55](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-a-mcq/exam.md) | management | Best treatment of metabolic acidosis from hypovolaemic shock (bicarbonate, vasopressor, dextrose-saline, normal saline load) | BR 01 (Shock; Fluid and Electrolyte); Chula ch4 p190-193 |
 
 ### Resuscitation fluid: balanced crystalloid, avoid dextrose · 2
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-c Q104](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-c-mcq/exam.md) | management | Hypotensive trauma patient: first resuscitation fluid (balanced crystalloid, dextrose, red cells with saline) | BR 01 (Shock; Fluid and Electrolyte); Chula ch4 p198-205 |
-| [mdcu70-gen-2 Q4](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-2-mcq/exam.md) | management | Fluid choice in hypovolaemic shock: which fluid should not be given (balanced crystalloids, saline, colloid, dextrose-containing fluid) | BR 01 (Shock; Fluid and Electrolyte); Chula ch4 p198-205 |
+| [mdcu78-gen-c Q104](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-c-mcq/exam.md) | management | Hypotensive trauma patient: first resuscitation fluid (balanced crystalloid, dextrose, red cells with saline) | BR 01 (Shock; Fluid and Electrolyte); Chula ch4 p198-205 |
+| [mdcu70-gen-2 Q4](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-2-mcq/exam.md) | management | Fluid choice in hypovolaemic shock: which fluid should not be given (balanced crystalloids, saline, colloid, dextrose-containing fluid) | BR 01 (Shock; Fluid and Electrolyte); Chula ch4 p198-205 |
 
 ### Haemorrhagic shock classes and physiology · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu72-gen-a Q14](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu72-gen-a-mcq/exam.md) | basic-science | Haemorrhagic shock physiology and resuscitation: colloid or hypertonic saline use, blood loss at which pressure falls, pulse pressure narrowing; which is false | BR 01 (Shock); Chula ch1 |
+| [mdcu72-gen-a Q14](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu72-gen-a-mcq/exam.md) | basic-science | Haemorrhagic shock physiology and resuscitation: colloid or hypertonic saline use, blood loss at which pressure falls, pulse pressure narrowing; which is false | BR 01 (Shock); Chula ch1 |
 
 ### Oliguria after resuscitation · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-c Q4](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-c-mcq/exam.md) | management | Trauma patient in the ICU after resuscitation with normal BP and HR but urine output falling to zero over 3 hours: first step (stem cut off) | BR 01 (Shock; Fluid and Electrolyte); lecture notes |
+| [mdcu78-gen-c Q4](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-c-mcq/exam.md) | management | Trauma patient in the ICU after resuscitation with normal BP and HR but urine output falling to zero over 3 hours: first step (stem cut off) | BR 01 (Shock; Fluid and Electrolyte); lecture notes |
 
 ### Septic shock management · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu70-gen-1 Q42](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-1-mcq/exam.md) | management | Follow-on of Q41: which step in managing septic shock is wrong (fluid bolus, urine output monitoring, airway, timing of antibiotics vs cultures) | BR 01 (Shock; Surgical Infections); Chula ch1 |
+| [mdcu70-gen-1 Q42](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-1-mcq/exam.md) | management | Follow-on of Q41: which step in managing septic shock is wrong (fluid bolus, urine output monitoring, airway, timing of antibiotics vs cultures) | BR 01 (Shock; Surgical Infections); Chula ch1 |
 
 ## wound-healing
 
@@ -721,27 +721,27 @@ Most cited reading: BR 01 (Wound Healing); Chula ch2; BR 42
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-d Q104](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-d-mcq/exam.md) | basic-science | Function of fibroblasts in healing (collagen, debris removal, epithelialisation) | BR 01 (Wound Healing); Chula ch2 |
-| [mdcu78-gen-c Q101](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-c-mcq/exam.md) | basic-science | Order of the phases of the response to a wound (only one choice recalled) | BR 01 (Wound Healing); Chula ch2 |
-| [mdcu78-gen-b Q5](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-b-mcq/exam.md) | basic-science | Role of macrophages in wound healing (choices not recalled) | BR 01 (Wound Healing); Chula ch2 |
-| [mdcu78-gen-a Q303](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-a-mcq/exam.md) | basic-science | Phase of wound healing in which angiogenesis mainly occurs | BR 01 (Wound Healing); Chula ch2 |
+| [mdcu78-gen-d Q104](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-d-mcq/exam.md) | basic-science | Function of fibroblasts in healing (collagen, debris removal, epithelialisation) | BR 01 (Wound Healing); Chula ch2 |
+| [mdcu78-gen-c Q101](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-c-mcq/exam.md) | basic-science | Order of the phases of the response to a wound (only one choice recalled) | BR 01 (Wound Healing); Chula ch2 |
+| [mdcu78-gen-b Q5](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-b-mcq/exam.md) | basic-science | Role of macrophages in wound healing (choices not recalled) | BR 01 (Wound Healing); Chula ch2 |
+| [mdcu78-gen-a Q303](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-a-mcq/exam.md) | basic-science | Phase of wound healing in which angiogenesis mainly occurs | BR 01 (Wound Healing); Chula ch2 |
 
 ### Vitamin C and nutrients in healing · 2
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu77-gen-b Q30](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-b-mcq/exam.md) | basic-science | Vitamin required for collagen synthesis and wound healing | BR 01 (Wound Healing); Chula ch2 |
-| [mdcu69-gen-1 Q7](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu69-gen-1-mcq/exam.md) | basic-science | Nutrients and vitamins claimed to improve wound healing (vitamins A, C, E, zinc): which, if any, has a proven effect | BR 01 (Wound Healing); Chula ch2 |
+| [mdcu77-gen-b Q30](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-b-mcq/exam.md) | basic-science | Vitamin required for collagen synthesis and wound healing | BR 01 (Wound Healing); Chula ch2 |
+| [mdcu69-gen-1 Q7](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu69-gen-1-mcq/exam.md) | basic-science | Nutrients and vitamins claimed to improve wound healing (vitamins A, C, E, zinc): which, if any, has a proven effect | BR 01 (Wound Healing); Chula ch2 |
 
 ### Contracture scar: Z-plasty or release · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-d Q302](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-d-mcq/exam.md) | management | Contracture scar across the front of the ankle (photo): how to lengthen it (steroid, excision with Z-plasty or grafting and others) | BR 42; BR 01 (Wound Healing) |
+| [mdcu78-gen-d Q302](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-d-mcq/exam.md) | management | Contracture scar across the front of the ankle (photo): how to lengthen it (steroid, excision with Z-plasty or grafting and others) | BR 42; BR 01 (Wound Healing) |
 
 ### Factors delaying wound healing · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu70-gen-1 Q87](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-1-mcq/exam.md) | basic-science | Patient factors that delay wound healing (steroids, pregnancy, smoking, diabetes, arterial disease): whose wound heals first | BR 01 (Wound Healing); Chula ch2 |
+| [mdcu70-gen-1 Q87](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-1-mcq/exam.md) | basic-science | Patient factors that delay wound healing (steroids, pregnancy, smoking, diabetes, arterial disease): whose wound heals first | BR 01 (Wound Healing); Chula ch2 |
 

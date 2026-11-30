@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/1DYFFizZbe22GPuMsvMvMrWNEdk0thGby"
 source: "Drive: Surgery Group/job-files/exam-mdcu69-gen-1-mcq/paper - Copy of AC MCQ General Sx Rotate 1 MDCU 69.pdf"
 key_sources: []
-output: exams/mdcu69-gen-1-mcq/exam.md
+output: exams/gen-mcq/mdcu69-gen-1-mcq/exam.md
 checkpoint: "done: 71 questions (Q1-Q100 with gaps) + 2 repeated numbers, all 18 pages"
 updated: 2026-10-13
 ---

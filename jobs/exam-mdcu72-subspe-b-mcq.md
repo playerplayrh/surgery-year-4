@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/19FTnLsA4pjK2YV1dJtj3U0wMYUg04jsX"
 source: "Drive: Surgery Group/job-files/exam-mdcu72-mixed-b-osce-meq/paper - AChalasia [Sx Rotate B MDCU72 _ Gen+Supspe+OSCE+MEQ].pdf (pages 8-11)"
 key_sources: []
-output: exams/mdcu72-subspe-b-mcq/exam.md
+output: exams/subspe-mcq/mdcu72-subspe-b-mcq/exam.md
 checkpoint: "all done: 31 questions, no key, 6 pictures"
 updated: 2026-11-25
 ---

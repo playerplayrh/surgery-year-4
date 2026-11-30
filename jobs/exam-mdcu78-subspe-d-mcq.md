@@ -11,7 +11,7 @@ scan_pages: 0
 files: "Drive: Surgery Group/sources/AC additional"
 source: "Drive: Surgery Group/sources/AC additional/AC & Key MDCU 78.zip > AC78D Subspe Sx MCQ.pdf"
 key_sources: []
-output: exams/mdcu78-subspe-d-mcq/exam.md
+output: exams/subspe-mcq/mdcu78-subspe-d-mcq/exam.md
 checkpoint: "all done: 24 questions (Q1-6, 21-25, 41-44, 61-63, 65, 81-85)"
 updated: 2026-11-25
 ---

@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/1ktfCm4jGRsjrCl1tIIK0VQtdAnbhhbGr"
 source: "Drive: Surgery Group/job-files/exam-mdcu70-gen-a-mcq/paper - Copy of AC-General-Surgery-rotate-A-MDCU70.pdf"
 key_sources: []
-output: exams/mdcu70-gen-a-mcq/exam.md
+output: exams/gen-mcq/mdcu70-gen-a-mcq/exam.md
 checkpoint: "all done: 60 questions + repeated Q62 + AC01-AC06"
 updated: 2026-10-12
 ---

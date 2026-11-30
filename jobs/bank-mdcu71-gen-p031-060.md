@@ -11,7 +11,7 @@ scan_pages: 8
 files: "https://drive.google.com/drive/folders/1ivuKf-tli1gCvpBBaezEaOc3Wl_7Ey43"
 source: "Drive: Surgery Group/job-files/bank-mdcu71-gen-p031-060/paper - Sx (General) แอคเปล่า (pages 31-60).pdf"
 key_sources: []
-output: exams/bank-mdcu71-gen/
+output: exams/gen-mcq/
 checkpoint:
 updated: 2026-10-12
 ---

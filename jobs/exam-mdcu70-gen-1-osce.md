@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/1EV94LgDqUuc__ujHH9uF7xpdqaeq8tLa"
 source: "Drive: Surgery Group/job-files/exam-mdcu70-gen-1-osce/paper - Copy of  OSCE Rotate1.pdf"
 key_sources: []
-output: exams/mdcu70-gen-1-osce/exam.md
+output: exams/osce/mdcu70-gen-1-osce/exam.md
 checkpoint: "all done: stations 1-5, 8, 10, 11 + 4 xx"
 updated: 2026-10-12
 ---

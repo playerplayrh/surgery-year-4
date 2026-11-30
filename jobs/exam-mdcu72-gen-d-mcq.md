@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/1w3op4FzH4XyiVwMQcxxI1PGYejGvtUnK"
 source: "Drive: Surgery Group/job-files/exam-mdcu72-gen-d-mcq/paper - MCQ SX Rotate D.pdf"
 key_sources: []
-output: exams/mdcu72-gen-d-mcq/exam.md
+output: exams/gen-mcq/mdcu72-gen-d-mcq/exam.md
 checkpoint: "all done: 49 questions"
 updated: 2026-10-12
 ---

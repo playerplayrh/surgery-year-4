@@ -1,4 +1,4 @@
-<!-- MCQ exam. exams/<set-code>/exam.md, front-matter per templates/front-matter.md with exam_format: mcq -->
+<!-- MCQ exam. exams/<kind>/<set-code>/exam.md, front-matter per templates/front-matter.md with exam_format: mcq -->
 <!-- File every question of the paper. General Sx papers are in scope in full; OSCE/MEQ papers combine General Surgery and subspecialty content and are in scope too (CLAUDE.md, Scope). -->
 
 ## Q<n> (original no. <n>)
@@ -18,7 +18,7 @@ E. ...
 Rules for exams:
 - Keep the original question number from the source exam. Never renumber.
 - Refer to a question as <set-code> Q<original no.>, never by its position in a file or app.
-- Image files are named <set-code>-q<nn>-<k>.<ext> in exams/<set-code>/images/.
+- Image files are named <set-code>-q<nn>-<k>.<ext> in exams/<kind>/<set-code>/images/.
 - Set answer_source honestly. Recalled answer keys are often wrong, so recalled and
   AI-derived answers stay ai-generated until verified.
 - Immutable after merge: set code, year, rotation, original question number, and the stem.

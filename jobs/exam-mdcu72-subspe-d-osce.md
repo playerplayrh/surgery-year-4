@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/19vwuy5LajGc43_IRP4mrBVPoeeanexoj"
 source: "Drive: Surgery Group/job-files/exam-mdcu72-subspe-d-osce/paper - OSCE SSX Rotate D.pdf"
 key_sources: []
-output: exams/mdcu72-sx-d-osce/exam.md
+output: exams/osce/mdcu72-sx-d-osce/exam.md
 checkpoint: "all done: 12 stations, no key, no pictures"
 updated: 2026-11-25
 ---

@@ -11,7 +11,7 @@ scan_pages: 5
 files: "https://drive.google.com/drive/folders/1XXEuUocKTMkgxrhfkRC0xNLfOzc87oH7"
 source: "Drive: Surgery Group/job-files/bank-mdcu71-subspe-p061-090/paper - Sx (Subspecialties) แอคเปล่า รวม 71-72 (pages 61-90).pdf"
 key_sources: []
-output: exams/bank-mdcu68-* and exams/bank-mdcu67-subspe-r1-mcq
+output: exams/subspe-mcq/ and exams/meq/ and exams/osce/ (the mdcu68 sets) and exams/subspe-mcq/mdcu67-subspe-r1-mcq
 checkpoint: "all done: MDCU68 R2, R3, R4 and MDCU67 R1 (pages 61-90; 67 R1 continues to page 104 and is filed here)"
 updated: 2026-11-25
 ---

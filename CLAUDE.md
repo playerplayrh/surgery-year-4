@@ -92,6 +92,12 @@ templates/front-matter.md.
 - If the source does not say which year it was written for, use `valid_year: unknown`.
 
 ## Exams
+- Layout (2026-12): `exams/<kind>/<set>/exam.md` (+ `images/`), kind = `gen-mcq`, `subspe-mcq`,
+  `meq` or `osce`. The kind follows from the end of the set code (`-meq`, `-osce`, `-mcq`; an
+  `-mcq` set with `subspe` in its code is `subspe-mcq`). Set codes never include a folder name
+  and have no `bank-` prefix: where a paper came from (a compilation PDF) goes in the Source
+  line, not in the code. A new set must go in the right folder; a branch that still uses the old
+  layout is fixed with `python3 scripts/reorganize_exams.py` before merging.
 - Follow the template for the format: templates/exam.md (mcq), exam-meq.md, exam-osce.md.
   Keep original question numbers. Never renumber.
 - Never change set code, year, rotation, original number, or stem of a merged exam.

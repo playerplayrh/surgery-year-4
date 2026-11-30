@@ -31,13 +31,13 @@ Most cited reading: BR 39; BR 38b; BR 33
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu76-gen-d Q5](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu76-gen-d-mcq/exam.md) | diagnosis | Scrotal mass with a positive transillumination test: diagnosis | BR 39; BR 33 |
+| [mdcu76-gen-d Q5](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu76-gen-d-mcq/exam.md) | diagnosis | Scrotal mass with a positive transillumination test: diagnosis | BR 39; BR 33 |
 
 ### Undescended testis: commonest position · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu70-gen-a Q42](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu70-gen-a-mcq/exam.md) | basic-science | Most common position of an undescended testis | BR 38b; BR 39 |
+| [mdcu70-gen-a Q42](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu70-gen-a-mcq/exam.md) | basic-science | Most common position of an undescended testis | BR 38b; BR 39 |
 
 ## prostate-and-luts
 
@@ -49,5 +49,5 @@ Most cited reading: BR 39
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu77-gen-c Q35](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-c-mcq/exam.md) | diagnosis | Nine months of poor stream and straining with recent pain and possible haematuria, getting worse (stem cut off) | BR 39 |
+| [mdcu77-gen-c Q35](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-c-mcq/exam.md) | diagnosis | Nine months of poor stream and straining with recent pain and possible haematuria, getting worse (stem cut off) | BR 39 |
 

@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/1IzoHN3Javp2v5IQHbxGNTEzsC6dQ-zxz"
 source: "Drive: Surgery Group/job-files/exam-mdcu74-subspe-d-mcq/paper - AC Subspe MCQ Rotate D.pdf"
 key_sources: []
-output: exams/mdcu74-subspe-d-mcq/exam.md
+output: exams/subspe-mcq/mdcu74-subspe-d-mcq/exam.md
 checkpoint: "all done: 50 items, no key"
 updated: 2026-11-25
 ---

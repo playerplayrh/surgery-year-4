@@ -31,13 +31,13 @@ Most cited reading: BR 01 (Burns); BR 01 (Surgical Infections); BR 42
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu78-gen-a Q302](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu78-gen-a-mcq/exam.md) | management | Scald burn on the leg with a red granulating ring in a photo: wound dressing choice | BR 01 (Burns); BR 42 |
+| [mdcu78-gen-a Q302](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu78-gen-a-mcq/exam.md) | management | Scald burn on the leg with a red granulating ring in a photo: wound dressing choice | BR 01 (Burns); BR 42 |
 
 ### Burn wound infection: Pseudomonas · 1
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu77-gen-c Q77](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu77-gen-c-mcq/exam.md) | diagnosis | 30% burn with blue-green sweet-smelling exudate: likely organism (no choices recalled) | BR 01 (Burns); BR 01 (Surgical Infections) |
+| [mdcu77-gen-c Q77](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu77-gen-c-mcq/exam.md) | diagnosis | 30% burn with blue-green sweet-smelling exudate: likely organism (no choices recalled) | BR 01 (Burns); BR 01 (Surgical Infections) |
 
 ## trauma
 
@@ -49,5 +49,5 @@ Most cited reading: BR 43-12; BR 29
 
 | Question | Type | What it asks | Read |
 | --- | --- | --- | --- |
-| [mdcu75-gen-d Q17](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/mdcu75-gen-d-mcq/exam.md) | management | Splenectomy for rupture with a haematoma over the pancreatic head: whether to drain and with which drain type | BR 43-12; BR 29 |
+| [mdcu75-gen-d Q17](https://github.com/playerplayrh/surgery-year-4/blob/main/exams/gen-mcq/mdcu75-gen-d-mcq/exam.md) | management | Splenectomy for rupture with a haematoma over the pancreatic head: whether to drain and with which drain type | BR 43-12; BR 29 |
 

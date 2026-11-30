@@ -22,7 +22,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from mdutil import count_words, norm, read_text, split_front_matter, tag_lines  # noqa: E402
+from mdutil import count_words, exam_kind, norm, read_text, split_front_matter, tag_lines  # noqa: E402
 
 ALLOWED = {
     "type": {"case-note", "concept-note", "facts-note", "exam", "digest", "synthesis",
@@ -125,7 +125,9 @@ def expected_location(parts):
     if top in ("notes", "facts", "digests", "synthesis"):
         return len(parts) == 3, parts[1]
     if top == "exams":
-        return len(parts) == 3 and parts[2] == "exam.md", parts[1]
+        # exams/<kind>/<set>/exam.md, with the kind matching the end of the set code
+        ok = len(parts) == 4 and parts[3] == "exam.md" and exam_kind(parts[2]) == parts[1]
+        return ok, parts[2] if len(parts) == 4 else None
     if top == "textbook-map":
         return len(parts) == 2, Path(parts[1]).stem
     return len(parts) == 2, None  # ward-guide
@@ -198,7 +200,7 @@ def check_front_matter(rec, rep):
     top = rec.parts[0]
     if not ok:
         rep.error(rel, "unexpected location (expected notes/<topic>/x.md, facts/<topic>/x.md, "
-                       "exams/<set>/exam.md, digests/<topic>/x.md, synthesis/<topic>/x.md, "
+                       "exams/<gen-mcq|subspe-mcq|meq|osce>/<set>/exam.md, digests/<topic>/x.md, synthesis/<topic>/x.md, "
                        "textbook-map/<topic>.md, ward-guide/x.md)")
     if typ and typ not in FOLDER_TYPES[top]:
         rep.error(rel, f"type '{typ}' does not belong in {top}/ (expected {sorted(FOLDER_TYPES[top])})")
@@ -488,7 +490,7 @@ def check_exams(root, recs, rep):
                         rep.warn(rel, f"{tag}: the correct choice is the longest option (a giveaway)")
         # images
         img_dir = root / Path(rel).parent / "images"
-        set_code = Path(rel).parts[1]
+        set_code = Path(rel).parts[-2]
         if img_dir.is_dir():
             for p in sorted(img_dir.iterdir()):
                 if not p.is_file() or p.name.startswith("."):
@@ -549,7 +551,7 @@ def check_exam_tags(root, recs, rep):
             if subtopic and len(subtopic) < 12:
                 rep.warn(where, f"Q{q}: subtopic '{subtopic}' is very short; say what the question asks")
             if q not in nums:
-                rep.error(where, f"Q{q} is not a question in exams/{code}/exam.md")
+                rep.error(where, f"Q{q} is not a question in the exam {code}")
             if q in seen:
                 rep.error(where, f"Q{q} is tagged twice")
             seen.add(q)
@@ -620,6 +622,15 @@ def git(root, *args):
     return subprocess.run(["git", "-C", str(root), *args], capture_output=True)
 
 
+def _unbank(text):
+    """Apply the 2026-12 rename (set codes lose 'bank-', 'bank copy' becomes 'source copy') to old
+    text, so a merged exam that was only renamed compares equal to its old version."""
+    text = re.sub(r"\bbank-(mdcu\d+-)", r"\1", text)
+    text = re.sub(r" \(bank copy\)", "", text)
+    text = text.replace("(bank copy; ", "(").replace("bank copy", "source copy")
+    return text
+
+
 def check_against_base(root, base, recs, rep):
     if git(root, "rev-parse", "--verify", "--quiet", base + "^{commit}").returncode != 0:
         rep.error("(git)", f"cannot resolve base ref '{base}'")
@@ -628,12 +639,25 @@ def check_against_base(root, base, recs, rep):
     ls = git(root, "ls-tree", "-r", "-z", "--name-only", base, "--", ".").stdout.decode("utf-8", "replace")
     base_files = {f for f in ls.split("\0") if f}
     current = {prefix + r.rel for r in recs}
+    # An exam set may move between exams/<set>/ (old layout) and exams/<kind>/<set>/ and lose the
+    # old "bank-" prefix (2026-12 reorganization); it may not be deleted.
+    def old_names(set_code):
+        return {set_code, "bank-" + set_code}
+
+    cur_codes = {r.parts[-2] for r in recs if r.parts[0] == "exams" and r.parts[-1] == "exam.md"}
+    base_by_code = {}  # set code -> path in the base
     for f in sorted(base_files):
         rel = f[len(prefix):]
-        if rel.startswith("exams/") and rel.endswith("/exam.md") and f not in current:
-            rep.error(rel, "a merged exam may not be deleted or moved")
+        if rel.startswith("exams/") and rel.endswith("/exam.md"):
+            code = rel.split("/")[-2]
+            base_by_code[code] = f
+            if code not in cur_codes and code[len("bank-"):] not in cur_codes:
+                rep.error(rel, "a merged exam may not be deleted")
     for rec in recs:
         gpath = prefix + rec.rel
+        if rec.parts[0] == "exams" and rec.parts[-1] == "exam.md":
+            found = [base_by_code[c] for c in old_names(rec.parts[-2]) if c in base_by_code]
+            gpath = found[0] if found else gpath
         if gpath not in base_files:
             if rec.fm.get("status") == "human-verified":
                 rep.error(rec.rel, "new files must start as ai-generated; only a second person verifies later")
@@ -645,15 +669,17 @@ def check_against_base(root, base, recs, rep):
         bfm, bbody, _ = split_front_matter(btext)
         if not bfm:
             continue
-        if bfm.get("id") and bfm["id"] != rec.id:
+        if bfm.get("id") and bfm["id"] != rec.id and bfm["id"].replace("exam-bank-", "exam-") != rec.id:
             rep.error(rec.rel, f"id changed from '{bfm['id']}' to '{rec.id}'. Ids never change after merge")
         if rec.type != "exam" or bfm.get("type") != "exam":
             continue
         for key in ("exam_set", "exam_year", "exam_rotation"):
-            if bfm.get(key) and bfm[key] != rec.fm.get(key):
+            if key == "exam_set" and bfm.get(key, "").replace("bank-", "", 1) == rec.fm.get(key):
+                continue
+            if bfm.get(key) and _unbank(bfm[key]) != rec.fm.get(key):
                 rep.error(rec.rel, f"{key} changed from '{bfm[key]}' to '{rec.fm.get(key, '')}' "
                                    "(immutable after merge)")
-        old = {q["num"]: q["stem"] for q in parse_exam(bbody)}
+        old = {q["num"]: _unbank(q["stem"]) for q in parse_exam(bbody)}
         new = {q["num"]: q["stem"] for q in parse_exam(rec.body)}
         for n, stem in sorted(old.items()):
             if n not in new:

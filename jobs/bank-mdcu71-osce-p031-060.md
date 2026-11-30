@@ -11,7 +11,7 @@ scan_pages: 6
 files: "https://drive.google.com/drive/folders/1ZdiQzfz2BigB-74L1e0XkuVBlUjenMv3"
 source: "Drive: Surgery Group/job-files/bank-mdcu71-osce-p031-060/paper - Sx (OSCE) (pages 31-60).pdf"
 key_sources: []
-output: exams/bank-mdcu71-osce/
+output: exams/osce/
 checkpoint: "all done: MDCU67 R1 (13 stations) and R2 (13 stations)"
 updated: 2026-11-25
 ---

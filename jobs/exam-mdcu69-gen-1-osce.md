@@ -11,7 +11,7 @@ scan_pages: 2
 files: "https://drive.google.com/drive/folders/1l5vmizz9nhuYWGGf5ONgjQZNLmKdqN6O"
 source: "Drive: Surgery Group/job-files/exam-mdcu69-gen-1-osce/paper - Copy of AC OSCE Sx Rotate 1 MDCU 69.pdf"
 key_sources: []
-output: exams/mdcu69-gen-1-osce/exam.md
+output: exams/osce/mdcu69-gen-1-osce/exam.md
 checkpoint: "all done: 12 stations, no key, 4 pictures"
 updated: 2026-11-25
 ---

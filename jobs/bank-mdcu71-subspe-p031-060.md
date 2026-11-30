@@ -11,7 +11,7 @@ scan_pages: 5
 files: "https://drive.google.com/drive/folders/1ZTRkzbUMYT8Um8LDfAp4Pl2BDZrQc2Jd"
 source: "Drive: Surgery Group/job-files/bank-mdcu71-subspe-p031-060/paper - Sx (Subspecialties) แอคเปล่า รวม 71-72 (pages 31-60).pdf"
 key_sources: []
-output: exams/bank-mdcu71-subspe/
+output: exams/subspe-mcq/
 checkpoint:
 updated: 2026-10-12
 ---

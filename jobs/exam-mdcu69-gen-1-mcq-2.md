@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/1v-A_fwKjIxZKTSAHsc9PytLF3yRccCZv"
 source: "Drive: Surgery Group/job-files/exam-mdcu69-gen-1-mcq-2/paper - Copy of AC MCQ Sx Rotate 1 MDCU 69 Chonburi.pdf"
 key_sources: []
-output: exams/mdcu69-gen-1-mcq/exam.md
+output: exams/gen-mcq/mdcu69-gen-1-mcq/exam.md
 checkpoint:
 updated: 2026-10-12
 ---

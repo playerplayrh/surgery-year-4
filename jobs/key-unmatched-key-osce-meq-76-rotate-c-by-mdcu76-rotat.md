@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/1-EauC84Pjys0mQpkAkKH1PdWKgSgIj41"
 source: "Drive: Surgery Group/job-files/key-unmatched-key-osce-meq-76-rotate-c-by-mdcu76-rotat/key to match - Key OSCE MEQ 76 rotate C (By MDCU76 rotate D).pdf"
 key_sources: []
-output: exams/mdcu76-sx-c-osce/exam.md, exams/mdcu76-sx-c-meq/exam.md
+output: exams/osce/mdcu76-sx-c-osce/exam.md, exams/meq/mdcu76-sx-c-meq/exam.md
 checkpoint:
 updated: 2026-11-25
 ---

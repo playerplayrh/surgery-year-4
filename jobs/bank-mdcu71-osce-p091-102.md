@@ -11,7 +11,7 @@ scan_pages: 2
 files: "https://drive.google.com/drive/folders/1yhZIdFyvfr1lKvw_rgzjPhST0QBz0-ze"
 source: "Drive: Surgery Group/job-files/bank-mdcu71-osce-p091-102/paper - Sx (OSCE) (pages 91-102).pdf"
 key_sources: []
-output: exams/bank-mdcu71-osce/
+output: exams/osce/
 checkpoint: "all done: MDCU66 R3 (13) and R4 (12 OSCE + 11 MEQ), MDCU65 R1 (13 items), R2 (15), R3 (13)"
 updated: 2026-11-25
 ---

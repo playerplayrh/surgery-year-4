@@ -11,7 +11,7 @@ scan_pages: 0
 files: "Drive: Surgery Group/sources/AC additional"
 source: "Drive: Surgery Group/sources/AC additional/AC 77 GEN SX/AC 77C Gen Sx MCQ.pdf"
 key_sources: ["Drive: Surgery Group/sources/AC additional/Key AC Sx by MDCU77-20261014T141809Z-1-001.zip > AC Sx 77 Ro C Key solution.docx"]
-output: exams/mdcu77-gen-c-mcq/exam.md
+output: exams/gen-mcq/mdcu77-gen-c-mcq/exam.md
 checkpoint: "all done: 81 questions (Q1-78, 3 repeated numbers)"
 updated: 2026-10-15
 ---
