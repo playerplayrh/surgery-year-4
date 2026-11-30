@@ -11,7 +11,7 @@ scan_pages: 4
 files: "https://drive.google.com/drive/folders/1BYxOg2jrpSswGk-cmBNsfajfE6sNMDo0"
 source: "Drive: Surgery Group/job-files/exam-mdcu72-gen-c-osce/paper - OSCE Surgery Rotate C.pdf"
 key_sources: []
-output: exams/mdcu72-gen-c-osce/exam.md
+output: exams/osce/mdcu72-gen-c-osce/exam.md
 checkpoint: "all done: 12 stations, students' suggestions, 16 pictures"
 updated: 2026-11-25
 ---

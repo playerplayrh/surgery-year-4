@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/1fEcT4DMuG_59Se161Z8Z3Gk0-ZvvhvyA"
 source: "Drive: Surgery Group/job-files/exam-mdcu72-subspe-a-mcq/paper - MDCU 72A Subspe surgery MCQ.pdf"
 key_sources: []
-output: exams/mdcu72-subspe-a-mcq/exam.md
+output: exams/subspe-mcq/mdcu72-subspe-a-mcq/exam.md
 checkpoint: "all done: 26 questions (24 numbered + 2 unnumbered), 3 pictures kept, no key"
 updated: 2026-11-25
 ---

@@ -11,7 +11,7 @@ scan_pages: 0
 files: "Drive: Surgery Group/sources/AC additional"
 source: "Drive: Surgery Group/sources/AC additional/AC 77 GEN SX/AC 77A Gen Sx MCQ.pdf"
 key_sources: ["Drive: Surgery Group/sources/AC additional/Key by MDCU78D-20261014T141813Z-1-001.zip > Key AC77 RoA MCQ Gen Sx.docx"]
-output: exams/mdcu77-gen-a-mcq/exam.md
+output: exams/gen-mcq/mdcu77-gen-a-mcq/exam.md
 checkpoint: "all done: Q1-73 (no Q67)"
 updated: 2026-10-15
 ---

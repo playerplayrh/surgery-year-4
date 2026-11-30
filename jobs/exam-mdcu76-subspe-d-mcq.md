@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/1F2suZjz4_fktxnjkEJ1j2nWyTsJryl6G"
 source: "Drive: Surgery Group/job-files/exam-mdcu76-subspe-d-mcq/paper - MCQ subse sx rotate D 76.pdf"
 key_sources: ["Drive: Surgery Group/job-files/exam-mdcu76-subspe-d-mcq/key - key MCQ sub spe 76 rotate D.pdf"]
-output: exams/mdcu76-subspe-d-mcq/exam.md
+output: exams/subspe-mcq/mdcu76-subspe-d-mcq/exam.md
 checkpoint: "all done: Q1-75 with the student's annotated key"
 updated: 2026-11-25
 ---

@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/17rDqBARexss-t7nymITrirsUs4J7HUhi"
 source: "Drive: Surgery Group/job-files/exam-mdcu70-gen-2-mcq/paper - Copy of GEN Sur MCQ Rotate2 MDCU70.pdf"
 key_sources: []
-output: exams/mdcu70-gen-2-mcq/exam.md
+output: exams/gen-mcq/mdcu70-gen-2-mcq/exam.md
 checkpoint: "all done: 50 questions + 3 xx"
 updated: 2026-10-12
 ---

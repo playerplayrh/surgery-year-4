@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/1IY1XUQTBaHxvXeRJfc2VuqxZyRaPGRY2"
 source: "Drive: Surgery Group/job-files/exam-mdcu74-subspe-c-mcq/paper - AC MDCU 74 Rotate C MCQ - Sx Subspecialty.pdf"
 key_sources: []
-output: exams/mdcu74-subspe-c-mcq/exam.md
+output: exams/subspe-mcq/mdcu74-subspe-c-mcq/exam.md
 checkpoint: "all done: 39 items, no key"
 updated: 2026-11-25
 ---

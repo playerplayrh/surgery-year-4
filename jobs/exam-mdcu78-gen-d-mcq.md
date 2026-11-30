@@ -11,7 +11,7 @@ scan_pages: 0
 files: "Drive: Surgery Group/sources/AC additional"
 source: "Drive: Surgery Group/sources/AC additional/AC & Key MDCU 78.zip > AC 78 GenSx rotate D.pdf"
 key_sources: ["Drive: Surgery Group/sources/AC additional/AC & Key MDCU 78.zip > Key MCQ GenSx rotate D.docx"]
-output: exams/mdcu78-gen-d-mcq/exam.md
+output: exams/gen-mcq/mdcu78-gen-d-mcq/exam.md
 checkpoint: "all done: 87 questions, 24 topics"
 updated: 2026-10-15
 ---

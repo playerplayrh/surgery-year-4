@@ -4,7 +4,7 @@
     python3 scripts/exam_map.py                 writes exam-map/index.html
     python3 scripts/exam_map.py --out map.html
 
-Reads exams/<set>/exam.md (General Sx papers and every OSCE/MEQ paper; subspecialty MCQ papers
+Reads exams/<kind>/<set>/exam.md (General Sx papers and every OSCE/MEQ paper; subspecialty MCQ papers
 are kept apart) and the tags in exam-map/tags/<set>.md ('- Q12 | topic | asks | concept | subtopic | read', the last three optional),
 plus INDEX.md for the organ system of each topic. The map shows breadth: a topic asked once
 counts as much as one asked every year. Each topic shows which cohorts and formats asked it,
@@ -67,7 +67,7 @@ def readiness(root, topics):
 def collect(root):
     systems = load_topic_systems(root) or {}
     papers, questions = [], []
-    for f in sorted((root / "exams").glob("*/exam.md")):
+    for f in sorted((root / "exams").glob("*/*/exam.md")):
         fm, body, _ = split_front_matter(read_text(f))
         fm = fm or {}
         code = fm.get("exam_set") or f.parent.name

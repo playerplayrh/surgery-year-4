@@ -1,4 +1,4 @@
-<!-- OSCE exam. exams/<set-code>/exam.md, front-matter per templates/front-matter.md with exam_format: osce -->
+<!-- OSCE exam. exams/<kind>/<set-code>/exam.md, front-matter per templates/front-matter.md with exam_format: osce -->
 <!-- Same rules as templates/exam.md: original numbers, immutable stems, honest answer_source. OSCE/MEQ papers are combined surgery papers (General Surgery + subspecialty), filed whole: see CLAUDE.md. -->
 
 ## Q<n> (original no. <n>)

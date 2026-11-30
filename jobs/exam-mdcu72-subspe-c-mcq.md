@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/11pj979Uw7EWoaRhe8eKxJGYPSczNUTF8"
 source: "Drive: Surgery Group/job-files/exam-mdcu72-subspe-c-mcq/paper - AC Subspecialty Rotate C.pdf"
 key_sources: []
-output: exams/mdcu72-subspe-c-mcq/exam.md
+output: exams/subspe-mcq/mdcu72-subspe-c-mcq/exam.md
 checkpoint: "all done: 11 questions (10 numbered + 1 unnumbered), no pictures, no key"
 updated: 2026-11-25
 ---

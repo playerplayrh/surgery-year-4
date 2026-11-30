@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/1SKpeUbhYDgPA50m0o8Pbcir7NuC_tZgN"
 source: "Drive: Surgery Group/job-files/exam-mdcu72-gen-a-osce-meq/paper - OSCE+MEQsurgery(rotate72A).pdf"
 key_sources: []
-output: exams/mdcu72-gen-a-osce/exam.md, exams/mdcu72-gen-a-meq/exam.md
+output: exams/osce/mdcu72-gen-a-osce/exam.md, exams/meq/mdcu72-gen-a-meq/exam.md
 checkpoint: "all done: OSCE 1-9 + 11, MEQ 1-12"
 updated: 2026-10-12
 ---

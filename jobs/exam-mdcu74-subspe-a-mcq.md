@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/1KKN_7C3iW4eJ8K5kEqS5GqDXk82muxfj"
 source: "Drive: Surgery Group/job-files/exam-mdcu74-subspe-a-mcq/paper - AC MCQ Subspecialty Surgery MDCU 74 Rotation A.pdf"
 key_sources: []
-output: exams/mdcu74-subspe-a-mcq/exam.md
+output: exams/subspe-mcq/mdcu74-subspe-a-mcq/exam.md
 checkpoint: "all done: 26 questions, no key"
 updated: 2026-11-25
 ---

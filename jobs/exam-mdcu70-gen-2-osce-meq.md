@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/1YZDmhYS66hiuQwIMoSq4EKFx2gyRUhcp"
 source: "Drive: Surgery Group/job-files/exam-mdcu70-gen-2-osce-meq/paper - Copy of OSCE&MEQ surgery R2 MDCU70.pdf"
 key_sources: []
-output: exams/mdcu70-gen-2-osce/exam.md, exams/mdcu70-gen-2-meq/exam.md
+output: exams/osce/mdcu70-gen-2-osce/exam.md, exams/meq/mdcu70-gen-2-meq/exam.md
 checkpoint: "all done: OSCE 1-6, 9, 10, 12; MEQ 1, 9-12, 14 + 6 xx"
 updated: 2026-10-12
 ---

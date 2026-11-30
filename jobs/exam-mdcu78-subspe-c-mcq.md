@@ -11,7 +11,7 @@ scan_pages: 0
 files: "Drive: Surgery Group/sources/AC additional"
 source: "Drive: Surgery Group/sources/AC additional/AC & Key MDCU 78.zip > AC Subspe MCQ by MDCU78.docx (first table)"
 key_sources: []
-output: exams/mdcu78-subspe-c-mcq/exam.md
+output: exams/subspe-mcq/mdcu78-subspe-c-mcq/exam.md
 checkpoint: "all done: Q1-7 (rows 8-100 empty)"
 updated: 2026-11-25
 ---

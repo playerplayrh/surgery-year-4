@@ -12,6 +12,26 @@ TAG_RE = re.compile(r"\[(L\s*\d+(?:\s*(?:-|–|,)\s*L?\s*\d+)*)\]")
 THAI_RE = re.compile(r"[฀-๿]")
 
 
+# exams/<kind>/<set>/exam.md; the kind follows from the set code (see exam_kind).
+EXAM_KINDS = ("gen-mcq", "subspe-mcq", "meq", "osce")
+
+
+def exam_kind(set_code):
+    """The exams/ folder a set belongs in: by the end of its code, and 'subspe' for MCQ sets."""
+    if set_code.endswith("-meq"):
+        return "meq"
+    if set_code.endswith("-osce"):
+        return "osce"
+    if set_code.endswith("-mcq") or re.search(r"-mcq-\d+$", set_code):
+        return "subspe-mcq" if "-subspe-" in set_code else "gen-mcq"
+    return None
+
+
+def exam_files(root):
+    """All exam.md files, in the four folders under exams/ (set code = parent folder name)."""
+    return sorted((root / "exams").glob("*/*/exam.md"))
+
+
 def read_text(path):
     return path.read_text(encoding="utf-8").replace("\r\n", "\n")
 

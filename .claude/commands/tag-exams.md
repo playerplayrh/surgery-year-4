@@ -9,7 +9,7 @@ complete tag file.
 1. Get the latest: switch to `main`, pull, create branch `tags/<YYYY-MM-DD>` (add `-2` if it exists).
 2. Find the work: run `python3 scripts/validate.py` and read the "no topic tags yet" note and the
    "not tagged yet" warnings. Show me the list and how many questions that is.
-3. For each paper, read exams/<set>/exam.md and write exam-map/tags/<set>.md:
+3. For each paper, read exams/<kind>/<set>/exam.md and write exam-map/tags/<set>.md:
    ```
    # Topic tags: <set>
    - Q1 | thyroid-mass | investigation | Thyroid nodule: first investigation (TFT, ultrasound, FNA) | Thyroid nodule, euthyroid: first test after TFT (ultrasound vs FNA vs scan) | BR 34; Chula ch6 p243-245

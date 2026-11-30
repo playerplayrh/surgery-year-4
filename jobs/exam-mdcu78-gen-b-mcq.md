@@ -11,7 +11,7 @@ scan_pages: 0
 files: "Drive: Surgery Group/sources/AC additional"
 source: "Drive: Surgery Group/sources/AC additional/AC & Key MDCU 78.zip > Gensx AC MCQ rotate B.pdf"
 key_sources: []
-output: exams/mdcu78-gen-b-mcq/exam.md
+output: exams/gen-mcq/mdcu78-gen-b-mcq/exam.md
 checkpoint: "all done: Q1-10 (rest empty)"
 updated: 2026-10-15
 ---

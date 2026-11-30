@@ -239,8 +239,8 @@ def cmd_topic(root, a):
     if qs:
         src = {}
         for s, *_ in qs:
-            fm = root / "exams" / s / "exam.md"
-            if fm.is_file():
+            fm = next(iter((root / "exams").glob(f"*/{s}/exam.md")), None)
+            if fm and fm.is_file():
                 src[s] = (split_front_matter(read_text(fm))[0] or {}).get("answer_source", "")
         print(f"exam questions tagged ({len(qs)}):")
         for s, n, asks, concept in qs:

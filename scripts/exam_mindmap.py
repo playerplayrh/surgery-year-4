@@ -16,7 +16,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from mdutil import SIGNATURE_COHORT, SIGNATURE_MARK, read_text  # noqa: E402
+from mdutil import SIGNATURE_COHORT, SIGNATURE_MARK, exam_kind, read_text  # noqa: E402
 from validate import in_exam_map, load_topic_systems, parse_tags_full  # noqa: E402
 
 REPO_URL = "https://github.com/playerplayrh/surgery-year-4/blob/main/"
@@ -42,6 +42,7 @@ def collect(root):
         for _, q, topic, asks, con, sub, rd in parse_tags_full(read_text(tf)):
             rows.append({"set": code, "q": q, "topic": topic, "asks": asks, "concept": con or "not labelled yet",
                          "sub": sub, "read": rd,
+                         "path": f"exams/{exam_kind(code)}/{code}/exam.md",
                          "cohort": cohort(code), "system": systems.get(topic, "Other")})
     return systems, rows
 
@@ -109,7 +110,7 @@ def page(system, rows):
             out += [f"### {c_mark}{con} · {len(cq)}", "", "| Question | Type | What it asks | Read |", "| --- | --- | --- | --- |"]
             for r in sorted(cq, key=lambda r: (r["set"], r["q"]), reverse=True):
                 star = f"{mark} " if r["cohort"] == sig else ""
-                link = f"[{star}{r['set'].replace('-mcq', '')} Q{r['q']}]({REPO_URL}exams/{r['set']}/exam.md)"
+                link = f"[{star}{r['set'].replace('-mcq', '')} Q{r['q']}]({REPO_URL}{r['path']})"
                 out.append(f"| {link} | {r['asks']} | {cell(r['sub'])} | {cell(r['read'])} |")
             out.append("")
     return "\n".join(out) + "\n"

@@ -11,8 +11,8 @@ scan_pages: 1
 files: "https://drive.google.com/drive/folders/1PxICZ3JIXM13cSs1wYDqnI6U6Y9Z5hbw"
 source: "Drive: Surgery Group/job-files/exam-mdcu69-gen-3-osce-meq/paper - Copy of AC OSCE MEQ Surgery Rotate 3.pdf"
 key_sources: []
-output: exams/mdcu69-gen-3-osce/exam.md
-checkpoint: "all done: 12 OSCE stations + 11 MEQ (two sets; MEQ in exams/mdcu69-gen-3-meq), no key, 18 pictures"
+output: exams/osce/mdcu69-gen-3-osce/exam.md
+checkpoint: "all done: 12 OSCE stations + 11 MEQ (two sets; MEQ in exams/meq/mdcu69-gen-3-meq), no key, 18 pictures"
 updated: 2026-11-25
 ---
 

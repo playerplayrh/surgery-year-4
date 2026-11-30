@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/1RxIIsMpVBSFOMv5_rryNN2EDZht35Ru4"
 source: "Drive: Surgery Group/job-files/exam-mdcu70-subspe-3-mcq/paper - Copy of sub special MCQ MDCU70 Rotate3..pdf"
 key_sources: []
-output: exams/mdcu70-subspe-3-mcq/exam.md
+output: exams/subspe-mcq/mdcu70-subspe-3-mcq/exam.md
 checkpoint: "all done: 32 questions (27 numbered + 5 unnumbered), 1 picture kept"
 updated: 2026-11-25
 ---

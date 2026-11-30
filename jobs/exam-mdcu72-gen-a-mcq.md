@@ -11,7 +11,7 @@ scan_pages: 0
 files: "https://drive.google.com/drive/folders/1dW4c8_GcxHYoJ0L3NrCrTund01pQ_TKX"
 source: "Drive: Surgery Group/job-files/exam-mdcu72-gen-a-mcq/paper - AC72A MCQ general surgery.pdf"
 key_sources: []
-output: exams/mdcu72-gen-a-mcq/exam.md
+output: exams/gen-mcq/mdcu72-gen-a-mcq/exam.md
 checkpoint: "all done: 42 numbered + 2 repeated + 3 unnumbered"
 updated: 2026-10-12
 ---

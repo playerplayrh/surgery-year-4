@@ -11,7 +11,7 @@ scan_pages: 8
 files: "https://drive.google.com/drive/folders/1LntExqdWySz2N6QfUg-QFdIXrphb1DJI"
 source: "Drive: Surgery Group/job-files/bank-ac-mcq-p241-270/paper - 01.1_MCQs (pages 241-270).pdf"
 key_sources: ["Drive: Surgery Group/job-files/_shared-keys/01.4_MCQs Key 3.pdf", "Drive: Surgery Group/job-files/_shared-keys/01.3_MCQs Key 2.pdf", "Drive: Surgery Group/job-files/_shared-keys/01.2_MCQs Key 1.pdf", "Drive: Surgery Group/job-files/_shared-keys/01.5_MCQs Key 4.pdf"]
-output: exams/bank-ac-mcq/
+output: exams/gen-mcq/
 checkpoint:
 updated: 2026-10-12
 ---

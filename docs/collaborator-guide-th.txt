@@ -268,7 +268,7 @@ verify (ทำให้ไฟล์เป็น human-verified)
   raw/<ชื่อ>/            ต้นฉบับที่ไม่แก้คำ
   notes/<topic>/         case note และ concept note
   facts/<topic>/         facts ทีละบรรทัด, _merged.md = รวมทุกคน (สร้างอัตโนมัติ ห้ามแก้มือ)
-  exams/<set>/           ข้อสอบแต่ละชุด + รูป
+  exams/<kind>/<set>/     ข้อสอบแต่ละชุด + รูป (kind = gen-mcq, subspe-mcq, meq, osce)
   digests/, synthesis/   สรุปสั้น และสรุปรวมข้าม G
   ward-guide/            survival guide และ tips ชีวิต ward
   textbook/<book>/       ตำราที่แกะออกมาทั้งเล่ม (เช่น chula-black-1)

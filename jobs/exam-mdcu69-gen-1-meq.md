@@ -11,7 +11,7 @@ scan_pages: 4
 files: "https://drive.google.com/drive/folders/1echjMe5wfuyR8zaChJ3jq2gutmt5ptJl"
 source: "Drive: Surgery Group/job-files/exam-mdcu69-gen-1-meq/paper - Copy of AC MEQ Sx Rotate 1 MDCU 69.pdf"
 key_sources: []
-output: exams/mdcu69-gen-1-meq/exam.md
+output: exams/meq/mdcu69-gen-1-meq/exam.md
 checkpoint: "all done: 14 questions, no key, 11 pictures"
 updated: 2026-11-25
 ---

@@ -11,7 +11,7 @@ scan_pages: 5
 files: "https://drive.google.com/drive/folders/1mVctJup-7IAOENljh7ZreHApGHvyhVcy"
 source: "Drive: Surgery Group/job-files/bank-mdcu71-subspe-p001-030/paper - Sx (Subspecialties) แอคเปล่า รวม 71-72 (pages 1-30).pdf"
 key_sources: []
-output: exams/bank-mdcu71-subspe-r1-mcq/exam.md and exams/bank-mdcu71-subspe-r2-mcq/exam.md
+output: exams/subspe-mcq/mdcu71-subspe-r1-mcq/exam.md and exams/subspe-mcq/mdcu71-subspe-r2-mcq/exam.md
 checkpoint: "pages 4-23 done: MDCU71 rotate A (pages 4-11, 21 q, screenshots), MDCU71 R1 and R2; pages 2-3 and 24-30 are typed copies of exams already in the repo (72C, 70 R1, 70 R2) and were not redone"
 updated: 2026-11-25
 ---
