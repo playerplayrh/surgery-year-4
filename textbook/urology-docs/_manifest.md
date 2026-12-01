@@ -7,7 +7,7 @@ Not a single book: each row is a separate document, so page ranges restart at 1 
 | document | pages | file | status | figures | notes |
 | --- | --- | --- | --- | --- | --- |
 | Urological Symptomatology.pdf | 1-17 | 01-subspe-urological-symptomatology.md | extracted | 0 | scanned; ศ.นพ.พิชัย บุณยะรัตเวช; no figures |
-| Urinary tract infection พ.เกรียงศักดิ์.pdf | 1-15 | — | pending | 0 | |
+| Urinary tract infection พ.เกรียงศักดิ์.pdf | 1-15 | 02-subspe-urinary-tract-infection.md | extracted | 0 | scanned; PDF pages 1 and 2 are two scans of the same printed page; no figures |
 | Genitourinary trauma พ.เกรียงศักดิ์.pdf | 1-13 | — | pending | 0 | |
 | เนื้องอกทางเดินปัสสาวะ.pdf | 1-28 | — | pending | 0 | scanned |
 | Non-Traumatic Urologic.pdf | 1-46 | — | pending | 0 | scanned |
