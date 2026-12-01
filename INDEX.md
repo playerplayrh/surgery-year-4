@@ -212,6 +212,7 @@ General Sx or OSCE/MEQ papers ask them: give them an organ-system heading, not a
 | chula-black-1 | textbook/chula-black-1/35-subspe-pediatric-trauma.md | 1045-1056 | subspecialty-ped | ai-generated |
 | urology-docs | textbook/urology-docs/01-subspe-urological-symptomatology.md | 1-17 | subspecialty-uro | ai-generated |
 | urology-docs | textbook/urology-docs/02-subspe-urinary-tract-infection.md | 1-15 | subspecialty-uro | ai-generated |
+| urology-docs | textbook/urology-docs/03-subspe-genitourinary-trauma.md | 1-13 | subspecialty-uro | ai-generated |
 
 ## Yellow-form tracker (Docq)
 
