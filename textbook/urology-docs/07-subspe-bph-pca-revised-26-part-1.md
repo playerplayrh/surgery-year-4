@@ -210,7 +210,7 @@ IPSS ช่วยวัดความรุนแรงของอาการ
 
 **เป็นตำแหน่งที่พบมะเร็งต่อมลูกหมากส่วนใหญ่**
 
-BPH เริ่มใน transition zone และ periurethral tissue แม้จะเป็นสัดส่วนเล็กในชายหนุ่ม เมื่อโตขึ้นอาจกดท่อปัสสาวะหรือยื่นเข้ากระเพาะปัสสาวะเป็น intravesical prostatic protrusion ขณะที่ DRE คลำได้หลัก ๆ ที่ผิว posterior/peripheral zone จึงประเมินขนาดต่อมได้เพียงคร่าวๆ และมักประเมินต่ำเมื่อขนาดมาก [1]
+BPH เริ่มใน transition zone และ periurethral tissue แม้จะเป็นสัดส่วนเล็กในชายหนุ่ม เมื่อโตขึ้นอาจกดท่อปัสสาวะหรือยื่นเข้ากระเพาะปัสสาวะเป็น intravesical prostatic protrusion ขณะที่ DRE คลำได้หลัก ๆ ที่ผิว posterior/peripheral zone จึงประเมินขนาดต่อมได้เพียงคร่าว ๆ และมักประเมินต่ำเมื่อขนาดมาก [1]
 
 > **ข้อสอบและเวชปฏิบัติ** ต่อมที่คลำได้ “ไม่โตมาก” ไม่ตัด BPO และต่อมที่โตมากไม่จำเป็นต้องมีอาการมาก รูปร่าง ตำแหน่ง median lobe, dynamic tone และการทำงานของ detrusor มีผลต่ออาการอย่างสำคัญ
 
@@ -371,7 +371,7 @@ IPSS มี 7 คำถามอาการและ 1 คำถามคุณ
 
 ### 4.3 การตรวจร่างกายและ DRE
 
-ตรวจ suprapubic fullness, external genitalia, meatal stenosis/phimosis, lower-limb edema และระบบประสาทแบบมุ่งเป้า DRE ประเมิน texture, nodularity, tenderness และขนาดคร่าวๆ แต่ความสัมพันธ์กับปริมาตรจริงต่ำ โดยเฉพาะต่อมที่ใหญ่ DRE มักประเมินต่ำกว่าความจริง จึงไม่ควรใช้ DRE เดี่ยวเพื่อกำหนดปริมาตรสำหรับ 5-ARI หรือหัตถการ [1]
+ตรวจ suprapubic fullness, external genitalia, meatal stenosis/phimosis, lower-limb edema และระบบประสาทแบบมุ่งเป้า DRE ประเมิน texture, nodularity, tenderness และขนาดคร่าว ๆ แต่ความสัมพันธ์กับปริมาตรจริงต่ำ โดยเฉพาะต่อมที่ใหญ่ DRE มักประเมินต่ำกว่าความจริง จึงไม่ควรใช้ DRE เดี่ยวเพื่อกำหนดปริมาตรสำหรับ 5-ARI หรือหัตถการ [1]
 
 ### 4.4 Urinalysis, PSA และ renal function
 
@@ -452,7 +452,7 @@ impairment/hydronephrosis หรือ clinical indication; ไม่จำเ�
 | **กลุ่มยา** | **ผู้ป่วยที่เหมาะ** | **สิ่งที่ได้** | **ข้อควรระวัง/ติดตาม** |
 | --- | --- | --- | --- |
 | **Alpha-1 blocker** | moderate-severe LUTS ต้องการบรรเทาเร็ว ไม่ขึ้นกับขนาดต่อมในระยะสั้น | ลด IPSS/เพิ่ม flow ภายในวัน-สัปดาห์ แต่ไม่ลดขนาดต่อมหรือป้องกัน AUR/ผ่าตัด | เวียนศีรษะ orthostatic hypotension, IFIS, ejaculatory dysfunction โดยเฉพาะ tamsulosin/silodosin; ทบทวน 4-6 สัปดาห์ |
-| **5-ARI** | ต่อมโต/เสี่ยง progression เช่น prostate >ประมาณ 30-40 mL หรือ PSA เป็นตัวแทนปริมาตร | ค่อยๆ ลดขนาดต่อมและความเสี่ยง AUR/ผ่าตัด เห็นผลชัดหลังหลายเดือน | libido ลด ED EjD, gynecomastia; PSA ลด ~50% ใน 6-12 เดือน; ต้องใช้ระยะยาว |
+| **5-ARI** | ต่อมโต/เสี่ยง progression เช่น prostate >ประมาณ 30-40 mL หรือ PSA เป็นตัวแทนปริมาตร | ค่อย ๆ ลดขนาดต่อมและความเสี่ยง AUR/ผ่าตัด เห็นผลชัดหลังหลายเดือน | libido ลด ED EjD, gynecomastia; PSA ลด ~50% ใน 6-12 เดือน; ต้องใช้ระยะยาว |
 | **Alpha + 5-ARI** | อาการปานกลาง-รุนแรงและต่อมโต/เสี่ยง progression | บรรเทาเร็วและลด progression ดีกว่า monotherapy บางกลุ่ม | ผลข้างเคียงรวมของสองกลุ่ม; อธิบายว่ารักษาระยะยาว |
 | **Antimuscarinic** | storage LUTS/OAB เด่น หลังตัด UTI และประเมิน emptying | ลด urgency frequency UUI | ปากแห้ง ท้องผูก cognitive burden ในผู้สูงอายุ; หลีกเลี่ยงเมื่อ PVR >150 mL ตาม EAU และติดตาม PVR |
 | **Beta-3 agonist** | storage LUTS/OAB เด่น ต้องการหลีกเลี่ยง anticholinergic burden | ลด urgency/frequency/UUI | ติดตามความดันและข้อห้ามเฉพาะยา; อาจใช้ add-on กับ alpha-blocker |
