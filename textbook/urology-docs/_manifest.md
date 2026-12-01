@@ -1,0 +1,15 @@
+# Manifest: Urology documents (collection of 7 teaching documents)
+Total pages: 366
+PDFs: kept outside the repo (not committed); the files are listed below by name. Page numbers in each row are PDF pages of that document, starting at 1.
+
+Not a single book: each row is a separate document, so page ranges restart at 1 per document. Rotation: Urology (subspecialty), topic subspecialty-uro.
+
+| document | pages | file | status | figures | notes |
+| --- | --- | --- | --- | --- | --- |
+| Urological Symptomatology.pdf | 1-17 | 01-subspe-urological-symptomatology.md | extracted | 0 | scanned; ศ.นพ.พิชัย บุณยะรัตเวช; no figures |
+| Urinary tract infection พ.เกรียงศักดิ์.pdf | 1-15 | — | pending | 0 | |
+| Genitourinary trauma พ.เกรียงศักดิ์.pdf | 1-13 | — | pending | 0 | |
+| เนื้องอกทางเดินปัสสาวะ.pdf | 1-28 | — | pending | 0 | scanned |
+| Non-Traumatic Urologic.pdf | 1-46 | — | pending | 0 | scanned |
+| BPH Dr.Julin.pdf | 1-169 | — | pending | 0 | typed text, นพ.จุลินทร์ โอภานุรักษ์, พ.ศ. 2569; to be compared with the next row |
+| Julin BPH PCA revised 26.pdf | 1-78 | — | pending | 0 | to be compared with the row above |
