@@ -674,3 +674,154 @@ cord⁽⁷˒⁹˒¹¹⁾ (ii) Incarcerated/strangulated inguinal hernia⁽¹²˒
 13. เมื่อการอักเสบได้ทุเลาลงแล้ว แผลสะอาด และมี healthy granulation tissue จึงพิจารณาทำการผ่าตัดปิดแผล ซึ่งอาจต้องใช้วิธีการโยกย้าย skin flap และ/หรือ partial thickness skin graft เข้าช่วย
 
 โดยทั่วไปเมื่อได้ทำการผ่าตัดสำรวจและเลาะตัดเนื้อเน่าตายออกได้หมดดีเพียงพอ ผู้ป่วยจะมีอาการดีขึ้นอย่างรวดเร็วทั้ง objectively และ subjectively เช่น ไข้ลดลง leukocytosis ลดลง mental status แจ่มใสขึ้น ฯลฯ หากอาการของผู้ป่วยไม่ดีขึ้นเลย หรือดีขึ้นไม่ถึงระดับที่คาดหวัง
+
+<!-- p.37 (printed: 38) -->
+ให้คิดไว้ก่อนเสมอว่าการผ่าตัดออกเนื้อเน่าตายยังไม่ดีเพียงพอ และ/หรือ ขอบเขตของพยาธิสภาพอาจอยู่ลึก/ซ่อนเร้น (เช่นอยู่ในบริเวณช่องท้อง หรือ retroperitoneum) ควรพิจารณาทำการผ่าตัดสำรวจซ้ำอีกครั้ง⁽³³⁾ ในกรณีเช่นนี้การตรวจสืบค้นเพิ่มเติมทางรังสีวินิจฉัยด้วย CT scan หรือ MRI อาจมีส่วนช่วยในการตัดสินใจ
+
+**การพยากรณ์โรค**
+- Fournier's gangrene กลุ่มซึ่งเชื้อโรคมาจากพยาธิสภาพในแหล่ง anorectal มีการพยากรณ์โรค (prognosis) ที่แย่กว่ากลุ่มซึ่งมีแหล่งที่มาของเชื้อโรคจาก urogenital หรือ dermal เนื่องจากส่วนใหญ่ (1) จะวินิจฉัยได้ล่าช้ากว่า โรคได้ดำเนินไปมากแล้ว (2) จึงมีการอักเสบเน่าตายของเนื้อเยื่อในขอบเขตที่กว้างกว่า และลึกกว่า เนื้อเยื่อได้ถูกทำลายมากกว่า และ (3) อาจมีการเน่าตายของกล้ามเนื้อ (myonecrosis) ร่วมด้วย ซึ่งทั้งหมดนี้มีผลส่งให้อัตราการเสียชีวิตของผู้ป่วยเพิ่มมากขึ้น ⁽¹¹˒³⁷⁾
+- ปัจจัยประกอบที่มีผลเพิ่มอัตราการเสียชีวิตของผู้ป่วย Fournier's gangrene คือ (1) Advanced age (2) Truncal involvement (3) Diabetes mellitus (4) Delay in diagnosis and/or treatment
+- **ปัจจัยหลักซึ่งสำคัญที่สุดต่ออัตราการมีชีวิตอยู่รอดของผู้ป่วย คือ aggressiveness ของ operative intervention** (ผ่าตัดสำรวจตัดออกทิ้งไปส่วน soft tissue และผิวหนังที่เน่าตายทั้งหมด) **ว่าทำได้ดีสมบูรณ์เพียงใด** ดังที่ Kaiser ได้เคยรายงานไว้ดังนี้ ⁽³⁸⁾
+
+| | Multiple incisions + antibiotics | Limited excision of necrotic tissue | Aggressive debridement on emergency basis |
+| --- | --- | --- | --- |
+| **Mortality rate** | 100% | 70% | 10% |
+
+**References**
+1. Wilson B. Necrotizing fasciitis. *Am Surg* 1952;18:416-31.
+2. McHenry CR, PiottrowskiJJ, Pentrinic D, et al. Determinants of mortality for necrotizing soft-tissue infections. *Ann Surg* 1995;221:558-65.
+3. Baurienne H. Sur une plaie contuse qui s'est terminee par le sphacele de la scrotum. *J Med Chir Pharm* 1764;20:251-6.
+4. Litchfield WR. The bittersweet demise of Herod the Great. *J R Soc Med* 1988;91:283-4.
+5. Fournier J-A. Gangrene foudroyante de la verge. *Semaine Medicale* 1883;3:345-8*.
+6. Meleney FL. Hemolytic streptococcus gangrene. *Arch Surg* 1924;9:317-64.
+7. Meleney FL. A differential diagnosis between certain types of infectious gangrene of the skin-with particular reference to hemolytic streptococcus gangrene and bacterial synergistic gangrene. *Surg Gynecol Obstet* 1933;56:847-67.
+
+<!-- p.38 (printed: 39) -->
+8. Gray JA. Gangrene of the genitalia as seen in advanced periurethral extravasation with phlegmon. *J Urol* 1960;84:740-5.
+9. Luckett WH. Large phagedenic ulcer of abdomen. *Ann Surg* 1909;50:605-8.
+10. Bubrick MP, Hitchcock CR. Necrotizing anorectal and perineal infections. *Surgery* 1979;86:655-62.
+11. Enriquez JM, Moreno S, et al. Fournier's syndrome of urogenital and anorectal origin. A retrospective, comparative study. *Dis Colon Rectum* 1987;30:33-7.
+12. Smith GL, Bunker CB, Dinneen MD. Fournier's gangrene. *Br J Urol* 1998;81:347-55.
+13. Osegbe DN, Akaiso OE, et al. Fournier's gangrene: infective gangrene of the genitalia. *Lagos J Surg* 1998;1:3-8
+14. Woodside JR. Necrotizing faciitis after neonatal circumcision. *Am J Dis Child* 1980;134:301-2.
+15. Adeyokunna AA. Fournier's syndrome in infants. A review od cases from Ibadan, Nigeria. *Clin Pediatr* 1983;22:101.
+16. Adams JR Jr, Mata JA, Et al. Fournier's gangrene in children. *Urology* 1990;35:439-41.
+17. Roberts DB, Hester LL Jr. Progressive synergistic bacterial gangrene arising from abscesses of the valva and Bartholin's gland duct. *Am J Obstet Gynecol* 1972;114:285-91.
+18. Addison WA, Livingood CH III, et al. Necrotizing fasciitis of vulva origin indiabetic patients. *Obstet Gynecol* 1984;63:473-9.
+19. Lowthian JT, Gillard LJ Jr. Postpartum necrotizing fasciitis. *Obstet Gynecol* 1980;56:661-3.
+20. Fahal AH, Hassan MA. Fournier's gangrene in Khartoum. *Br J Urol* 1988;61:541-4.
+21. Hejase MJ, Simonin JE, et al. Genital Fournier's gangrene: experience with 38 patients. *Urology* 1996;47:734-9.
+22. Asci R, Sirikaya S, et al. Fornier's gangrene: risk assessment and enzymatic debridement with lyophilized collagenese application. *Eur Urol* 1998;34:411-18.
+23. Clayton MD, Fowler JE Jr, et al. Causes, presentation and survival of fifty-seven patients with necrotizing faciitis of the masle genitalia. *Surg Gynecol Obstet* 1990;170:49-55.
+24. Wolach MD, Mc Dermott JP, et al. Treatment and complications of Fournier's gangrene. *Br J Urol* 1989;64:310-14.
+25. Slater DM, Smith GT, Mundy K, Diabetes mellitus with ketoacidosis presenting as Fournier's gangrene. *J Roy Soc Med* 1982;75:530-2.
+26. Baskin LS, Carroll PR, et al. Necrotizinf soft tissue infections of perineum and genitalia. Bacteriology, treatment and risk assessment. *Br J Urol* 1990;65:524-9.
+27. Eke N. Fornier's gangene: a review of 1726 cases. *Br J Surg* 2000;87:718-728.
+28. Bahlmann JCM, Fourie I, et al. Fournier's gangrene: necrotizung fasciitis of the male genitalia. *Br J Urol* 1983;55:85.
+29. Paty R, Smith AD. Gangrene and Fournier's gangrene. *Urol Cln North Am* 1992;19:149-62.
+30. Stone HH, Martin JD Jr. Synergistic necrotizing cellulitis. *Ann Surg* 1972;175:702-11.
+31. Musher DM, McKenzie SO. Infection due to staphylococcus aureus. *Medicine* 1977;56:383-409.
+32. Laucks SS. Fournier's gangrene. *Surg Clin N Am* 1994;74:1339-52.
+33. Scott S, Dawes R, Tate J. The practical management of Fournier's gangrene. *Ann R Coll Surg Engl* 1988;70:16.
+34. Dellinger E. Severe necrotizing soft tissue infections. *JAMA* 1981;246:1717.
+35. Sharifi R. Perineal necrotizing infection. *Curr Surg* 1990;47:1.
+36. Sutherland ME, Meyer AA. Necrotizing soft tissue infection. *Surg Clin North Am* 1994;74(3):591-607.
+37. Oh C, Lee C, Jacobson J. Necrotizing fasciitis of perineum. *Surgery* 1982;91:49.
+38. Kaiser R, Cerra F. Progressive necrotizing surgical infection-a unified approach. *J Trauma* 1981;21:349.
+
+<!-- p.39 (printed: 40) -->
+## 8. Priaprism
+องคชาตแข็งค้าง
+
+**ทบทวนความรู้พื้นฐาน**
+- *ภายใน* **Corprora cavernosa** *ซ้ายและขวาซึ่งเป็นส่วนสำคัญที่เกี่ยวกับการแข็งตัวขององคชาติ และ* **Corpus Spongiosum** *นั้นภายในประกอบด้วยช่องว่างเล็กๆ (Sinusoids) มากมายซึ่งติดต่อถึงกันได้ แต่ละ Sinosoid มีผนังเป็น smooth muscle และ Endothelium เป็นเยื่อบุภายใน (ทำให้ภายใน Corpora ขององคชาติมีลักษณะเหมือนฟองน้ำ)* ผนัง (Septum) ซึ่งแยก corpora cavernosa ออกเป็นซีกซ้ายและขวามีช่องโหว่มากมายทำให้ vascular spaces ของสอง corpora ติดต่อถึงกันได้ ผนังโดยรอบ Corpora ทั้งสองเป็น fascia "Tunica albuginea" ที่มีความแข็งแกร่งเป็นพิเศษสองชั้น ชั้นในเรียงตัวแบบ circular และชั้นนอกเรียงตัวแบบ longitudinal (รูปที่ 1D)
+- **Corpus spongiosum** ซึ่งมิได้ถูกท่อหุ้มด้วย Tunica Albuginea แบ่งออกได้สามส่วน (I) ส่วนต้น "bulbous" ซึ่งหนาและใหญ่ (ii) ส่วน middle ขนาดตบางเรียวเล็กลงและอยู่ ventral ต่อ corpora cavernosa (iii) ส่วน distal ขยายเป็น glans ครอบปลาย corpora cavernosa ทั้งสอง
+- **Buck's fascia** ห่อหุ้ม corpora cavernosa ทั้งสองโดยรอบ และทางด้าน ventral แยกตัวเป็นสองแผ่น (dorsal และ ventral) ห่อหุ้ม corpus spongiosum โดยรอบเช่นกัน
+- **เส้นเลือดแดงหลักซึ่งเลี้ยง** *corpora cavernosa แต่ละข้างมาจาก internal pudendal artery ซึ่งเมื่อให้แขนงไปเลี้ยงบริเวณฝีเย็บแล้วคงเหลือเป็น* common penile artery เส้นสั้นๆมาที่องคชาติ แล้วแยกตัวออกเป็นสามแขนงคือ (I) bulbourethral artery ไปเลี้ยง urethra, corpus spongiosum และ glans penis (ii) cavernosal artery เลี้ยง erectile body "corpus carvernosus" (iii) dorsal artery of penis ทอดตัวอยู่ทาง dorsal ในร่องระหว่าง corpora cavernosa ทั้งสองใต้ต่อ Buck's fascia แตกแขนงออกเป็น cavernous และ circumflex หลายเส้นไปเสริมเลี้ยง corpus cavernosus ส่วนปลายสุดไปเลี้ยง glans penis เชื่อมต่อกับแขนงจาก bulbourethral artery (รูปที่ 1A)
+- **เส้นเลือดดำหลักขององคชาติ** แบ่งออกได้เป็นสามส่วนคือ (I) เส้นเลือดดำเล็กๆหลายเส้นที่ใต้ glans penis รวมตัวกันเป็น deep dorsal vein เพียงเส้นเดียวทอดตัวอยู่ตรงกลางระหว่าง dorsal arteries ของ penis ในร่องทางด้าน dorsum ระหว่าง corpus cavernosa (ii) ที่ distal 2/3 ของ corpus cavernosa เส้นเลือดดำเล็กๆใน cavernous sinuses เทเข้า subtunica venous capillary plexuses และจาก plexus นี้จะมี Emissary veins ซึ่งวิ่งผ่านในแนวเฉียงระหว่างชั้นในและชั้นนอกของ tunica albuginea ไปเข้า circumflex veins ซึ่งเป็นแขนงของ deep dorsal vein เชื่อมต่อเข้ากับ Bulbourethral veins (iii) Emissary veins ทางด้าน ventral ของ Corpora cavernosa ติดต่อถึงได้กับ sinusoids ใน cavernosa spongiosum (iv) Emissary veins ที่ proximal 1/3 ของ corpora cavernosa รวมตัวกันเป็น Cavernous veins 2-5 เส้น แล้วเข้าร่วมกับ Crural vein จาก Root ของ penis และ bulbous veins จาก urethra เทเข้า internal pudendal vein ซึ่งเชื่อมต่อเข้ากับ periprotatic venous plexus (รูปที่ 1B)
+
+<!-- p.40 (printed: 42-43; the page shows "42 -" with a handwritten "43") -->
+**Definition**
+- **Priaprism** คือภาวะที่องคชาติแข็งตัวค้างอยู่นานเป็นชั่วโมงๆโดยไม่ยอมหดลง*ทั้งๆที่ไม่มีการเร้าหรือต้องการทางเพศ* และส่วนใหญ่มีอาการเจ็บปวด (ischemic pain) ในตัวองคชาติร่วมด้วย ในสภาวะเช่นว่านี้ผู้ป่วยอาจมีอาการปัสสาวะลำบากหรือปัสสาวะไม่ออกร่วมด้วย
+- Priaprism (สู่ไม่รู้ล้ม หรือ องคชาติแข็งค้าง) เป็นคำศัพท์ทางแพทย์ซึ่งมีรากศัพท์มาจากคำว่า Pria หรือ Priapus ในเทพนิยาย (Mythology) ของกรีก Priapus เป็นเทพเจ้าซึ่งมีองคชาติขนาดใหญ่เป็นสัญญลักษณ์พิเศษเฉพาะตัวและเป็นที่นับถือบูชาเกี่ยวกับ fertility และ sexual love
+
+**อุบัติการณ์**
+- Priaprism อาจเกิดได้ในทุกวัยจากสาเหตุที่ต่างกัน
+- ผู้ป่วยในวัยเด็กสาเหตุส่วนใหญ่คือ Leukemia หรือ Sickle-cell disease Priaprism
+- ในผู้ป่วยวัยหลัง puberty ไปแล้วส่วนใหญ่ไม่ทราบสาเหตุที่ชัดเจน
+- ในวัยสูงอายุสาเหตุส่วนใหญ่ของ Priaprism คือ Malignant neoplasm ที่แพร่กระจายเข้าไปในองคชาติ
+
+**สาเหตุ** Priaprism แบ่งออกได้เป็นสองกลุ่มตามสาเหตุซึ่งทำให้เกิด คือ
+- i. **Primary (Idiopathic)** ส่วนใหญ่ (60%) ของ priaprism เกิดขึ้นโดยที่สาเหตุยังไม่เป็นที่ทราบชัดเจน
+- ii. **Secondary** ส่วนน้อยของ priaprism เกิดขึ้นจากสาเหตุซึ่งเป็นที่ทราบชัดเจน ตัวอย่างสาเหตุที่พบได้บ่อยจากมากไปน้อย คือ
+  - a. Thromboembolic (Sickle-cell anemia, Leukemia, Fat-emboli)
+  - b. Traumatic บริเวณ Perineum และ Genitalia
+  - c. Neurogenic (Spinal cord lesion, Anesthesia)
+  - d. Malignant penile infiltration (Prostatic cancer, Bladder cancer)
+  - e. Oral Medication (Chlopromazine, Trazodone, Sildenafil)
+  - f. Intracavernous injection (Papaverine, Prostaglandin E1) เพื่อรักษาภาวะ erectile dysfunction
+
+**Priaprism** แบ่งออกได้เป็นสามกลุ่มตามกลไกซึ่งทำให้เกิดขึ้น คือ
+- *i.* **Low-flow (Veno-occlusive = Ischemic)** เพราะเลือดดำไม่สามารถไหลออกจาก corpora cavernosa ขององคชาติได้หรือไหลออกได้ช้าเกิดเลือดดำคั่งซึ่งยังผลให้องคชาติแข็งตัวค้างไม่ยอมหด ผลตามมาคือเลือดแดงไม่สามารถไหลเข้าไปได้เพียงพอจึงเกิดภาวะขาดอ๊อกซิเจน (Hypoxia) ของ corpora cavernosa ทำให้มีอาการปวดรุนแรง (Ischemic pain) ในตัวองคชาติร่วมด้วย ***ส่วนใหญ่ของปัญหา Priaprism เกิดโดยกลไกในลักษณะนี้***
+- **II.** **High-flow (Non-Ischemic)** เกิดจากการฉีกขาดของ Cavernous artery ภายใน Corpora carvernosa ทำให้เลือดแดงไหลเข้าในตัวองคชาติได้ในปริมาณมากกว่าปกติ แต่เลือดดำไหลออกได้ในปริมาณปกติ จึงมีเลือดแดงคั่งในตัวองคชาติมากยังผลให้องคชาติแข็งตัวไม่ยอมหด แต่ไม่มีภาวะ Hypoxia จึงไม่มีอาการปวดในตัวองคชาติ ส่วนน้อยของปัญหา Priaprism เกิดจากกลไกในลักษณะนี้ ต้นเหตุของ Priaprism ในกลุ่มนี้คือบาดเจ็บบริเวณ Perineal หรือ Genital Trauma
+- **iii.** **Malignant cells infiltration** มะเร็งต่อมลูกหมาก หรือ มะเร็งกระเพาะปัสสาวะอาจลุกลามแพร่กระจายเข้าไปใน corpora cavernosa ทำให้องคชาติมีลักษณะใหญ่และตั้งชี้คล้ายกับกำลังมีการแข็งตัว โดยที่อาจไม่มีอาการเจ็บปวดเลย
+
+<!-- p.41 (printed: 44) -->
+![รูปที่ 1 Anatomy of Penis (A-E)](images/urology-docs-05-p041-1.jpg)
+
+> **Caption (verbatim):** รูปที่ 1 Anatomy of Penis
+> **Text in image (verbatim):** A: Dorsal artery; Cavernous artery; Common penile artery; Bulbourethral artery; Helicine arteriole. B: Deep dorsal vein; Internal pudendal vein; Cavernosal vein; Crural vein; Periurethral vein; Circumflex vein; Urethral vein; Subtunical venous plexus. C: S2; S3; S4; Pudendal nerve (somatic); Cavernous nerve (autonomic). D: Dorsal nerve; Deep dorsal vein; Dorsal artery; Circumflex a., v.; Corpus cavernosum; Cavernous artery; Helicine arteriole; Emissary vein; Subtunical venous plexus; Tunica albuginea: inner circular layer, outer longitudinal layer; Bulbourethral v., a.; Corpus spongiosum; Urethra. E: Glans penis; Corpus cavernosum; Corpus spongiosum; Bulbospongiosus muscle; Ischiocavernosus muscle
+> **Description:** Five framed anatomical drawings. A (top left): side view of the penis in sagittal outline showing the arterial supply, with the dorsal artery, cavernous artery, common penile artery, bulbourethral artery and helicine arterioles labelled. B (left middle): the same outline showing the venous drainage (deep dorsal vein, internal pudendal vein, cavernosal vein, crural vein, periurethral vein, circumflex vein, urethral vein and the subtunical venous plexus). C (right middle): sagittal view of the pelvis and penis showing the sacral roots S2, S3, S4, the pudendal nerve (somatic) and the cavernous nerve (autonomic) reaching the penis. D (bottom left): cross-section of the penile shaft showing the two corpora cavernosa with sponge-like sinusoids, the septum, the corpus spongiosum with the urethra underneath, and the dorsal neurovascular structures on top, each labelled as listed. E (bottom right): view of the penis from below with the glans, corpora cavernosa and spongiosum and the bulbospongiosus and ischiocavernosus muscles at the root.
+> **Identifiers in image:** none
+
+<!-- p.42 (printed: 45) -->
+![รูปที่ 2 Mechanisms of erection (A-D)](images/urology-docs-05-p042-1.jpg)
+
+> **Caption (verbatim):** รูปที่ 2 — A. กลไกทางเคมีสามรูปแบบซึ่งควบคุม penile smooth muscle relaxation คือ (I) cGMP, (ii) cAMP. และ (iii) hyperpolarization. NA=noradrenaline, AD= adrenaline, β2-ADR = β2-adrenergic receptor, EP-R = prostaglandin E receptor, VIP-R = vasoactive intestinal peptide receptor, Na pump = Na⁺-K⁺ ATPase, NO = nitric oxide. B. ทฤษฎีกลไกการไหลเวียนของเลือดซึ่งก่อให้เกิดการแข็งตัวของอวัยวะเพศชาย. C. ลักษณะภายในของอวัยวะเพศชาย ในขณะที่ไม่มีการแข็งตัว (Flaccid). D. ลักษณะภายในของอวัยวะเพศชาย ในขณะที่แข็งตัว (Erection)
+> **Text in image (verbatim):** A: NITRERGIC; VIPERGIC; NO; VIP; Smooth muscle; VIP-R; NA; AD; β2-ADR; cGMP; cAMP; GTP; ATP; [Ca²⁺]; Hyperpolarization; PGE; EP-R; Na⁺ pump; K⁺ channel; K⁺; Endothelium; NO. B: Flaccid penis; Erect penis; Trabecula: smooth muscle, collagen, elastin; Tunica albuginea; Cavernosal artery; Dilated cavernosal artery; Interconnected lacunar spaces; Inflow; Helicine artery; Dilated helicine artery; Venule, subtunical space; Outflow; Compressed subtunical space. C: Tunica albuginea: outer longitudinal layer, inner circular layer; Emissary vein; Circumflex vein; Sinusoids; Helicine arteriole; Trabeculae
+> **Description:** A full page of four panels (the printed captions for A–D are placed beside or below each panel, transcribed above). A (top): a cell diagram of a penile smooth-muscle cell with a nitrergic nerve releasing NO and a vipergic nerve releasing VIP; arrows show NO raising cGMP (from GTP), VIP and prostaglandin E / β2-adrenergic stimulation raising cAMP (from ATP), both lowering intracellular Ca²⁺, and an Na⁺ pump and K⁺ channel causing hyperpolarization, with the endothelium below also releasing NO. B (middle): two oval cross-sections of the cavernous body side by side, "Flaccid penis" on the left with narrow cavernosal artery inflow and open venule outflow, and "Erect penis" on the right with the dilated cavernosal and helicine arteries, wide interconnected lacunar spaces and compressed subtunical venules reducing outflow. C (bottom left): histological-style drawing of the flaccid corpus cavernosum showing the tunica albuginea layers, sinusoids, helicine arterioles, emissary vein, circumflex vein and trabeculae. D (bottom right): the same view in erection, with the sinusoids widely dilated and the trabeculae thin.
+> **Identifiers in image:** none
+
+<!-- p.43 (printed: 46) -->
+**หลักการวินิจฉัย**
+1. ค่อนข้างชัดเจนอยู่แล้วจากประวัติการแข็งตัวขององคชาติอยู่เป็นระยะเวลายาวนานเป็นชั่วโมงๆไม่ยอมหดตัวลงโดยที่ไม่มีสิ่งเร้าหรือความต้องการทางเพศ ใน low-flow/ischemic priaprism จะมีอาการเจ็บปวดในองคชาติ และ อาจมีอาการถ่ายปัสสาวะด้วยความลำบากหรือถ่ายปัสสาวะไม่ออกร่วมด้วย
+2. ประวัติอื่นๆที่อาจช่วยชี้บ่งถึงสาเหตุของ priaprism
+3. ตรวจคลำได้พบ corpora cavernosa แข็งแน่น แต่ *corpus spongiosum และ glans penis ที่ปกตินุ่มและไม่เจ็บ ทั้งนี้เพราะพยาธิสภาพใน priaprism เกิดขึ้นกับ corpora cavernosa เท่านั้นมิได้เกิดกับ corpus spongiosum*
+4. **ที่สำคัญคือต้องวินิจฉัยแยกโรคให้ได้ระหว่าง (i) Low-flow/ischemic priaprism <u>ซึ่งเป็นภาวะฉุกเฉินอย่างแท้จริงที่ต้องรีบให้การรักษาอย่างเร่งด่วน"</u> กับ (ii) High-flow priaprism ซึ่งมิใช่ภาวะฉุกเฉินอย่างแท้จริง** หากไม่สามารถวินิจฉัยแยกสองสภาวะนี้ออกจากกันได้อย่างชัดเจนด้วย clinical features การวินิจฉัยแยกโรคอาจกระทำได้โดยใช้
+   - I. **การตรวจวัดระดับ blood gas** ในเลือดที่เจาะดูดได้จาก corpora cavernosa ในกรณี Lowflow (veno-occlusive/ischemiic) priaprism ค่าที่ตรวจได้จะคล้ายกับลักษณะค่า blood gas ในเลือดดำ ต่างจาก High-flow priaprism ซึ่งได้ค่า blood gas ในลักษณะของเลือดแดง หรือ
+   - II. **Color-coded duplex ultrasonography** ซึ่งเมื่อผลการตรวจพบว่าไม่มีการไหลเวียนของเลือดเข้าหรือออกจากองคชาติเลยบ่งชี้ถึง Low-flow priaprism แต่ในกรณี High-flow priaprism จะพบว่ามีการไหลเข้าของเลือดแดงเพิ่มมากขึ้น
+
+**หลักการรักษา**
+
+**1. Low-flow/ischemic priaprism** เป็นภาวะฉุกเฉินอย่างแท้จริงซึ่งต้องรีบวินิจฉัยและให้การรักษา เพราะการที่องคชาติแข็งตัวอยู่เป็นเวลานานไม่ยอมหดลงโดยที่ไม่มีสิ่งเร้าหรือความต้องการทางเพศซึ่งเนื่องมาจาก veno-occlusive/ischemic นั้นทำให้เกิดภาวะ Hypoxia ภายใน corpora cavernosa ยังผลให้เลือดซึ่งขาด oxygen ที่คั่งอยู่มีสีดำเข้มขึ้น มีความข้นและหนืดเพิ่มมากขึ้น ร่วมกับการบวมของ vascular channels ทำให้เกิดการอุดตัน (Thrombosis) ตามมา และท้ายที่สุดหากไม่ได้รับการรักษาเกิดเป็น fibrosis ภายใน corpora cavernosa การรักษาจะได้ผลดีในกรณีที่ภาวะ hypoxia ภายใน corpora cavernosa ไม่รุนแรงมาก กล่าวคือ priaprism ที่เป็นมาไม่เกิน 12 ชั่วโมง
+
+วิธีการรักษาขั้นต้น ประกอบด้วย
+- i. การดูดเอาออกเลือดเสียที่คั่งใน corpora cavernosa โดยมีขั้นตอนดังนี้ (a) ใช้เข็มขนาดใหญ่ 16-18 F แทงที่ปลายองคชาติทะลุผ่าน glans penis เข้า corpora cavernosa (b) ดูดเลือดเสียที่ข้นดำออก และ (c) สูบล้างด้วย saline หรือ 10% heparinized saline จนเลือดเสียที่ข้นดำออกหมดไปและสังเกตเห็นเลือดดีสีแดงเริ่มออกมาแทน
+- ii. ฉีด 250-500 μgm Phenylephrine (ซึ่งมีฤทธิ์เป็น alpha adrenergic agonist) เข้าไปใน corpora cavernosa ทุกๆ 5 นาทีจนกว่าองคชาติจะหดตัวลง (หรือไม่เกิน 10 ครั้ง) เพื่อกระตุ้นให้ corporal smooth muscle หดตัวซึ่งอาจช่วยให้เลือดแดงไหลเข้าไปเลี้ยง corpora ได้ดีขึ้น ยาขนานอื่นที่อาจใช้ได้ในกรณีเช่นเดียวกันนี้คือ Epinephrine 10-20 μgm หรือ Ephedrine 50-100 mg
+
+<!-- p.44 (printed: 47) -->
+ยารับประทานซึ่งออกฤทธิ์ผ่านระบบไหลเวียนของเลือด เช่น Terbutaline อาจใช้รักษาได้ผลบ้างในกรณีที่ priaprism เป็นภาวะแทรกซ้อนในการรักษา erectile dysfunction ด้วย intracavernous injection
+- iii. หากการรักษาขั้นต้นด้วยวิธีการที่ได้กล่าวถึงแล้วไม่ประสบผลสำเร็จ หรือได้ผลชั่วคราวแล้วเกิด priaprism ซ้ำขึ้นอีกอย่างรวดเร็ว การรักษาขั้นต่อไปอาจต้องใช้วิธีการผ่าตัดเพื่อลัดทาง (Shunt) ให้เลือดที่คั่งใน corpora cavernosa ได้ไหลเวียนออกมาได้ด้วย (I) Glans-cavernosum shunt โดยวิธีซึ่งคิดริเริ่มโดย Ebbehoj⁽⁴⁾ (รูปที่ 3A) หรือที่ดัดแปลงโดย Al-Ghorab⁽⁵⁾ (รูปที่ 3B) หรือ Winter⁽⁶⁾ (รูปที่ 3C) (II) ในกรณีซึ่งเป็น priaprism อยู่เป็นเวลายาวนานเกิน 36 ชั่วโมง หรือ Glans-cavernosum shunt ไม่สามารถแก้ปัญหาได้ ควรทำ shunt ในระดับที่สูงขึ้นเช่น Spongiosum-cavernosum shunt ซึ่งคิดริเริ่มโดย Quackles⁽⁷⁾ (รูปที่ 3D) หรือ Saphenous vein-cavernosum shunt ซึ่งคิดริเริ่มโดย Grayhack⁽⁸⁾ (รูปที่ 3E)
+
+**2. High-flow/non-ischemic priaprism** มิใช่ภาวะฉุกเฉินอย่างแท้จริงเพราะไม่มีภาวะ hypoxia ของ corpora cavernosa การรักษาที่ได้ผลดีคือ angiographic embolization
+
+**3. Malignant (cells infiltration) priaprism** ให้การรักษาตามอาการ และรักษาโรค malignant neoplasm ซึ่งเป็นสาเหตุพื้นฐานด้วยเคมีหรือรังสีบำบัด
+
+<!-- p.45 (printed: 48) -->
+![รูปที่ 3 Shunt procedures for priapism (A-E)](images/urology-docs-05-p045-1.jpg)
+
+> **Caption (verbatim):** รูปที่ 3 Shunt procedures ในการรักษา Priaprism
+> **Text in image (verbatim):** A: Ebbohoj's Glans-Cavernosum Shunt; B: Al-Ghorab's Glans-Cavernosum shunt; C: Winter's Glans-Cavernosum Shunt; D: Quackle's Spongiosum-Cavernosum shunt; Proximal anastomosis of corpus spongiosum to corpus cavernosum; E: Grayhack's Saphenous-Cavernosum shunt; Long saphenous vein divided and anastomosed to corpus cavernosum
+> **Description:** Five drawings of shunt operations for priapism. A (top left): a blade held vertically being pushed through the glans toward the tip of the penis (Ebbehoj's glans-cavernosum shunt). B (top right): three longitudinal sections of the distal penis with thick arrows showing blood flow from the corpus cavernosum into the glans through the opening made by the shunt, with an inset cross-section and an inset of the finished closure with sutures at the corona (Al-Ghorab's shunt). C (bottom left): front view of the glans with two long needles/biopsy needles driven down through the glans into the two corpora cavernosa (Winter's shunt). D (bottom middle): view of the penis with the perineal incision where the corpus spongiosum is joined to the corpus cavernosum (Quackle's shunt). E (bottom right): the penis with the long saphenous vein taken from the thigh opening and anastomosed to the corpus cavernosum (Grayhack's shunt).
+> **Identifiers in image:** none
+
+<!-- p.46 (printed: 49) -->
+**References**
+1. Moncada S, Higgs A. The l-arginine-nitricoxide pathway. *NEJM* 1993;329:2002-2012.
+2. Burnett AL. Role of nitric oxide in the physiology of erection. *Biol Reprod* 1995;52:485-489.
+3. Boolell M, Allen MJ, Ballard. Et al. Sildenafil: An orally active type 5 cyclic GMP specific phosphodiesterase inhibitor for the treatment of penile erection dysfunction. *Int Impot Res* 1996;8:47-52.
+4. Ebbehoj J. A new operation for priaprism. *Scand J Plast Reconstr Surg* 1975;8:241.
+5. Ercole CJJ, Pontes JE, Pierce JM Jr. Changing surgical cocepts in treatment of priaprism. *J Urol* 1981;125:210
+6. Winter CC. Cure of idiopathic priaprism: new procedure for creating fistula between glans penis to corpora cavernosum. *Urology* 1976;8:389.
+7. Quackles R. Cure d'um los de priaprisme per anastome cavernosporgiense. *Acta Urol Belg* 1964;32:5.
+8. Grayhack JT, McCullough W, O'Conor VJ Jr, et al. Venous bypass to control priaprism. *Invest Urol* 1964;1:509.

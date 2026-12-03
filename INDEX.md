@@ -214,6 +214,7 @@ General Sx or OSCE/MEQ papers ask them: give them an organ-system heading, not a
 | urology-docs | textbook/urology-docs/02-subspe-urinary-tract-infection.md | 1-15 | subspecialty-uro | ai-generated |
 | urology-docs | textbook/urology-docs/03-subspe-genitourinary-trauma.md | 1-13 | subspecialty-uro | ai-generated |
 | urology-docs | textbook/urology-docs/04-subspe-urinary-tract-tumours.md | 1-28 | subspecialty-uro | ai-generated |
+| urology-docs | textbook/urology-docs/05-subspe-non-traumatic-urologic-emergencies.md | 1-46 | subspecialty-uro | ai-generated |
 
 ## Yellow-form tracker (Docq)
 
