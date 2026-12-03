@@ -496,3 +496,181 @@ cord⁽⁷˒⁹˒¹¹⁾ (ii) Incarcerated/strangulated inguinal hernia⁽¹²˒
    ส่วนใหญ่ของผู้ป่วย torsion spermatic cord พบว่าอัณฑะหมุนรอบแกนเป็นเกลียวอยู่ระหว่าง 360°-720° จากข้อมูลในเอกสารทางการแพทย์ที่รวบรวมได้ Sheldon ได้เคยรายงานไว้ว่าโอกาสที่อัณฑะจะอยู่รอดมีได้ 95% หากได้รับการรักษาภายในสี่ชั่วโมง 90% ภายในแปดชั่วโมง 80% ภายในสิบสองชั่วโมง และเพียง 10% หากเลยยี่สิบสี่ชั่วโมงไปแล้ว ⁽²²ᵉ⁾ การรักษาแบ่งออกได้เป็นสองรูปแบบ คือ
    - ก. **แก้ปัญหาเฉพาะหน้าชั่วคราว** ภาวะหมุนบิดเป็นเกลียวของ Spermatic cord ที่ขั้วอัณฑะเกิดขึ้นในลักษณะบิดเข้าใน "Medial rotation" ดังนั้นการรักษาแบบแก้ปัญหาชั่วคราวอาจทำได้โดยจับอัณฑะหมุนคลายเกลียว (Detorsion) ⁽²³⁻²⁵⁾ ออกไปทางตรงกันข้ามคือ "Lateral rotation" (รูปที่ 2) ทั้งนี้อาจใช้การฉีดยาระงับความรู้สึกเฉพาะที่ด้วย 1% lignocaine ในปริมาณ 10 cc ที่ spermatic cord ณ บริเวณ External inguinal ring ร่วมด้วย ซึ่งหากทำได้สำเร็จจะทำให้อาการเจ็บปวด และบวมลดลง ทำให้ไม่ต้องเร่งรีบในการผ่าตัดสำรวจเพื่อแก้ปัญหาอย่างถาวร
    - ข. **แก้ปัญหาอย่างถาวร** ด้วยการผ่าตัดสำรวจเพื่อ (I) เปิดและตัดออกบางส่วนของ tunica vaginalis sac เพื่อขจัดความผิดปกติในลักษณะของ bell clapper (ii) คลายการบิดเป็นเกลียวของ spermatic cord ที่ขั้วอัณฑะ และ (iii) เย็บผนังอัณฑะ ณ ตำแหน่งซึ่งห่างจาก Epididymis
+
+<!-- p.28 (printed: 28 29; the PDF page carries both numbers at the top right) -->
+ให้ติดกับผนังถุงอัณฑะสามจุด (Orchipexy: three-point fixation) ด้วยไหมเย็บละลายขนาดกลาง เช่น 000 เพื่อป้องกันมิให้อัณฑะหมุนรอบตัวเองได้อีก (รูปที่ 3) ***ทั้งนี้ต้องผ่าตัดสำรวจและทำ orchiopexy ของอัณฑะข้างตรงกันข้ามด้วย***⁽⁹˒⁷˒¹¹⁾ เพราะส่วนใหญ่ (>80%) ของอัณฑะข้างตรงกันข้ามซึ่งยังมิได้เกิด torsion นั้นมีความผิดปกติของ tunica vaginalis sac ในลักษณะ Bell Clapper ซึ่งเป็นปัจจัยนำอยู่ด้วยแล้วเช่นเดียวกัน⁽²⁶⁾ หากมิได้มีการผ่าตัดสำรวจและทำ orchiopexy โอกาสที่จะเกิด torsion ของอัณฑะข้างตรงกันข้ามตามมาในอนาคตมีได้มากกว่า 40%⁽²⁷⁾
+
+***หากในการผ่าตัดสำรวจ torsion spermatic cord แล้วพบว่าอัณฑะข้างนั้นไม่มีโอกาสอยู่รอดได้ควรตัดออกไป (orchidectomy) ไม่ควรเก็บไว้*** เพราะจากการศึกษาทั้งในสัตว์ทดลองและในผู้ป่วยพบว่าจะมีผลเสียต่อสรีระวิทยาในการสร้าง sperm ของอัณฑะข้างดีที่เหลืออยู่นั้นกล่าวคือทำให้ปริมาณ sperm ลดลงและคุณภาพไม่สมบูรณ์⁽²⁸⁻³²⁾ ทั้งนี้เชื่อว่าเป็นผลมาจากกระบวนการ autoimmune ทำให้มีการเปลี่ยนแปลงใน microcirculation ของอัณฑะข้างดีที่เหลืออยู่⁽³³⁾
+
+**2. Acute Epididymitis** เกิดขึ้นเมื่อเชื้อโรคจากพยาธิสภาพในหลอดปัสสาวะหรือต่อมลูกหมากย้อนทางเข้าไปใน vas deferens ไปถึง epididymis แล้วก่อให้เกิดการอักเสบอย่างรุนแรงเฉียบพลัน⁽³⁴⁾ ซึ่งให้อาการและอาการแสดงของ (i) ไข้สูง (ii) ปวดทั้งเฉพาะที่ scrotum และปวดร้าวไปตามแนวของ genitofemoral nerve (iii) บวมของ scrotal content และ spermatic cord (iv) แดงและร้อนต่อสัมผัสของ scrotal skin (v) ดรรชนีเลือดชี้บ่งภาวะอักเสบ พบเชื้อแบคทีเรียและ/หรือเมล็ดเลือดขาวในปัสสาวะ
+
+การรักษาประกอบด้วย
+- (i) Bed rest และหลีกเลี่ยง strenuous activity
+- (ii) ลดอาการปวด/ไข้ ด้วย ยาระงับไข้ ยาระงับปวด และยกอัณฑะให้ลอยสูงขึ้นโดยใช้ **Bellevue Bridge** (รูปที่ [number left blank in the scan]) และ/หรือฉีดยาระงับความรู้สึกเฉพาะที่รอบๆ spermatic cord ณ บริเวณ external inguinal ring ร่วมด้วย
+- (iii) ลดบวมและความรุนแรงของอาการปวดด้วยยากลุ่ม NSAIDS รับประทานหรือฉีดเข้ากล้าม
+- (iv) Antibiotics ขนาดซึ่งมีความไวต่อเชื้อแบคทีเรียประเภทแกรมลบ ในระยะแรกใช้ชนิดฉีดเข้าหลอดเลือดดำหรือเข้ากล้ามเนื้อ เมื่ออาการเริ่มทุเลาลงแล้วจึงเปลี่ยนเป็นชนิดรับประทาน
+- (v) ในกรณีซึ่ง Spermatic cord บวมมากอาจก่อให้เกิดสภาวะคล้าย Compartment syndrome กดบีบเส้นเลือดซึ่งนำเลือดไปเลี้ยงอัณฑะซึ่งยังผลให้เกิดภาวะขาดเลือดของอัณฑะได้ การผ่าตัดกรีดให้ขาด fascia ซึ่งห่อหุ้ม spermatic cord อาจช่วยป้องกันการสูญเสีย function ของอัณฑะได้
+
+**1. Torsion Testicular Appendages (รูปที่ 4)** ⁽¹˒¹³˒¹⁶⁾
+- (i) Symptomatic treatment ด้วยยาแก้ปวด และ warm compression เฉพาะที่ *แต่ทั้งนี้ต้องมั่นใจ 100% แล้วว่าได้ให้การวินิจฉัยที่ถูกต้อง*
+- (ii) หากไม่มั่นใจในการวินิจฉัย ไม่สามารถวินิจฉัยแยก Torsion spermatic cord ออกไปได้อย่างเด็ดขาด ควรใช้วิธีการผ่าตัดสำรวจทันที
+
+**4. Incarcerated/Strangulated hernia**: Incarceration เกิดขึ้นเมื่อ content ภายในถุงไส้เลื่อนออกมาติดค้างไม่สามารถดันให้กลับคืนผ่านรอยตีบแคบที่คอถุงไส้เลื่อนเข้าไปในช่องท้องได้ Strangulation เกิดขึ้นเมื่อ content ภายในถุงไส้เลื่อนซึ่งออกมาติดค้างอยู่เกิดการขาดเลือด (ischemia) ส่งผลให้เกิดการเน่าตายของ content ซึ่งติดค้างอยู่ในถุงไส้เลื่อนนั้น ***Incarcerated Hernia ควรได้รับการผ่าตัดรักษาทันที เพราะส่วนใหญ่จะมีการดำเนินของโรคต่อไปเป็น strangulated hernia อย่างรวดเร็ว***⁽¹²˒³⁵⁾
+
+<!-- p.29 (printed: 30; the page is rotated 90° in the scan) -->
+**ตารางที่ 5 Differential Diagnosis of Acute Scrotum**
+
+| Clinical Features | Torsion Spermatic cord | Torsion Appendage testis | Acute Epididymitis | Incarcerated Inguinal Hernia |
+| --- | --- | --- | --- | --- |
+| Age incidence | Preadolescence | Preadolescence; younger than torsion testis | Adolescence, Young adult | Infancy |
+| Onset of pain | Sudden, Severe | Sudden, Moderate; localized to upper pole of testis (blue dot) | Gradual, may become severe; early on limited to epididymis and cord | Sudden, severe; increase when testis lifted |
+| History | Trauma to scrotum, Cryptorchidism; Previous attack of similar pain | Trauma to scrotum | Concurrent UTI or Urethritis, Recent urologic instrumentation | Prematurity; Hernia noted on prior examination |
+| Groin Swelling | No; Except in case of cryptorchidism | No | No | Yes |
+| Mobility of Mass | Movable testis; **Increase of pain when lifted** | Fix at upper pole of testis | Movable testis; *relief of pain when lifted* (**Prehn's sign**) | Fix at groin |
+| Overlying skin redness | No, initially; Yes, after several hours | No, initially; Yes, after several hours but located to proximal scrotum | Yes | No |
+| Associated features | RLQ abdominal pain; Nausea, vomiting; Spermatic cord: *thickening but non-tender* | (blank) | Fever, Dysuria; *Urinalysis: Pyuria, Bacteriuria*; *Blood count: Leukocytosis*; Spermatic cord: **exquisitely tender** | Signs of Bowel obstruction, billious vomiting |
+| Position of Testis | Lies transverse, high in scrotum | Normal | Normal | Normal |
+| Cremasteric reflex | **Absence** | Present | Present | Present |
+| Radionuclide scan or Color-coded duplex ultrasonography | Testis/Epididymis: ↓ uptake; Scrotal skin: Normal uptake; later may increase uptake | Testis/Epididymis: Normal uptake with localized area of increase uptake near upper pole | Testis/Epididymis: ↑ uptake; Scrotal skin: ↑ uptake | Testis/Epididymis: Normal uptake; Scrotal skin: Normal uptake |
+
+<!-- p.30 (printed: 31) -->
+**References on Acute Scrotal Pain**
+1. Watkin NA, Reiger NA, Moisey CU: Is the conservative management of the acute scrotum justified on clinical grounds. *Brit J Urol* 1996; 787:623-27.
+2. Anderson PAM, Giacomantonio JM: The acutely painful scrotum in children: Review of 113 consecutive cases. *Can Med Assoc J.* 1985; 132:1153-55.
+3. Melekos MD, Asbach HW, Markou SA: Etiology of acute scrotum in 100 boys with regard to age distribution. *J Urol* 1988; 139:1023.
+4. Ben-Chaim J, Leibovitch I, Ramon J, et al: Etiology of acute scrotum at surgical exploration in children, adolescents and adults. *Eur Urol* 1992; 21:45-47.
+5. Anderson JB, Williamson RCN: Testicular torsion in Bristol a 25 year review. *Br J Surg* 1988; 75: 988-92.
+6. McCombe AW, Scobie WG: Torsion of scrotal content in children. *Br J Urol* 1988; 61: 148-150.
+7. O'Brien WM, Lynch JH. The acute scrotum. *American Family Physician* 1988;37(3)239-247.
+8. Anderson PAM, Giacomantonio JM, Schwartz RD: Acute scrotal pain in children: Prospective study of diagnosis and management. *Can J Surg* 1989; 32: 29-32.
+9. Leape LL: Testicular torsion. In Ashcraft KW(ed): *Pediatric Urology*, 1st ed. Philadelphia: WB Saunders; 1990 pp 429.
+10. Knight PJ, Vassy LE: The diagnosis and treatment of acute scrotum in children and adolescents. *Ann Surg* 1984; 200:664-73.
+11. Kogan J, Hadziselimovic F, Howards SS, Snyder HM III, Huff D: Acute and chronic scrotal swellings. In Gillenwater JY, Grayhack JT, Howards SS, Duckett JW(eds): *Adult and Pediatric Urology*, 3rd ed. St.Louis, Missouri: Mosby-Yearbook; 1996, pp 2634-74.
+12. Nakayama Don K, Rowe MI: Inguinal Hernia and the acute scrotum in infants and children. *Pediatr in Rev* 1989; 11:87.
+13. Hastie KJ, Charlton CAC: Indications for conservative management of acute scrotal pain in children. *Brit J Surg* 1990; 77:309-11.
+14. Lewis AG, Bukowski TP, Jarvis PD, Wacksman J, Sheldon CA: Evaluation of acute scrotum in emergency department. *J Pediatr Surg* 1995(2);30:277-82.
+15. Bennett S, Nicholson MSA, Little TM: Torsion of the testis: Why is the prognosis so poor ? *Brit Med J.* 1987;294:824.
+16. Dresner ML: Torsed appendage: Diagnosis and management; blue dot sign. *Urology* 1973; 1:63.
+17. Melloul M, Paz A, Lask D, Manes A, Mukamel E: The value of radionuclide scrotal imaging in the diagnosis of acute testicular torsion. *Br J Urol* 1995;76: 628-31.
+18. Middleton WD, Siegel BA, Melson GL: Acute scrotal disorders; Prospective comparison of Color Doppler US and testicular scintigraphy. *Radiology* 1990; 177(1):177-81.
+19. Rodriguez DD, Rodriguez WC, Rivera JJ, et al: Doppler ultrasound versus testicular scanning in the evaluation of the acute scrotum. *J Urol* 1981; 125:343
+20. Lerner RM, Mevorach RA, Hulbert WC, Rabinowitz R: Color Doppler Us in the evaluation of acute scrotal disease. *Radiology* 1990; 176; 355-58.
+20a. Sidhu PS. Clinical and imaging features of testicular torsion: Role of ultrasound. *Clinical Radiology* 1999;54:343.
+21. Landa HM, Gylus-Morin V, Mattery FR, et al: Detection of testicular torsion by magnetic resonance imaging in a rat model. *J Urol* 1988; 140:1178.
+22. Archer JS, Jones PL: Acute scrotum. In Reece RM(editor): *Manual of Emergency Pediatrics*, 4th ed. Philadelphia: WB Saunders; 1992 pp 293-300.
+22a. Kogan SJ. Acute and chronic scrotal swellings. *In*: Gillenwater JY *et al*. *Adult and Pediatric Urology*, 2nd edition. Chicago: Mosby-YearBook, 1991.
+22b. Herbener TE. Ultrasound in the assessment of the acute scrotum. *J Clin Ultrasound* 1996;24:405-421.
+22c. Patriquin HB, Yazbeck S, Trinh B *et al*. Testicular torsion in infants and children: Diagnosis with doppler sonography. *Radiology* 1993;188:781-785.
+22d. Luger GD, Siegel MJ. Color doppler sonography of the scrotum in children. *Am J Roentgenol* 1994;163:649.
+22e. Sheldon CA. Symposium on pediatric surgery. 1. Undescended testes and testicular torsion. *Surg Clin N Am* 1985;65:1303-1329.
+23. Haynes BE, Haynes VE: Manipulative detorsion: Beware the twist that does not turn. *J Urol* 1987; 137: 118-9.
+24. Davidson JM: Manual detorsion of testis using Xylocaine block. *Ann Emerg Med.* 1984; 13:482.
+25. Betts JM, Norris M, Cromie WJ, et al: Testicular detorsion using Doppler ultrasound monitoring. *J Pediatr Surg* 1983; 18: 607-10.
+
+<!-- p.31 (printed: 32) -->
+26. Bellinger MF. The blind-ending vas: Fate of the contralateral testes. *J Urol* 1985;133:644-645.
+27. Hadziselimovic F, Kogan SJ. Testes and Scrotum. *In*: Gillenwater JY, Grayhack JT, Howards SS *et al*. eds. *Adult and Pediatric Urology*, 1st ed. Chicago. Year Book Medical. 1987;1932-2000.
+28. Bartch G, Frank S, Marberger H *et al*. Testicular torsion: Late results with special regard to fertility and endocrine function. *J Urol* 1980;124:375-378.
+29. Krarup T. The testes after torsion. *Br J Urol* 1978;50:43-46.
+30. Barkley C, York JP, Badalament RA *et al*. Testicular torsion and its effect on contralateral testicle. *Investigative Urol* 1993;41:192.
+31. Ryan PC, Whelan CA, Gaffney EF *et al*. The effect of unilateral experimental testicular torsion on spermatogenesis and fertility. *Br J Urol* 1988;62:359-366
+32. Anderson JB, Williamson RCN. The fate of the human testes following torsion of the spermatic cord. *Br J Urol* 1986;58:698-704
+33. Kolettis PN, Stowe NT, Inman SR *et al*. Acute spermatic cord torsion alters the microcirculation of the contralateral testis. *J Urol* 1996;155:350-354
+34. Likitnukul S, McCracken GH Jr, Nelson JD, *et al*: Epididymitis in children and adolescents. A 20-year retrospective study. *Am J Dis Child.* 1987; 141:41-44.
+35. Rowe MI, Clatworthy HW: Incarcerated and strangulated hernia in children. *Arch Surg* 1970; 101: 136-39.
+
+<!-- p.32 (printed: 33) -->
+## 7. Fournier's gangrene
+อักเสบติดเชื้อเนื้อเน่าตายของ perineum และ genitalia
+
+**Definition**
+- **Necrotizing Soft Tissue Infection** หรือ **Necrotizing Fasciitis** คือโรคอักเสบติดเชื้ออย่างรุนแรงของ soft tissue ซึ่งอาจยังผลให้ผู้ป่วยเสียชีวิตได้อย่างรวดเร็ว (life-threatening infection) โดยมีลักษณะของโรคที่สำคัญ⁽¹⁾ คือ
+  1. มี Systemic toxicity
+  2. มีการดำเนินของโรคอย่างรวดเร็ว (rapid progressive) จากการอักเสบไปเป็นเน่าตาย (necrosis) ของ เนื้อเยื่อ subcutaneous tissue, superficial fascia รวมทั้ง superficial part of the deep fascia และในที่สุดเน่าตายของผิวหนังที่ครอบคลุม soft tissue เหล่านั้น
+
+  ถึงแม้ว่าจะได้มีการพัฒนาก้าวหน้าเป็นอย่างมากในด้านการรักษาด้วย antibiotics รุ่นใหม่ ๆ ประกอบกับวิธีการต่างๆที่ใช้กำจัดเนื้อที่เน่าตาย และ supportive treatment ต่างๆที่ทันสมัยแล้ว แต่อัตราการตายด้วยโรคนี้ยังสูงมาก (25-100%)⁽²⁾
+- **Fournier's gangrene** เป็นรูปแบบหนึ่งของโรคอักเสบติดเชื้อซึ่งยังผลให้เกิดการเน่าตายของ soft tissue และผิวหนัง (**Necrotizing Soft Tissue Infections**) ที่ได้รับการตั้งชื่อเพื่อเป็นเกียรติแด่ professor ทางด้าน dermatologist & venereologist ที่มีชื่อเสียงโด่งดังชาวฝรั่งเศสชื่อ **Jean-Alfred Fournier** (ค.ศ. 1832-1914) *เพื่อใช้เรียกเฉพาะในกรณีที่โรคนี้เกิดขึ้น ณ บริเวณ genitalia, perineum และ/หรือ perianal*
+
+**Historical aspect**
+- ค.ศ. 1764 Baurienne⁽³⁾ ได้แรกรายงานถึง soft tissue infection process ในลักษณะนี้ที่บริเวณถุงอัณฑะ
+- จากการศึกษาทางประวัติศาสตร์ Litchfield⁽⁴⁾ ได้คาดเดาว่ากษัตริย์ Herod มหาราชของ Judea อาจสิ้นพระชนม์ด้วยโรคนี้โดยที่ทรงมีโรคเบาหวานเป็นปัจจัยเสี่ยงอยู่ก่อนแล้ว
+- ค.ศ. 1883 Fournier⁽⁵⁾ ได้รายงาน "***fulminant gangrene*** of the penis and scrotum" ในผู้ป่วยชายห้ารายซึ่งมีองค์ประกอบสามอย่างร่วมกันกล่าวคือ (1) โรคนี้เกิดขึ้นอย่างเฉียบพลันในชายวัยหนุ่มที่ก่อนหน้านั้นเคยแข็งแรงสบายดีมาตลอดเวลา (2) การดำเนินโรคจากแรกเริ่มไปถึงระดับ gangrene ของเนื้อเยื่อเกิดขึ้นอย่างรวดเร็ว และ (3) ตรวจไม่พบสาเหตุที่ชัดเจน
+- ค.ศ. 1924 และ 1933 Meleney⁽⁶˒⁷⁾ ได้รายงาน infective gangrene ของ soft tissue ซึ่งเกิดขึ้นในตำแหน่งอื่นๆของร่างกายที่นอกเหนือไปจากบริเวณ genitalia
+- ค.ศ. 1952 Wilson⁽¹⁾ เป็นผู้ที่แรกเริ่มใช้คำว่า "**necrotizing fasciitis**" สำหรับเรียกกลุ่มโรคโดยรวมที่ทำให้เกิดพยาธิสภาพที่มีลักษณะเฉพาะเช่นนี้
+- ชื่ออื่นๆที่ใช้เรียก infective gangrene ของ genitalia ได้แก่ periurethral phlegmon⁽⁸⁾ phagedena⁽⁹⁾ synergistic necrotizing cellulitis⁽¹⁰˒¹¹⁾ infective necrotizing fasciitis of perineal, genital or perianal region⁽¹²⁾ infective gangrene of the genitalia⁽¹³⁾
+
+<!-- p.33 (printed: 34) -->
+**อุบัติการณ์**
+- อักเสบติดเชื้อเนื้อเน่าตาย Fournier's gangrene ส่วนใหญ่เป็นปัญหาในผู้ป่วยชายวัยหนุ่ม แต่พบได้ในทุกวัยและทั้งสองเพศ เช่นในผู้ป่วยวัยเด็ก⁽¹⁴˒¹⁵˒¹⁶⁾ และผู้ป่วยหญิง⁽¹⁷˒¹⁸˒¹⁹⁾
+- อักเสบติดเชื้อเนื้อเน่าตาย Fournier's gangrene พบได้ในทุกเชื้อชาติ และในทุกระดับเศรษฐานะ แต่มีหลักฐานชี้บ่งว่าพบได้บ่อยกว่าในกลุ่มเศรษฐานะต่ำ⁽²⁰˒²¹⁾ และในผู้ป่วยที่มีโรคประจำตัวซึ่งเป็นปัจจัยเสี่ยงพื้นฐานอยู่ก่อนแล้ว โดยเฉพาะผู้ป่วยติดสุราเรื้อรัง⁽²²˒²³˒²⁴⁾ และผู้ป่วยด้วยโรคเบาหวาน⁽²³˒²⁵˒²⁶⁾
+
+**สาเหตุ**
+- จริงอยู่ Fournier ตรวจสืบค้นไม่พบสาเหตุในกลุ่มผู้ป่วยอักเสบเนื้อเน่าตายที่เขาได้รายงาน แต่ปัจจุบันนี้ได้พิสูจน์แล้วว่าผู้ป่วย necrotizing soft tissue infection of genitalia, perineum และ/หรือ perianal ทุกรายมีแหล่งกำเนิดของเชื้อโรคที่ก่อให้เกิดการอักเสบติดเชื้อในลักษณะนี้ที่สามารถตรวจวินิจฉัยยืนยันได้ แหล่งกำเนิดของเชื้อโรคที่สำคัญคือ ⁽²³˒²⁷⁾
+  1. *Urogenital sources* (45%) เช่น urethral stricture with periurethral abscesses, epididymo-orchitis, post surgical procedure หรือ instrumentation of urethra and male genitalia (เช่น circumcision, penile prothesis)
+  2. *Anorectal sources* (33%) เช่น perirectal abscesses, pilonidal cyst infection และ post anorectal surgical procedure (เช่น hemorrhoidectomy)
+  3. *Dermal sources* (21%)
+
+**Microbiology และพยาธิกำเหนิด**
+- Fournier's gangrene เป็น soft tissue infection โดยเชื้อโรคหลายประเภทร่วมกัน (polymicrobial infection) ทั้งเชื้อโรคประเภท aerobes และ anerobes ในการตรวจเพาะเชื้อจากแผลของผู้ป่วย Fournier's gangrene พบว่าโดยเฉลี่ยมีเชื้อโรคสี่ประเภทร่วมกันเป็นสาเหตุ⁽²⁶˒²⁸⁾ เชื้อโรคซึ่งเป็นสาเหตุที่พบได้บ่อยเรียงตามลำดับคือ *Escherichia coli*, Bateroides, Steptococcal species, Staphylococci, Peptostreptococci และ Clostridia⁽²⁹⁾ ซึ่งทั้งหมดนี้คือเชื้อโรคที่เป็น normal flora อยู่ใน lower gastrointestinal tract และ perineum
+- Fournier's gangrene เริ่มต้นด้วยการอักเสบ (inflammation) ของเนื้อเยื่อ ณ จุดที่เชื้อโรคแรกแทรกซึม (portal of entry) เข้าใต้ผิวหนัง จากนั้นการอักเสบแพร่ขยายอย่างรวดเร็วไปในเนื้อเยื่อชั้น subcutaneous tissue ก่อให้เกิดการอักเสบจนตีบตันของเส้นเลือด (**infective obliterative thromboarteritis ของ subcutaneous arteries =*ซึ่งเป็นลักษณะทางจุลพยาธิที่เป็นเอกลักษณ์เฉพาะของ Necrotizing soft tissue infection***) ในชั้นนี้ ยังผลให้เกิดภาวะขาดเลือดไปหล่อเลี้ยง subcutaneous tissue ซึ่งผลที่ตามมาคือการเน่าตาย (necrosis) ของเนื้อเยื่อในชั้น subcutaneous ทั้งหมดในบริเวณที่การอักเสบในลักษณะนี้ได้แพร่ขยายไปถึง รวมทั้งผิวหนังที่ครอบคลุมด้วย
+
+  ไม่เป็นที่ทราบแน่ชัดว่าเหตุใดเชื้อโรคที่เป็น normal flora ในบริเวณ genitalia และ perineum ซึ่งเป็นเชื้อโรคที่มีความรุนแรง (virulence) ต่ำจึงสามารถก่อให้เกิดการอักเสบติดเชื้อที่มีความรุนแรงมากได้ถึงขั้นนี้ แต่เชื่อว่าเมื่อการอักเสบติดเชื้อได้เริ่มต้นแล้ว virulence factors ต่างๆที่เชื้อโรคปล่อยออกมาร่วมกัน (synergistic effect) ก่อให้เกิดพยาธิสภาพใน soft tissue ที่มีความรุนแรงถึงขั้นที่ทำให้เกิดการเน่าตายของเนื้อเยื่อได้ ⁽³⁰⁾ **Synergistic necrotizing fasciitis/cellulitis** จึงเป็นอีกชื่อหนึ่งที่ใช้เรียกภาวะอักเสบติดเชื้อที่ยังผลให้เกิดการเน่าตายของ soft tissue และผิวหนัง
+
+<!-- p.34 (printed: 35) -->
+- Virulence factors ที่เชื้อโรคทั้งชนิด aerobes และ anerobes ปล่อยออกมาในกระบวนพยาธิกำเหนิดของการอักเสบติดเชื้อเน่าตายก่อให้เกิดพยาธิสภาพต่างๆ เช่น
+  1. *Vascular thrombosis* โดย platelet aggregation factors ของ aerobes ⁽²⁹⁾ heparinase ของ anerobes⁽²⁶⁾ ร่วมกันส่งเสริมให้เกิด intravascular clotting ผลที่ตามมาคือเส้นเลือดอุดตัน (thrombosis) และเน่าตายของเนื้อเยื่อผิวหนัง
+  2. *Gram-negative septicemia* โดย lipopolysaccharide endotoxin⁽²⁹⁾ จากเชื้อโรค enteric Gram-negative rod นอกจากนี้ยังมีส่วนร่วมทำให้เกิด vascular thrombosis อีกด้วย
+  3. *Direct tissue damage/necrosis* โดย hyaluronidase จากเชื้อโรค streptococci/straphylococci รวมทั้ง collagenase/hyaluronidase จากเชื้อโรค bacteroides และ tissue necrotic toxin จากเชื้อ clostridia
+  4. *Gas formation* เชื้อโรค anerobes บางชนิดสามารถสร้างก๊าซ *hydrogen* และ *nitrogen* ได้ซึ่งจะคั่งอยู่ในชั้นใต้ผิวหนังทำให้ตรวจคลำพบได้เป็น crepitus⁽²³⁾
+  5. *Counteract host defense mechanism* เช่น Coagulase จากเชื้อโรค staphylococci ก่อให้เกิด clots plasma ห้อมล้อมตัวเชื้อป้องกันการกลืนกินโดย phagocytes⁽³¹⁾ และ สารจาก bacteroides สามารถหยุดยั้งปฏิกิริยาตอบสนองของ phagocytes ได้โดยตรง
+- การอักเสบติดเชื้อเนื้อเน่าตายใน Fournier's gangrene อาจแพร่ขยายได้ตามชั้นของเนื้อเยื่อใต้ผิวหนังไปตามแนวชั้นของ Colles fascia กล่าวคือ
+  - ในชั้น Dartos (คือ Colles' Fascia ที่ครอบคลุมถุงอัณฑะและองคชาต) ซึ่งทางด้าน posterior เชื่อมติดเข้ากับ perineal body/urogenital diaphragm และทางด้านข้างเชื่อมติดกับ pubic rami นั้นเป็นด่านจำกัดการแพร่ขยายของการอักเสบติดเชื้อเนื้อเน่าตายให้คงอยู่เฉพาะบริเวณ genital/perineum แต่การอักเสบติดเชื้อเนื้อเน่าตายอาจทะลุผ่าน urogenital diaphragm เข้าไปที่ perivesical และลุกลามออกผ่าน inguinal canal มาที่ผิวหนังหน้าท้องได้⁽²⁹˒³²⁾
+  - ทางด้าน anterosuperior นั้น Colles fascia เข้ารวมกับชั้น Scarpa's fascia ของ anterior abdominal wall จึงไม่มีด่านจำกัดขอบเขตของการอักเสบติดเชื้อเนื้อเน่าตายซึ่งอาจแพร่ขยายได้ถึง clavicle และ axilla.
+
+**อาการและอาการแสดง**
+- *Systemic symptoms/signs of toxicity*
+  - ส่วนใหญ่ของผู้ป่วย Fournier's gangrene จะมีอาการของ Systemic toxicity นำมาก่อนที่จะสังเกตเห็น local evidence การอักเสบติดเชื้อ หรือจะมีอาการของ Systemic toxicity ซึ่งมากเกินสัดส่วนกับ local evidence ของการอักเสบติดเชื้อที่สามารถสังเกตเห็นได้ด้วยตาเปล่า ณ บริเวณ genitalia และ/หรือ perineum⁽³³⁾ เช่น ไข้สูง (>38.5° C), หรือ hypothermia (<35.5° C), tachycardia, vascular volume depletion ซึ่งแสดงออกโดยอาการ shock (systolic blood pressure <90 mmHg)⁽³⁴⁾, mental status deterioration เช่น stupor หรือ delirium และท้ายสุด single or multiple organs failure ที่อาจนำไปสู่การเสียชีวิตได้
+  - และหลักฐานประกอบที่พบได้โดยการตรวจทางห้องปฏิบัติการซึ่งบ่งชี้ถึงภาวะ septicemia เช่น leukocytosis (>15,000/cu.mm), thrombocytopenia, BUN > 50 mg/dL หรือ hypoalbuminemia (< 3 mg/dL), hyperglycemia และ prothrombin time of 3 seconds > control
+- Local symptoms/signs ของตำแหน่งที่มีการอักเสบติดเชื้อเนื้อเน่าตาย
+
+<!-- p.35 (printed: 36) -->
+  - Nonspecific inflammatory signs เช่น ปวด (pain), บวม (swelling), แดง (erythema), ร้อน (warmth) และ induration ของ skin ในบริเวณ genitalia และ/หรือ perineum
+  - Specific sign ของ necrotizing soft tissue infection เช่น
+    1. Skin discoloration ในระดับต่างๆแล้วแต่ระยะของโรคจาก redness ของภาวะ cellulitis, สีคล้ำ (cyanosis), ดำเป็นจ้ำๆ (ecchymosis), เม็ดพุพอง (blistering) ที่มีหนองสีม่วงเหลืองไปจนถึงเน่าตาย (gangrene)
+    2. Crepitus อาจตรวจคลำพบได้ประมาณ 50-60% ของผู้ป่วย⁽²⁹⁾ และ
+    3. หลักฐานจากภาพถ่ายรังสีวินิจฉัย (KUB film, Ultrasound, CT Scan, MRI) ที่แสดงก๊าซใน soft tissue ซึ่งอาจพบได้ถึง 90% ของผู้ป่วย⁽³⁵⁾
+  - Persistencec และ/หรือ progression ของ infection/inflammation process ทั้งๆที่ได้ให้การรักษาด้วยยาปฏิชีวนะนานขนาด/ขนาดที่คาดว่าถูกต้องและเพียงพอแล้ว
+
+**หลักการวินิจฉัย และวินิจฉัยแยกโรค**
+- การวินิจฉัย Fournier's gangene **ต้องอาศัยข้อมูลทางคลินิคที่ได้จากประวัติการเจ็บป่วยปัจจุบัน และการตรวจร่างกายเป็นหลัก** (ดังได้กล่าวถึงแล้วในหัวข้ออาการและอาการแสดง) แพทย์จึงต้องมี high index of suspicion
+- ผลการตรวจทางรังสีวินิจฉัย เช่น Ultrasound, CT หรือ MRI มีประโยชน์ช่วยแสดงขอบเขตการลุกลามที่แท้จริงของ disease process และช่วยในการวินิจฉัยเมื่อพบว่ามีก๊าซใต้ผิวหนัง (แต่การตรวจไม่พบก๊าซใต้ผิวหนังไม่สามารถวินิจฉัยตัด Fournier's gangrene ออกไปได้)
+- Fournier's gangrene ต้องวินิจฉัยแยกโรคจาก
+  1. Cellulitis ที่ไม่มีการเน่าตายของ soft tissue
+  2. Necrotizing Group A Streptococcal infection (Streptococcal Toxic Shock Syndrome)
+  3. Ecthyoma gangrenosun (Pseudomonas septicemia)
+  4. Pyoderma gangrenosum
+  5. Allergic vasculitis
+  6. Intrascrotal pathology เช่น scrotal abscess และ strangulated hernia
+
+**หลักการรักษา**
+- ควรตรวจเพาะเชื้อจากโลหิต (hemoculture) เพื่อสืบค้นหาชนิดของเชื้อโรค (ทั้งชนิด aerobics และ anaerobics) และทดสอบความไวของเชื้อโรคต่อ antibiotics
+- Systemic resuscitation ด้วย intravenous fluid, metabolic derangement correction, cardiopulmonary support และ nutritional support
+- Antibiotics administration ควรเป็น broad spectrum triple drug regimen ที่ครอบคลุมทั้งเชื้อชนิด aerobics และ aaerobics เช่น semisynthetic penicillin (หรือ vancomycin) + aminoglycosides (หรือ third generation cephalosporin) + metronidazole (หรือ clindamycin)
+- **สำคัญที่สุด ผู้ป่วยต้องได้รับการดมยาผ่าตัดสำรวจอย่างเร่งด่วนทันที เพื่อเลาะตัดออกทิ้งไปส่วน soft tissue และผิวหนังที่เน่าตายทั้งหมด (aggressive debridement=Radical debridement)** โดยไม่ต้องเป็นห่วงว่าจะทำเกิด raw surface ที่มีขอบเขตกว้างขวางสักเพียงไร ทั้งนี้เพื่อ (1) กำจัด nonviable tissue ให้หมดสิ้น (2) หยุดยั้งการแพร่ขยายขอบเขตของการอักเสบเนื้อเน่าตาย และ (3) ลดความรุนแรงของ systemic toxicity ⁽¹¹⁾ โดย
+
+<!-- p.36 (printed: 37) -->
+1. จัดให้ผู้ป่วยนอนบนเตียงผ่าตัดใน dorsal lithotomy position เพื่อที่จะสามารถเข้าถึงได้ทุก structure ที่บริเวณ perineum และ genitalia
+2. ลงมีดแผลผ่าตัด (อาจต้องลงมีดแผลผ่าตัดหลายตำแหน่ง) ณ ตำแหน่งที่เป็นแผลเน่าตาย หรือบริเวณที่มี induration มากที่สุดให้แนวของแผลไปตามแนวของ neurovascular bundle ลึกถึง deep fascia
+3. เลาะตัดออกทิ้งไปส่วนเนื้อที่เน่าตายทั้งหมดจนถึงขอบเขตเนื้อดีที่ซึ่งสังเกตเห็นได้ว่ามีเลือดแดงออกสดๆ หรือ ณ ที่ที่ไม่สามารถเลาะได้อย่างง่ายดายอีกต่อไปด้วยนิ้วมือเพื่อแยก subcutaneous tissue ออกจาก deep fascia⁽³⁶⁾ ควรพยายาม preserve anal sphincter musculature
+4. ควรนำตัวอย่าง Tissue และ Tissue fluid ใต้ผิวหนังในตำแหน่งที่ห่างจาก open wound ไปตรวจย้อมด้วย Gram stain และเพาะสืบค้นหาชนิดของเชื้อโรค (ทั้งชนิด aerobics และ anaerobics) และทดสอบความไวของเชื้อโรคต่อ antibiotics
+5. Irrigate แผลด้วย antiseptic solution เช่น hydrogen peroxide หรือ Dakin's แล้วล้างแผลด้วยน้ำกลั่นหรือ Normal Saline Solution ในปริมาณมาก หลายๆครั้งเพื่อชะล้างสิ่งสกปรก และ debris ออกให้หมด
+6. อาจต้องวาง drain ไว้ในบริเวณ deep perirectal space
+7. ในกรณีที่กระบวนการอักเสบติดเชื้อเนื้อเน่าตายได้ลุกลามผ่าน urogenital diaphragm เข้าไปในอุ้งเชิงกรานควรเปิดแผลผ่าตัดผ่านผนังหน้าท้องด้านล่างเพื่อวาง drain ใน extraperitoneal space ของอุ้งเชิงกรานร่วมด้วย
+8. สอดใส่สายสวนปัสสาวะขนาดที่เหมาะสมคาค้างไว้ในหลอดปัสสาวะ แต่ในกรณีของ urethral stricture หรือ urethrocutaneous fistula ควรลัดทางให้ปัสสาวะออกผ่านสายระบายผ่านผนังหน้าท้องส่วนล่าง (suprapubic cystostomy) ไว้ก่อน
+9. ในกรณีที่มี rectal perforation หรือ destruction ของ anal sphincter ควรพิจารณาทำ diverting colostomy และสวนล้างอุจจาระออกจากลำไส้ส่วน rectosigmoid เพื่อลดอุบัติการณ์แผลเปรอะเปื้อนด้วยอุจจาระ
+10. Pack แผลด้วย gauze ในรูปแบบรักษาแผลเปิดและ wet dressing ด้วย Normal Saline Solution
+11. ควรทำการผ่าตัดสำรวจแผลซ้ำอีกครั้งภายใน 24 ชั่วโมง (และอาจต้องทำซ้ำอีกทุกๆ 24-48 ชั่วโมง) เพื่อประเมินสภาพของแผล และเลาะตัดออกทิ้งเนื้อเน่าที่เกิดขึ้นใหม่หรือที่ยังหลงเหลือออกให้หมด แล้ว pack และทำการรักษาแบบแผลเปิดด้วย wet dressing ต่อไปจนกว่าจะได้แผลที่สะอาด ไม่มีการเน่าตายต่อไปอีก
+12. โดยทั่วไปแล้วพยาธิสภาพใน Fournier's gangrene จะไม่ involve อัณฑะซึ่งมีระบบไหลเวียนของโลหิตเฉพาะตัว ไม่เกี่ยวข้องหรือติดต่อกับระบบไหลเวียนโลหิตของถุงอัณฑะ แต่ควรปกปิดอัณฑะด้วย wet dressing เพื่อป้องกันการแห้งตาย (dessication) ในกรณีที่จำเป็นอาจย้ายอัณฑะไปฝังในชั้นใต้ผิวหนังด้านในของขาอ่อน หรือใต้ผิวหนังหน้าท้องไว้ก่อนในระหว่างการรักษาแผลเปิด
+13. เมื่อการอักเสบได้ทุเลาลงแล้ว แผลสะอาด และมี healthy granulation tissue จึงพิจารณาทำการผ่าตัดปิดแผล ซึ่งอาจต้องใช้วิธีการโยกย้าย skin flap และ/หรือ partial thickness skin graft เข้าช่วย
+
+โดยทั่วไปเมื่อได้ทำการผ่าตัดสำรวจและเลาะตัดเนื้อเน่าตายออกได้หมดดีเพียงพอ ผู้ป่วยจะมีอาการดีขึ้นอย่างรวดเร็วทั้ง objectively และ subjectively เช่น ไข้ลดลง leukocytosis ลดลง mental status แจ่มใสขึ้น ฯลฯ หากอาการของผู้ป่วยไม่ดีขึ้นเลย หรือดีขึ้นไม่ถึงระดับที่คาดหวัง
