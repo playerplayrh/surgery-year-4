@@ -215,6 +215,13 @@ General Sx or OSCE/MEQ papers ask them: give them an organ-system heading, not a
 | urology-docs | textbook/urology-docs/03-subspe-genitourinary-trauma.md | 1-13 | subspecialty-uro | ai-generated |
 | urology-docs | textbook/urology-docs/04-subspe-urinary-tract-tumours.md | 1-28 | subspecialty-uro | ai-generated |
 | urology-docs | textbook/urology-docs/05-subspe-non-traumatic-urologic-emergencies.md | 1-46 | subspecialty-uro | ai-generated |
+| urology-docs | textbook/urology-docs/06-subspe-bph-dr-julin-part-1.md | 1-34 | subspecialty-uro | ai-generated |
+| urology-docs | textbook/urology-docs/06-subspe-bph-dr-julin-part-2.md | 35-68 | subspecialty-uro | ai-generated |
+| urology-docs | textbook/urology-docs/06-subspe-bph-dr-julin-part-3.md | 69-102 | subspecialty-uro | ai-generated |
+| urology-docs | textbook/urology-docs/06-subspe-bph-dr-julin-part-4.md | 103-136 | subspecialty-uro | ai-generated |
+| urology-docs | textbook/urology-docs/06-subspe-bph-dr-julin-part-5.md | 137-169 | subspecialty-uro | ai-generated |
+| urology-docs | textbook/urology-docs/07-subspe-bph-pca-revised-26-part-1.md | 1-39 | subspecialty-uro | ai-generated |
+| urology-docs | textbook/urology-docs/07-subspe-bph-pca-revised-26-part-2.md | 40-78 | subspecialty-uro | ai-generated |
 
 ## Yellow-form tracker (Docq)
 
