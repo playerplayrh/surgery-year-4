@@ -361,3 +361,138 @@ Pyelography) ในกรณีซึ่งไม่สามารถใช้�
   - สาเหตุอื่น ๆ ซึ่งยังไม่เป็นที่ทราบชัดเจน
 
 **โรคแทรกซ้อนที่อาจเกิดขึ้นได้**
+
+<!-- p.19 (printed: 19) -->
+- Phimosis ซึ่งไม่ได้รับการรักษาอาจเป็นปัจจัยนำให้เกิดโรคแทรกซ้อนได้ เช่น
+  - Paraphimosis
+  - อักเสบติดเชื้อเฉียบพลันของหนังหุ้มปลายขององคชาติ (Acute **balanoposthitis**) ให้อาการบวมเจ็บที่ปลายองคชาติและอาจมีหนองสังเกตเห็นได้ที่รูเปิดหนังหุ้มปลาย
+  - ระคายเคืองและอักเสบเรื้อรังของผิวในหนังหุ้มปลายและผิวหน้าของ glans penis (Chronic balanoposthitis) จาก **Smegma** (debris ซึ่งคั่งค้างอยู่ในช่องว่างระหว่างผิวหน้าของ gland penis และผิวในของหนังหุ้มปลาย) และเชื้อโรคซึ่งคั่งค้างอยู่ในช่องว่างระหว่างหนังหุ้มปลายกับ glans penis ซึ่งนานไปอาจทำให้เนื้อเยื่อผิวหน้าของ glans penis มีความหนาแห้งและรูเปิดหลอดปัสสาวะตีบตัน (**Balanitis Xerotica Obliterans**) ได้
+  - นิ่วเกิดขึ้นและติดค้างอยู่ในช่องว่างระหว่าง glans penis กับหนังหุ้มปลาย
+  - เป็นปัจจัยเสี่ยงต่อการเกิด Sexually transmitted diseases บางประเภทเช่นหูดหงอนไก่ (Condyloma acuminata) และแผลอ่อนที่อวัยวะเพศ (Chancre) เป็นต้น
+  - เป็นปัจจัยเสี่ยงต่อการเกิด Premalignant lesoins เช่น Erythroplasia of Queyrat และ Malignant lesions ของหนังหุ้มปลายและ/หรือ glans penis เช่น Cancer of penis
+
+**การวินิจฉัย**
+- สังเกตเห็นความผิดปกติได้ชัดเจนอยู่แล้วจากการตรวจอวัยวะเพศ
+
+**การรักษา Phimosis**
+- ในเด็ก (4 ขวบปีหรือมากกว่า) อาจใช้ Topical steriod เช่น 0.05% Betamethasone cream ⁽²˒³˒⁴˒⁵˒⁶˒⁷˒⁸˒⁹⁾ หรือ Topical nonsteroidal anti-inflammatory oinement⁽¹⁰⁾ ทาที่หนังหุ้มปลายโดยเฉพาะเนื้อเยื่อทางด้านในที่สัมผัสอยู่กับเนื้อเยื่อผิวหน้า glans penis วันละสองครั้งเช้าและเย็นติดต่อกันเป็นเวลาสองถึงสี่สัปดาห์หากวิธีดังกล่าวไม่ได้ผลจึงควรแนะนำให้ขลิบหนังหุ้มปลาย (**Circumcision**)
+- ขลิบหนังหุ้มปลาย (Circumcision) คือการผ่าตัดเอาออกส่วนเกินของหนังหุ้มปลายที่มีรูเปิดตีบแคบ โดยใช้หลัก **Sleeve Resection technique** ซึ่งมีวิธีการโดยสังเขปตามขั้นตอนดังนี้
+  - เตรียมและ drape external genitalia และบริเวณโดยรอบให้เป็น Sterile Operating Field ในท่านอนหงาย
+  - ด้วยหนังหุ้มปลายซึ่งอยู่ในลักษณะปกติตามธรรมชาติ Anesthesized ด้วย 1% lidocaine injection ในชั้น subcuticular ของหนังหุ้มปลายด้านนอก "Skin side" ที่ระดับ coronal sulcus ไปโดยรอบตัวองคชาติ ทำเครื่องหมายตำแหน่งที่จะลง incision แล้วกรีดด้วยใบมีดผ่าตัดให้ลึกผ่านเฉพาะชั้น cutis เท่านั้นตาม contour ของ coronal sulcus (รูปที่ 1A,B และ 2A) ***ที่สำคัญให้โค้งตามลักษณะ "inverted V" ของ frenulum ทางด้าน ventral ด้วย***
+  - Anesthesized ที่ตำแหน่ง dorsum ของหนังหุ้มปลายส่วนซึ่งตีบแคบแล้วตัดด้วยกรรไกร (รูปที่ 2B) เพื่อคลายออกเนื้อเยื่อซึ่งมีลักษณะตึงแคบเป็นวงแหวน
+  - รูดร่นหนังหุ้มปลายให้ glans penis หลุดพ้นออกมาอย่างหมดสิ้น
+  - ดึงและ/หรือเลาะด้วยเครื่องมือที่ไม่แหลมคมให้หนังหุ้มปลายด้านในแยกออกจากผิวหน้าของ glans penis โดยสมบูรณ์กล่าวคือจนสามารถสังเกตเห็นขอบนอก "Flare" ของ glans penis และ ร่อง coronal sulcus โดยรอบได้อย่างชัดเจน
+
+<!-- p.20 (printed: 20) -->
+![รูปที่ 1-4 Circumcision, sleeve resection technique](images/urology-docs-05-p020-1.jpg)
+
+> **Caption (verbatim):** รูปที่ 1 (panels A, B, C); รูปที่ 2 (panels A, B, C); รูปที่ 3 (panels A, B, C); รูปที่ 4 (panels A, B, C, D). No printed caption text other than these figure numbers; the procedure steps are described on pp.19 and 21.
+> **Text in image (verbatim):** A; B; C; รูปที่ 1; A; B; C; รูปที่ 2; A; B; C; รูปที่ 3; A; B; C; D; รูปที่ 4
+> **Description:** A full-page set of four plates of line drawings of the penis during a circumcision with the sleeve resection technique. Plate 1 (A, B, C): a scalpel marking/incising the outer skin of the foreskin around the coronal sulcus; in C the incision line curves in an inverted V over the ventral frenulum. Plate 2 (A, B, C): clamping and holding the foreskin with a probe/forceps, cutting the dorsal narrow ring with scissors, and the incision being deepened with a scalpel on the outer skin. Plate 3 (A, B, C): the cuff of foreskin between the two incision lines being dissected out with scissors, the strip of skin removed, and a stitch being placed on the remaining edge. Plate 4 (A, B, C, D): front views of the glans with the foreskin ring: scissors cutting at the dorsal midline, the resulting diamond-shaped gap, the closure with interrupted stitches, and the finished appearance of the glans covered by the repaired edge.
+> **Identifiers in image:** none
+
+<!-- p.21 (printed: 21) -->
+- ทำความสะอาดส่วน glans penis และผิวหน้าด้านในของหนังหุ้มปลายอีกครั้งด้วย antiseptic solution เช่น Povidine iodine
+- Anesthesized ด้วย 1% Lignocaine ในชั้น Subcuticular ของหนังหุ้มปลายด้านใน "Mucosal side" ที่ตำแหน่งประมาณครึ่งถึงหนึ่งเซนติเมตรห่างจาก coronal sulcus ทำเครื่องหมายตำแหน่งที่จะลง incision แล้วกรีดด้วยใบมีดผ่าตัด***เป็นเส้นตรง***ไปโดยรอบตัวองคชาติ (รูปที่ 1C และ 2C) ให้ลึกผ่านเฉพาะชั้น cutis เท่านั้น
+- เลาะด้วยกรรไกรในชั้น Subcuticular เอาออกเฉพาะชั้นหนังส่วนเกินของหนังหุ้มปลายซึ่งอยู่ระหว่างรอยกรีดด้วยมีดผ่าตัดทั้งสองรอย (รูปที่ 3 A,B,C) แล้วกรีดหรือตัดทำลายเนื้อเยื่อซึ่งยังมีลักษณะตึงแคบเป็นวงแหวนให้หมด การเลาะในชั้น subcuticular ได้ถูกต้องซึ่งเป็นชั้นที่ไม่มีเส้นเลือดทำให้แทบไม่ต้องคีบจับ จี้ หรือผูกเส้นเลือดเลย
+- Reapproximate เย็บขอบของหนังหุ้มปลายด้านนอกและด้านในเข้าหากันด้วยไหมละลายขนาด 0000 หรือ 00000
+- ปิดแผลเย็บโดยรอบด้วย antibacterial ointment gauze
+- ปิดทับด้วย sterile gauze แล้วปิดพันโดยรอบด้วย self adherent stretch gauze เช่น Coband เพื่อช่วยห้ามเลือดและลดบวม
+- แนะนำว่าแผลผ่าตัดไม่ควรถูกน้ำ 24-48 ชั่วโมง พ้นจากระยะนั้นให้แก้ผ้าพันแผลออกแล้วนั่งแช่ในน้ำร้อนพอทนได้ "Warm Sitz Bath" วันละสองครั้งเช้าเย็นครั้งละ 30-45 นาที (เป็นเวลา 7-10 วัน) โดยที่ไม่ต้องปิดแผลอีกแล้วหลังจาก warm sitz bath แต่ละครั้ง ซึ่งจะช่วยลดบวมบริเวณแผลผ่าตัด ไหมละลายง่าย แผลสะอาดและหายได้เร็วขึ้น ไม่ควรมีเพศสัมพันธ์จนกว่าแผลผ่าตัดจะหายสนิทโดยเฉลี่ยประมาณ 4-6 สัปดาห์
+- ผู้ป่วยอาจต้องการยาช่วยระงับอาการปวดแผลบ้างในระยะแรกๆหลังผ่าตัด
+
+**การรักษา Paraphimosis**
+- Pathogenesis ของ paraphimosis การรูดร่นให้ glans penis โผล่พ้นรอยตีบแคบของหนังหุ้มปลาย (Phimosis) ออกมาได้แล้ว รอยตีบแคบของหนังหุ้มปลายค้างติดรัดอยู่ที่ coronal sulcus ไม่สามารถดึงรูดหนังหุ้มปลายให้กลับมาหุ้ม glans penis ได้เหมือนเดิม ทำให้เกิด Venous/**Lymphatic congestion** ของ glans penis และส่วนของหนังหุ้มปลายซึ่งอยู่ใต้ต่อรอยตีบแคบ ซึ่งยังผลให้เกิดการบวมของ glans penis และส่วนของหนังหุ้มปลายซึ่งอยู่ต่ำกว่ารอบตีบแคบที่ติดรัดอยู่จึงรูดร่นกลับเข้าที่ไม่ได้ หากติดรัดอยู่นานอาจเกิดการอักเสบจะยิ่งทำให้ glans penis บวมมากยิ่งขึ้น ทำให้ยิ่งยากในการที่จะรูดร่นให้กลับเข้าที่เดิม และอาจบวมบีบรัดมากจนเกิดอาการปัสสาวะลำบากร่วมด้วย
+- **การรักษาแบบแก้ปัญหาเฉพาะหน้าชั่วคราว** คือพยายามดึงรูดหนังหุ้มปลายให้กลับมาคลุมปิด glans penis ให้ได้เหมือนเดิม ซึ่งอาจกระทำได้โดย
+  - **วิธีการที่หนึ่ง** ใช้ Elastic bandage พันให้แน่นโดยรอบ glans penis และหนังหุ้มปลายส่วนที่บวมแล้วทิ้งไว้ 20-30 นาทีเพื่อบีบรัดให้ Venous/Lymphatic congestion ที่ส่วนนั้นหมดไป ทำให้ขนาดของ gland penis หดเล็กลง แล้วจึงรีบคลายออกพร้อมกับพยายามดัน glans penis ให้ลอดผ่านตำแหน่งซึ่งตีบแคบของหนังหุ้มปลายกลับเข้าตำแหน่งตามธรรมชาติ โดยใช้นิ้วหัวแม่มือทั้งสองข้างกดดันที่ glans penis ในขณะเดียวกับที่นิ้วมือที่เหลือพยายามดึงรูดหนังหุ้มปลายให้พ้น coronal flare กลับมาหุ้ม glans penis หากความพยายามครั้งแรกไม่ประสบความสำเร็จเพราะ glans penis ยังหดเล็กไม่เพียงพอควรทำการพันด้วย elastic bandage ซ้ำอีกครั้ง
+
+<!-- p.22 (printed: 22) -->
+  - **วิธีการที่สอง** ใช้สายสวนยางแดงขนาด 8-10 F รัดแน่นชั่วคราว (tourniquet) ที่โคนองคชาตแล้วด้วยเทคนิคปราศจากเชื้อใช้ syringe พร้อมเข็มฉีดยาขนาด 16-18 gauge เจาะดูดเลือดออกจากตัวองคชาตเพื่อลดขนาดของ glans penis ⁽¹¹⁾ แล้วรูดดึงหนังหุ้มปลายให้กลับเข้าที่โดยวิธีการดังได้กล่าวถึงแล้วข้างต้น
+  - ในกรณีซึ่งเกิดภาวะ paraphimosis มานานซึ่งมีการบวมและ/หรืออักเสบของหนังหุ้มปลายอย่างมาก การรักษาด้วยวิธีการที่หนึ่งหรือวิธีการที่สองอาจไม่ประสบผลสำเร็จ ในกรณีเช่นนั้นควรทำ Dorsal slit โดยใช้ใบมีดผ่าตัดกรีดตามยาวทางด้านบน (Dorsal) ของรอยตีบแคบหนังหุ้มปลายซึ่งติดรัด (หลังจากที่ได้ anesthesised ตำแหน่งนั้นแล้วด้วย 1% Lignocaine) เพื่อคลายเนื้อเยื่อซึ่งมีลักษณะเป็นวงแหวนที่บีบรัดอยู่ออกเสียก่อน แล้วเย็บตามขวางด้วยไหมละลายขนาดเล็กเช่น 0000 หรือ 00000 (รูปที่ 4) ซึ่งจะทำให้สามารถรูดร่นหนังหุ้มปลายให้กลับเข้าที่ได้ และ ช่วยลดการบวม/อักเสบของหนังหุ้มปลายก่อนที่จะให้การรักษาแบบแก้ปัญหาอย่างถาวรต่อไป
+- **การรักษาแบบแก้ปัญหาอย่างถาวรถาวร** คือการขลิบออกส่วนเกินของหนังหุ้มปลายองคชาติที่มีรูเปิดตีบแคบ (วิธีการดังได้กล่าวถึงแล้วในการผ่าตัดรักษาภาวะ phimosis) ทั้งนี้ถ้าเป็นไปได้ควรได้ผ่านขั้นตอนที่ได้ดึงรูดหนังหุ้มปลายกลับเข้าที่แล้ว และการบวมและ/หรืออักเสบของหนังหุ้มปลายได้ลดลงหรือหมดไปแล้ว
+
+**References**
+1. Gairdner D. The fate of the foreskin. A study of circumcision. *Brit Med J.* 1949;2:1433.
+2. Lindhagen T. Topical clobetasol propionate compared with placebo in treatment of unretractable foreskin. *Eur J Surg* 1996;162:969.
+3. Monsour MA, Rabinovitch HH, Dean GE. Medical management of phimosis in children: Our experience with topical steroids. *J Urol* 1999;162:1162-1164.
+4. Chu CC, Chen KC, Diua GY. Topical steroid treatment of phimosis in boys. *J Urol* 1999;162:861-863.
+5. Golubovic Z, Milanovic D, Vukadinovic V, Rakic I and Perovic S. The conservative treatment of phimosis in boy. *Brit J Urol* 1996; 78:786-788.
+6. Wright JE. The treatment of childhood phimosis with topical steroid. *Aust NZ J Surg* 1994;64:327-8.
+7. Delela D, Agarwal R. Treatment of childhood phimosis with topical steroid [letter]. *Aust NZ J Surg* 1995;65:57-8.
+8. Sinha S, Babu MV. Treatment of childhood phimosis with topical steroid [letter]. *Aust NZ J Surg* 1994; 64:861
+9. Lund L, Wai KH, et al. Effect of topical steroid on non-retractile prepubertal foreskin by a prospective, randomized[unclear: end of line cut off by the scan edge] double-blind study. Scand J Urol Nephrol 2000;34:267-69.
+10. Atilla MK, Dunduroz, et al. A nonsurgical approach to the treatment of phimosis: local nonsteroidal anti-inflammatory ointment application. *J Urol* 1997;158:196.
+11. Raveenthiran V. Reduction of paraphimosis: a technique based on pathophysiology. *Br J Surg* 1996; 83:1247.
+
+<!-- p.23 (printed: 23) -->
+## 6. Acute Scrotal Pain
+
+**ทบทวนความรู้พื้นฐาน**
+- **มหกายภาพของ scrotum & scrotal content** อัณฑะมี fibrous connective tissue ซึ่งเหนียวแน่นแข็งแกร่ง ที่ชื่อว่า tunica albuginea เป็นถุงห่อหุ้ม ประมาณเดือนที่เจ็ดของการพัฒนาของทารกในครรภ์ของมารดา อัณฑะจะลื่นไหลลงมาใน scotum ในกระบวนการนี้อัณฑะจะดึงส่วนของ peritoneum ที่เรียกว่า processus vaginalis ตามลงมาด้วย ซึ่งต่อมาส่วนของ processus vaginalis ที่คู่ขนานมากับ spermatic cord จะตีบตันหมดไปเหลือแต่ processus vaginalis ส่วนที่อยู่รอบๆอัณฑะห่อหุ้มอัณฑะที่เรียกชื่อใหม่ว่า tunica vaginalis ซึ่งแบ่งออกได้เป็นสองส่วนคือ (I) visceral layer เป็นส่วน ของ tunica vaginalis ที่หุ้มห่ออัณฑะและ epididymis แนบติดแน่นกับ tunica albuginea และ (ii) parietal layer เป็นส่วนที่เหลือของ tunica vaginalis ซึ่งล้อมรอบด้านหน้า/ด้านข้างของอัณฑะและ epididymis. เท่านั้น *คงเหลือ "bare area" ทางด้านหลังของอัณฑะซึ่งมิได้ถูกล้อมรอบหรือห่อหุ้มด้วย tunica vaginalis เป็นบริเวณที่เส้นเลือด หลอดน้ำเหลือง และเส้นประสาทเข้าสู่อัณฑะ และเชื่อมอัณฑะให้ติดอยู่กับถุงอัณฑะ*
+- **ระบบไหลเวียนของเลือดใน Scrotum & Scrotal content**
+
+  **เส้นเลือดแดง** มาจากสามแหล่ง คือ (I) Testicular artery เป็นแขนงจาก aorta ไปเลี้ยงอัณฑะ (ii) Cremasteric artery เป็นแขนงจาก inferior epigastric ไปเลี้ยง scrotal sac และเนื้อเยื่อที่ห่อหุ้ม spermatic cord (iii) Artery to ductus deferens เป็นแขนงจาก superior vesical artery ไปเลี้ยง vas deferens และ epididymis. *มีการเชื่อมต่อถึงกันและกันบ้างระหว่าง artery ทั้งสามเส้นนี้แต่ไม่เพียงพอที่จะเลี้ยงอัณฑะให้อยู่รอดได้ถ้าหากมีการอุดตันหรือตัดขาดของ testicular artery*
+
+  **เส้นเลือดดำ** การไหลเวียนกลับของเลือดดำจาก scrotum & scrotal content ประกอบด้วย (I) เส้นเลือดดำออกจากอัณฑะทาง mediastinal testes แล้วรวมกับเส้นเลือดดำจาก epididymis เป็น pampininiform plexus ที่ spermatic cord ส่วนถัดต่อจากอัณฑะ (ii) cremasteric vein plexus ซึ่งรับเลือดดำจาก scrotal sac นั้นอยู่ใต้ต่อ pampiniform plexus และเชื่อมต่อกับ pampiniform plexus. Testicular vein ข้างขวาเชื่อมต่อโดยตรงเข้า inferior vena cava แต่ testicular vein ข้างซ้ายไปเชื่อมต่อกับ renal vein ข้างซ้าย
+
+  เส้นเลือดแดง เส้นเลือดดำ รวมทั้ง หลอดน้ำเหลือง เส้นประสาท และ ductus deferens ถูกห่อหุ้มหลวมๆด้วย connective tissue รวมกันเป็น spermatic cord
+- Scrotum ติดต่อทางด้านหน้าผ่าน Inguinal canal ได้ถึง Abdominal cavity และ Retroperitoneum space ทางด้านหลัง Subcutaneous fat planes ของ Scrotum ติดต่อถึง Ischiorectal fossa ดังนั้น Acute Scrotal masses และ/หรือ Pain จึงอาจเกิดขึ้นได้จากพยาธิสภาพ (I) ของ scrotum เอง (ii) ของอวัยวะซึ่งถูก scrotum ห่อหุ้มอยู่ (iii) จากภายในช่องท้องหรือ retroperitoneum และ (iv) จากบริเวณ perirectum
+- Scrotum มีหน้าที่ห่อหุ้มและปกป้องอัณฑะจากสิ่งแวดล้อม โดยเฉพาะจากความร้อนของร่างกายซึ่งเป็นผลเสียต่อ Spermatogenesis. อุณหภูมิปกติของอัณฑะต่ำกว่าอุณหภูมิของร่างกายประมาณ 2 ดีกรีเซลเซียส นอกจากอัณฑะแล้วใน Scrotum ยังมี Epididymis, Appendage testis, Vas deferens, Spermatic vessels และช่องว่างระหว่าง parietal และ visceral tunica vaginalis
+- Genitofemoral nerve ซึ่งมีศูนย์อยู่ที่ประสาทไขสันหลังระดับ L1 และ L2 (ซ้อนกันกับศูนย์ประสาทที่เลี้ยงอัณฑะ T11-L2) แบ่งออกเป็นสองแขนง คือ (I) Genital branch ซึ่งเลี้ยง Tunica vaginalis
+
+<!-- p.24 (printed: 24) -->
+และ (ii) Femoral branch ซึ่งเลี้ยงผิวหนังบริเวณ Scarpa's triangle ดังนั้นความเจ็บปวดในระยะแรกเริ่มที่เกิดจากพยาธิสภาพของอัณฑะและ/หรือ epididymis จึงอาจ referred ไปที่บริเวณ internal inguinal ring (จุดครึ่งทางระหว่าง pubic symphysis ถึง anterior superior iliac spine) มีผลให้ผู้ป่วยมาพบแพทย์ด้วยอาการปวดที่ lower abdomen ก่อน ต่อเมื่อพยาธิสภาพรุนแรงมากขึ้นลุกลามถึงชั้น parietal ของ tunica vaginalis ผู้ป่วยจึงให้อาการปวดและกดเจ็บที่ตำแหน่งของอัณฑะเอง
+- Scrotum อยู่ในตำแหน่งที่ห้อยต่ำ (dependent position) กว่า spermatic cord เสมอไม่ว่าผู้ป่วยจะยืน นั่ง หรือนอน ซึ่งมีผลต่อความรุนแรงของอาการปวดจากพยาธิสภาพของอวัยวะภายใน scrotum และต่อการไหลเวียนของเลือด/น้ำเหลืองของ scrotum
+
+**อุบัติการณ์** ส่วนใหญ่ของปัญหา Acute Scrotal Pain เกิดขึ้นกับผู้ป่วยเด็กวัยใกล้เจริญพันธุ์ และ young adult ⁽¹⁻⁶⁾
+
+**สาเหตุ** อาการเจ็บปวดซึ่งเกิดขึ้นอย่างเฉียบพลันที่อัณฑะ/ถุงอัณฑะอาจเกิดจาก
+1. **พยาธิสภาพของตัวอัณฑะเอง**
+   - i. พยาธิสภาพซึ่งทำให้อัณฑะ / ส่วนของอัณฑะขาดเลือดแดงไปเลี้ยง (ischemia) อย่างเฉียบพลัน เช่น Spermatic cord บิดเป็นเกลียวที่ขั้วอัณฑะ (Torsion Spermatic cord) และ Torsion Testicular Appendages (เช่น Appendix Testis, Paradidymis และ Appendix of Epididymis)
+   - ii. พยาธิสภาพซึ่งทำให้อัณฑะ/ส่วนประกอบของอัณฑะบวมมากอย่างเฉียบพลัน เช่น Acute Epididymitis
+2. **พยาธิสภาพของถุงอัณฑะ** เช่น การอักเสบติดเชื้อและเน่าตายของผนังถุงอัณฑะ (Necrotizing Fasciitis = Fournier's gangrene)
+3. **พยาธิสภาพของอวัยวะอื่นใกล้เคียงกับอัณฑะ/ถุงอัณฑะ** เช่น มีส่วนของลำไส้ไหลเลื่อนผ่านจุดอ่อนที่ขาหนีบออกมาติดค้าง (incarcerated/strangulated inguinal hernia)
+4. **พยาธิสภาพ ณ ตำแหน่งอื่นซึ่งอยู่ห่างไกลจากอัณฑะ/ถุงอัณฑะ** ให้อาการปวดร้าว (Radiating/Referred) มาที่อัณฑะหรือถุงอัณฑะ เช่นในกรณีก้อนนิ่วอุดตันหลอดไต ณ ตำแหน่งซึ่งใกล้รอยต่อหลอดไตกับกรวยไต
+
+**ความสำคัญของ Acute Scrotal Pain**
+1. **อาการเจ็บปวดซึ่งเกิดขึ้นอย่างเฉียบพลันที่บริเวณถุงอัณฑะ/อัณฑะ ในเด็กและ Young Adult ควรให้การวินิจฉัยในขั้นต้นไว้ก่อนว่าเกิดจากภาวะขาดเลือดแดงมาเลี้ยงอย่างเฉียบพลัน (Acute ischemia) เพราะอัณฑะหมุนรอบแกนตัวเองได้ยังผลให้ spermatic cord บิดเป็นเกลียว (Torsion spermatic cord = Torsion testis)** ⁽²˒³˒⁶⁻¹⁰⁾ **จนกว่าจะวินิจฉัยแยกโรคได้ว่าอาการเจ็บปวดที่ว่านั้นเกิดมาจากสาเหตุอื่นๆ**
+2. อาการเจ็บปวดซึ่งเกิดขึ้นอย่างเฉียบพลันที่บริเวณถุงอัณฑะ/อัณฑะ (Acute Scrotal Pain) ส่วนใหญ่พบว่ามีการบวม/เพิ่มขนาด (Swelling) ของ อวัยวะภายในถุงอัณฑะ และ/หรือผนังถุงอัณฑะร่วมด้วย
+3. โรคที่ให้อาการ ***Acute Scrotal Pain ซึ่งเป็นภาวะฉุกเฉินอย่างแท้จริงทางศัลยกรรมที่ต้องวินิจฉัยให้ได้ถูกต้องอย่างเร่งด่วนเพื่อที่จะได้ให้การผ่าตัดรักษาทันที*** คือ (I) Torsion spermatic
+
+<!-- p.25 (printed: 25) -->
+cord⁽⁷˒⁹˒¹¹⁾ (ii) Incarcerated/strangulated inguinal hernia⁽¹²˒²⁷⁾ และ (iii) Acute necrotizing fasciitis
+4. โรคซึ่งให้อาการ **Acute Scrotal pain แต่มิใช่ภาวะฉุกเฉินอย่างแท้จริงทางศัลยกรรม ซึ่งต้องวินิจฉัยแยกออกให้ได้อย่างชัดเจนจากโรคในข้อ 3** คือ (I) Torsion testicular appendages (ii) Acute epididymitis และ (iii) Acute hydrocele ในเด็กเล็ก
+
+**หลักการวินิจฉัยแยกโรค** ผู้ป่วยชายวัยเด็กหรือ Young adult ที่มาพบแพทย์ด้วยอาการเจ็บปวดซึ่งเกิดขึ้นอย่างเฉียบพลันที่บริเวณถุงอัณฑะ/อัณฑะ ควรให้การวินิจฉัยในขั้นต้นว่าอาการดังกล่าวอาจเกิดจากพยาธิสภาพในกลุ่มภาวะฉุกเฉินทางศัลยกรรมโดยเฉพาะ Torsion spermatic cord ไว้ก่อน ซึ่งต้องทำการวินิจฉัยแยกโรคให้ได้ถูกต้องอย่างเร่งรีบ เพื่อที่จะให้การผ่าตัดรักษาทันที เพราะอัณฑะมีโอกาสมากที่สุด (>80%) ที่จะฟื้นตัวกลับมาเป็นปกติได้หากสามารถแก้ไขให้มีเลือดแดงกลับมาเลี้ยงได้ภายใน 6 ชั่วโมงนับตั้งแต่เริ่มมีอาการปวด⁽¹˒⁸˒¹⁰˒¹⁴⁻¹⁶⁾ การวินิจฉัยแยกโรคอาจกระทำได้ด้วยข้อมูลและขั้นตอนดังต่อไปนี้ (ตารางที่ 5)
+1. **ขั้นตอนที่หนึ่ง History & Physical examination และ Basic laboratory finding** ส่วนใหญ่ (2/3) ของผู้ป่วยด้วยอาการ Acute scrotal pain แพทย์สามารถวินิจฉัยแยกโรคได้ค่อนข้างชัดเจนระหว่าง
+   - A. *พยาธิสภาพซึ่งตรวจคลำพบอัณฑะที่บวมและเจ็บปวด* คือ (I) Torsion spermatic cord หรือ (ii) Acute Epididymitis กับ
+   - B. พยาธิสภาพซึ่งตรวจบีบคลำได้อัณฑะไม่บวมและไม่เจ็บปวดคือ (iii) Torsion testicular appendages และ (iv) Incarcerated/Strangulated hernia ร่วมกับจากลักษณะข้อมูลของอาการ/อาการแสดง สิ่งซึ่งตรวจพบได้จากการตรวจร่างกาย และผลการตรวจทางห้องปฏิบัติการขั้นพื้นฐานดังได้แสดงไว้ในตารางประกอบ
+2. **ขั้นตอนที่สอง การตรวจประกอบทางรังสีวินิจฉัย:** ส่วนน้อย (1/3) ของผู้ป่วยซึ่งข้อมูลจากประวัติการเจ็บป่วย การตรวจร่างกายและผลการตรวจทางห้องปฏิบัติการขั้นพื้นฐานไม่สามารถช่วยให้แพทย์วินิจฉัยแยกโรคได้อย่างชัดเจน โดยเฉพาะระหว่าง Torsion spermatic cord กับ Acute epididymitis ในกรณีเช่นนี้อาจใช้วิธี
+   - ก. **ตรวจสอบการไหลเวียนของเลือดใน testis/epididymis ด้วย**
+     - (I) **Radionuclide scan**⁽¹⁷⁻¹⁹⁾ ซึ่งมีความแม่นยำ >95% ในการวินิจฉัยแยกพยาธิสภาพซึ่งให้ผลการตรวจพบมีการไหลเวียนของเลือดเพิ่มมากขึ้นใน Acute epididymitis ออกจาก พยาธิสภาพซึ่งให้ผลการตรวจพบไม่มีการไหลเวียนของเลือดในกรณีของ Torsion spermatic cord หรือ
+     - (II) **High-resolution Color-coded Duplex Ultrasonography**⁽¹⁸˒¹⁹˒²⁰˒²⁰ᵃ⁾ ซึ่งนอกจากจะมีความแม่นยำในการวินิจฉัยแยกโรคได้เทียบเท่าหรือดีกว่า Radionuclide scan แล้วยังใช้เวลาที่สั้นกว่าในกรรมวิธีการตรวจ หรือ
+   - ข. **ถ่ายภาพรังสีวินิจฉัยบริเวณ** scrotum ด้วย **M**agnetic **R**esonance **I**maging (MRI)⁽²¹⁾ ซึ่งจะช่วยวินิจฉัย Torsion spermatic cord ได้เมื่อภาพถ่ายแสดง spermatic cord ซึ่งบิดเป็นเกลียวที่ขั้วของอัณฑะ
+
+*แต่การตรวจเหล่านี้ต้องใช้เวลาเพิ่มมากขึ้น และใช้เครื่องมือพิเศษในการตรวจ จึงอาจทำให้เกิดความล่าช้าในการวินิจฉัยแยกโรคซึ่งจะเป็นผลกระทบในทางลบอย่างมากต่อผลการรักษาในกรณีของ torsion spermatic cord เพราะภาวะขาดเลือดของอัณฑะที่ยาวนานมากขึ้น*
+
+<!-- p.26 (printed: 26) -->
+![รูปที่ 1-4 Testicular anatomy, torsion, detorsion, orchiopexy, torsion of appendages](images/urology-docs-05-p026-1.jpg)
+
+> **Caption (verbatim):** รูปที่ 1 Normal testicular orientation (A); Bell-Clapper deformity (B). รูปที่ 2 A. Torsion spermatic cord; รูปที่ 2 B. Manual detorsion. รูปที่ 3 Orchiopexy: Three point fixation. รูปที่ 4 Torsion testicular Appendages — นอกเหนือไปจาก Appendix testis แล้วการบิดเป็นเกลียวที่ขั้วอาจเกิดขึ้นกับ Paradidymis (a), หรือ Appendix of epididymis (b), หรือ Vas aberrans (c)
+> **Text in image (verbatim):** Tunica albuginea; Tunica vaginalis; A; Abnormal attachment of tunica vaginalis; B; EPIDIDYMIS; MEDIAL ROTATION WITH SHORTENING OF THE CORDS; appendix testis; a; b; c
+> **Description:** A full page of six line drawings. Top left (รูปที่ 1 A): normal testis in the scrotum with the spermatic cord above, labelled tunica albuginea and tunica vaginalis, the testis attached at its back. Top right (รูปที่ 1 B, Bell-Clapper deformity): the testis hanging free inside the tunica vaginalis, with the tunica vaginalis attached high up on the cord ("Abnormal attachment of tunica vaginalis"). Middle left (รูปที่ 2 A): scrotum and testis with the epididymis labelled, curved arrows showing medial rotation with shortening of the cords. Middle right (รูปที่ 2 B): a hand holding the testis to rotate it back (manual detorsion), with a thick curved arrow. Bottom left (รูปที่ 3): the opened scrotum with sutures placed through the testis to the scrotal wall at three points (orchiopexy). Bottom right (รูปที่ 4): a testis with the cord above, with the appendix testis labelled and small bodies a, b, c on the epididymis and cord that can twist.
+> **Identifiers in image:** none
+
+<!-- p.27 (printed: 27) -->
+3. **ขั้นตอนที่สาม Surgical Exploration** เนื่องจาก (I) Torsion spermatic cord ซึ่งเป็นภาวะฉุกเฉินทางศัลยกรรมอย่างแท้จริงซึ่งต้องผ่าตัดรักษาอย่างเร่งด่วนเพื่อลดการสูญเสีย function ของอัณฑะ และ (ii) Acute epididymitis ซึ่งมิใช่ภาวะฉุกเฉินทางศัลยกรรม นั้นมี clinical features หลายอย่างซึ่งคล้ายคลึงกันอยู่มาก ทั้งวัยของผู้ป่วย ประวัติการเจ็บป่วยปวดบวมของอวัยวะภายในถุงอัณฑะ ผลการตรวจร่างกาย และผลการตรวจปัสสาวะ/เลือด จึงเป็นปัญหาที่อาจก่อให้เกิดทั้งความยุ่งยาก และความเชื่อมั่นที่จะวินิจฉัยแยกโรคทั้งสองออกจากกันได้อย่างชัดเจน อีกทั้งการตรวจพิเศษที่กล่าวถึงข้างต้นอาจส่งผลให้เกิดความล่าช้าในการให้การรักษาซึ่งจะเป็นผลกระทบในทางลบอย่างมากต่อผลการรักษาในกรณีของ torsion spermatic cord เพราะภาวะขาดเลือดของอัณฑะที่ยาวนานมากขึ้น ดังนั้นในสถานการณ์เช่นว่านี้การผ่าตัดทันทีเพื่อเข้าไปสำรวจตรวจดู Testis/Epididymis จึงเป็นทางเลือกซึ่งเหมาะสมและเป็นที่ยอมรับในสากล⁽¹˒²˒³˒⁴˒⁵˒⁷˒⁹˒²²⁾ เพราะนอกจากจะ (I) ทำให้สามารถวินิจฉัยแยกโรคได้ถูกต้องแล้ว (ii) ยังสามารถให้ definitive treatment คือ detorsion/orchiopexy ได้ทันทีในกรณีซึ่งปัญหาคือ torsion spermatic cord และ (iii) มิได้เพิ่มหรือก่อให้เกิด morbidity มากไปกว่าที่ผู้ป่วยได้รับอยู่ก่อนแล้วหากผ่าตัดสำรวจแล้วพบว่าพยาธิสภาพที่แท้จริงซึ่งก่อให้เกิดอาการ acute scrotal pain คือ acute epididymitis.
+
+**หลักการรักษา**
+1. **Torsion spermatic cord**
+
+   ปัจจัยเสี่ยงสำคัญที่อาจจะทำให้เกิด torsion spermatic cord ขึ้นได้ คือความผิดปกติที่เป็นมาแต่กำเนิดของอัณฑะซึ่งทำให้สามารถหมุนรอบแกนตัวเองได้ เพราะมิได้มีส่วนหนึ่งส่วนใดของของอัณฑะนั้นยึดติดกับผนังถุงหุ้มอัณฑะ กล่าวคือ (I) อัณฑะซึ่งอยู่ ณ ตำแหน่งปกติในถุงอัณฑะแต่มี tunica vaginalis sac หุ้มอยู่โดยรอบในลักษณะที่เรียกว่า Bell Clapper (รูปที่ 1) หรือ (ii) อัณฑะที่อยู่นอกตำแหน่งปกติ เช่น Undescended testis และ Ectopic testis
+
+   การทดลองในสัตว์พบว่าจะไม่มีเลือดแดงไหลผ่าน testicular artery ได้เลยเมื่อ spermatic cord ถูกบิดเป็นเกลียวถึง 720° ⁽²²ᵃ⁾ เมื่ออัณฑะขาดเลือดมาเลี้ยงจะเริ่มมีกระบวนการ testicular infarction เกิดขึ้นภายในสองชั่วโมง หากกระบวนการขาดเลือดยังเป็นไปอย่างต่อเนื่องถึงหกชั่วโมงจะเกิด irreversible ischemia ⁽²²ᵇ˒²²ᶜ˒²²ᵈ⁾ และในที่สุด complete infarction เมื่อครบยี่สิบชั่วโมง
+
+   ส่วนใหญ่ของผู้ป่วย torsion spermatic cord พบว่าอัณฑะหมุนรอบแกนเป็นเกลียวอยู่ระหว่าง 360°-720° จากข้อมูลในเอกสารทางการแพทย์ที่รวบรวมได้ Sheldon ได้เคยรายงานไว้ว่าโอกาสที่อัณฑะจะอยู่รอดมีได้ 95% หากได้รับการรักษาภายในสี่ชั่วโมง 90% ภายในแปดชั่วโมง 80% ภายในสิบสองชั่วโมง และเพียง 10% หากเลยยี่สิบสี่ชั่วโมงไปแล้ว ⁽²²ᵉ⁾ การรักษาแบ่งออกได้เป็นสองรูปแบบ คือ
+   - ก. **แก้ปัญหาเฉพาะหน้าชั่วคราว** ภาวะหมุนบิดเป็นเกลียวของ Spermatic cord ที่ขั้วอัณฑะเกิดขึ้นในลักษณะบิดเข้าใน "Medial rotation" ดังนั้นการรักษาแบบแก้ปัญหาชั่วคราวอาจทำได้โดยจับอัณฑะหมุนคลายเกลียว (Detorsion) ⁽²³⁻²⁵⁾ ออกไปทางตรงกันข้ามคือ "Lateral rotation" (รูปที่ 2) ทั้งนี้อาจใช้การฉีดยาระงับความรู้สึกเฉพาะที่ด้วย 1% lignocaine ในปริมาณ 10 cc ที่ spermatic cord ณ บริเวณ External inguinal ring ร่วมด้วย ซึ่งหากทำได้สำเร็จจะทำให้อาการเจ็บปวด และบวมลดลง ทำให้ไม่ต้องเร่งรีบในการผ่าตัดสำรวจเพื่อแก้ปัญหาอย่างถาวร
+   - ข. **แก้ปัญหาอย่างถาวร** ด้วยการผ่าตัดสำรวจเพื่อ (I) เปิดและตัดออกบางส่วนของ tunica vaginalis sac เพื่อขจัดความผิดปกติในลักษณะของ bell clapper (ii) คลายการบิดเป็นเกลียวของ spermatic cord ที่ขั้วอัณฑะ และ (iii) เย็บผนังอัณฑะ ณ ตำแหน่งซึ่งห่างจาก Epididymis
