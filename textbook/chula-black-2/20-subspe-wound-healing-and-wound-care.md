@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.441-466"]
 
 # Wound Healing and Wound Care
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.441 (printed: 427) -->
 # Wound Healing and Wound Care
@@ -72,7 +72,7 @@ Granulation tissue ที่พบได้ในแผลเปิดเป็�
 
 เป็นกระบวนการที่ร่างกายช่วยให้บาดแผลเปิดที่ไม่ได้ทำการปิดแผลด้วยการเย็บแผล, วาง skin graft หรือ skin flap หายเองโดย secondary intention เป็นกระบวนการที่ทำให้แผลมีขนาดเล็กลง โดยขอบแผลทั้งหมดจะหดรัดตัวเข้าสู่ศูนย์กลางแผล โดยกระบวนการนี้จะสามารถลดขนาดของบาดแผลได้อย่างรวดเร็วมาก เมื่อเทียบกับกระบวนการอื่นๆ ที่ช่วยในการหายของแผล เช่น epithelialization หรือ scar formation โดยไม่ต้องมีการสร้างเนื้อเยื่อใหม่ขึ้น กระบวนการนี้ในสัตว์ชนิดอื่นจะมีประสิทธิภาพสูงมากกว่าในมนุษย์ สัตว์เลี้ยงลูกด้วยน้ำนม เช่น หนู แมว สุนัข หรือกระต่ายจะมีชั้นกล้ามเนื้อบางๆที่เรียกว่า panniculus carnosus อยู่ระหว่างชั้นไขมันใต้ผิวหนังและกล้ามเนื้อ ซึ่งจะทำให้ผิวหนังของสัตว์เหล่านี้ยืดได้มากและบาดแผลจะสามารถหดเข้าหากันได้มาก ในมนุษย์จะไม่พบชั้นกล้ามเนื้อนี้ และบาดแผลจะหดรั้งได้มากหรือน้อยก็จะขึ้นกับขนาดของบาดแผลและความยืดหยุ่นของผิวหนังบริเวณนั้น การหดรั้งจะเกิดได้มากที่สุดที่บริเวณ perineum และลำตัว รองมาได้แก่บริเวณศีรษะและคอ และจะน้อยที่สุดที่บริเวณแขน ขา การทำงานของเซลล์ที่ทำให้เกิดแรงดึงนี้ยังไม่เป็นที่เข้าใจถ่องแท้ เราพบว่า แรงดึงที่เกิดขึ้นน่าจะมาจาก myofibroblast ซึ่งเป็นเซลล์ที่คล้าย fibroblast แต่มี smooth muscle, microfilament อยู่ภายใน cytoplasm
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p446-1](images/chula-black-2-p446-1.jpg)
 
 <!-- p.447 (printed: 433) -->
 รูปที่ 3 Wound contraction เป็นกลไกที่ทำให้แผลมีขนาดเล็กลงได้โดยแรงดึงจะทำให้เกิดการหดรัดตัวเข้าสู่ศูนย์กลางแผล
@@ -87,7 +87,7 @@ Wound contraction เป็นกลไกที่ทำให้แผลม�
 
 บาดแผลที่เริ่มจะหายเหล่านี้ประกอบไปด้วย ECM เช่นเดียวกับในผิวหนังปกติ แม้ว่าจะมีองค์ประกอบที่แตกต่างกัน ECM เหล่านี้จะมีการเปลี่ยนแปลงอยู่ตลอดเวลา โดยผ่านการสร้างขึ้นใหม่และทำลายวนเวียนไปเช่นนี้ตั้งแต่ประมาณ วันที่ 21 จนถึง 1 ปี หลังเกิด
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p447-1](images/chula-black-2-p447-1.jpg)
 
 <!-- p.448 (printed: 434) -->
 บาดแผล การสร้างที่ทำให้บาดแผลแข็งแรงขึ้นมาจากการเกิดการ intermolecular cross-linking ของ collagen โดยอาศัยเอ็นไซม์ lysyl oxidase ส่วนการย่อยสลาย ECM นั้นจะอาศัย matrix metalloproteinases ได้แก่ collagenases, gelatinases และ stromelysins สมดุลของทั้งสองกระบวนการนี้สำคัญมากในการทำให้บาดแผลใหม่พัฒนากลายไปเป็น mature scar อย่างไรก็ตามแม้กระบวนการหายของแผลสมบูรณ์แล้ว collagen ในแผลก็ยังคงมีสภาพที่เป็นระเบียบเรียบร้อยไม่เท่ากับที่พบในผิวหนังปกติ
@@ -97,7 +97,7 @@ Wound contraction เป็นกลไกที่ทำให้แผลม�
 รูปที่ 4
 แสดงการปรับตัวของแผลเป็นเมื่อระยะเวลาผ่านไป จากเดิมที่มีสีแดง นูน คันหรือเจ็บ ตึง และไม่สวยงามในระยะแรก ก็จะค่อยๆ ใกล้เคียงกับผิวหนังปกติมากขึ้น แต่อย่างไรก็ตามก็จะปรับตัวได้ร้อยละ 75-80 ของผิวหนังปกติเท่านั้น
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p448-1](images/chula-black-2-p448-1.jpg)
 
 <!-- p.449 (printed: 435) -->
 # Regulation
@@ -127,7 +127,7 @@ Growth factors ทำหน้าที่สำคัญในการกร�
 
 รูปที่ 5 Hypertrophic scar ที่เกิดจากบาดแผลไฟไหม้น้ำร้อนลวก
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+[figure p452-1 withheld: photo with a date stamp]
 
 <!-- p.453 (printed: 439) -->
 รูปที่ 6 Keloid ที่เกิดหลังการเจาะใบหู
@@ -136,7 +136,7 @@ Growth factors ทำหน้าที่สำคัญในการกร�
 
 ได้มีการศึกษาและค้นพบว่าการหายของบาดแผลในสัตว์ทดลองที่ยังเป็นตัวอ่อน (fetus) ในช่วงแรกของการตั้งครรภ์ในท้องแม่นั้น เป็นกระบวนการหายของแผลที่ไม่หลงเหลือร่องรอยของแผลเป็นไว้เลย เป็นกระบวนการหายแบบ regeneration ไม่ได้เป็นแบบ reparation ตั้งแต่นั้นมาได้มีความพยายามที่จะทำให้ขบวนการหายของแผลในผู้ป่วยมีความใกล้เคียงการหายของตัวอ่อนมากที่สุด มีการใช้ความรู้ในเรื่องสิ่งแวดล้อม ปัจจัยต่างๆ growth factors เข้ามาใช้ แต่ก็ยังไม่สามารถทำให้เกิดขึ้นได้ในสภาวะหลังจากที่ตัวอ่อนคลอดออกมาจากครรภ์แล้วได้เลย
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p453-1](images/chula-black-2-p453-1.jpg)
 
 <!-- p.454 (printed: 440) -->
 # แผลเรื้อรัง (Chronic wound)
@@ -284,7 +284,7 @@ hydrocolloids เป็นคำที่ใช้เรียกกลุ่ม
 
 วัสดุกลุ่มนี้ ในปัจจุบันได้มีการพัฒนาไปอย่างมาก โดยเริ่มต้นจากการเป็นแค่วัสดุปิดแผลชั่วคราวจนได้พัฒนาไปถึงขั้นการทำเป็นวัสดุปิดแผลถาวร ได้มีการใช้เทคโนโลยีเพื่อทำให้ตัววัสดุมีคุณสมบัติใกล้เคียงกับวัสดุชีวภาพ โดยที่ผู้ป่วยไม่ต้องเสี่ยงกับโรคติดต่อที่มากับเลือด ตัวอย่างของวัสดุในกลุ่มนี้ เช่น Biobrain® ซึ่งประกอบไปด้วยแผ่นซิลิโคน และ bovine collagen ที่ประกอบขึ้นมาเป็นแผ่น ข้อด้อยอย่างมากของวัสดุในกลุ่มนี้ได้แก่ราคาที่ยังค่อนข้างแพง
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p463-1](images/chula-black-2-p463-1.jpg)
 
 <!-- p.464 (printed: 450) -->
 รูปที่ 8 การปิดบาดแผลแบบชั่วคราวหลังจากทำความสะอาดหรือกำจัดเนื้อตายออกจากบาดแผลแล้ว (ซ้าย) ปิดด้วยผิวหนังสังเคราะห์ Biobrane<sup>®</sup> ในผู้ป่วยเด็กที่มีบาดแผล partial-thickness burns (ขวา) ปิดด้วย allograft skin จากธนาคารผิวหนังในผู้ป่วย deep partial-thickness burns
@@ -295,7 +295,7 @@ hydrocolloids เป็นคำที่ใช้เรียกกลุ่ม
 
 กลไกการทำงานของเทคนิคนี้ประกอบไปด้วยสองกลไกที่สำคัญ กลไกแรกได้แก่การลดการบวมของบาดแผล ปกติในขั้นตอนการหายของบาดแผลนั้นจะต้องผ่านขั้นตอนการอักเสบ (inflammation) ร่วมกับการที่ร่างกายหลั่ง mediators จำนวนมากออกมาทั้งสองขบวนการนี้ทำให้เกิดการขยายตัวของเส้นเลือดและทำให้เกิดช่องว่างระหว่างendothelial เซลล์ ที่ผนังของเส้นเลือด ผลที่ตามมาก็คือจะมีของเหลวเคลื่อนย้ายเข้าไปสู่ perivascular space นอกเหนือไปจากนั้นในบาดแผลจะพบเส้นเลือดและท่อน้ำเหลืองที่ได้รับบาดเจ็บ ทำให้เกิดการรั่วของเลือดและของเหลวเช่นเดียวกันด้วย การที่มีของเหลวรั่วออกมาเช่นนี้จะทำให้เกิดการบวมและมีผลทำให้เซลล์ต่างๆ ได้รับออกซิเจนจากการ
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p464-1](images/chula-black-2-p464-1.jpg)
 
 <!-- p.465 (printed: 451) -->
 ซึมผ่านลดลง เทคนิคนี้จะลดการบวมจากทั้ง transudate และ wound exudate ทำให้เซลล์สามารถได้รับออกซิเจนได้ดีขึ้น

@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.501-522"]
 
 # มะเร็งช่องปาก
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.501 (printed: 487) -->
 # มะเร็งช่องปาก
@@ -281,8 +281,6 @@ lip carcinoma เกิดที่บริเวณ lower lip 88-95%, upper li
 24. National Comprehensive Cancer Network. Head and neck cancers (Version 1.2018). NCCN clinical practice guidelines in oncology. Available at: https://www.nccn.org/ professionals/physician\_gls/pdf/headand-neck.pdf. Accessed April 1, 2018
 
 มะเร็งช่องปาก
-
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
 
 <!-- p.520 (printed: 506) -->
 25. Barry C, Shaw R, Woolgar J, Rogers S, Lowe D, Brown J. OP081: Evidence to support: A 3mm margin as oncologically safe in early oral SCC. Oral Oncology 2013;49:S37.

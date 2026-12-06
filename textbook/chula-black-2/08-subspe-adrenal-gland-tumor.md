@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.167-190"]
 
 # เนื้องอกของต่อมหมวกไต
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.167 (printed: 153) -->
 # เนื้องอกของต่อมหมวกไต
@@ -93,7 +93,7 @@ Primary aldosteronism เกิดได้จากหลายสาเหต�
 
 รูปที่ 1 ภาพ CT scan แสดง aldosterone-producing adenoma (APA) ที่ต่อมหมวกไตข้างซ้าย
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p172-1](images/chula-black-2-p172-1.jpg)
 
 <!-- p.173 (printed: 159) -->
 รูปที่ 2 ภาพชิ้นเนื้อต่อมหมวกไตหลังการผ่าตัด laparoscopic adrenalectomy
@@ -108,7 +108,7 @@ Primary aldosteronism เกิดได้จากหลายสาเหต�
 
 คือ ภาวะที่ต่อมหมวกไตมีการสร้างฮอร์โมน glucocorticoid (hypercortisolemia) มากผิดปกติ เป็นโรคที่พบได้น้อย โดยจะพบประมาณ 2-5 คนต่อประชากร 1 ล้านคน11 ฮอร์โมน cortisol จะช่วยให้ร่างกายปรับตัวได้ในภาวะเครียดทั้งทางร่างกายและจิตใจโดยจะเพิ่มระดับน้ำตาลในเลือดผ่านการยับยั้งการทำงานของฮอร์โมนอินซูลินและกระตุ้นให้เซลล์ตับเปลี่ยนกรดอะมิโนและกรดไขมันเป็นไกลโคเจนสะสมไว้ แล้วเปลี่ยนเป็นกลูโคสเพื่อส่งเข้าสู่กระแสเลือด นอกจากนี้ยังทำหน้าที่ลดการอักเสบของร่างกายด้วย12
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p173-1](images/chula-black-2-p173-1.jpg)
 
 <!-- p.174 (printed: 160) -->
 การสร้าง cortisol จะถูกควบคุมด้วย hypothalamic-pituitary-adrenal (HPA) axis โดย corticotropin-releasing hormone (CRH) ที่สร้างจาก hypothalamus จะกระตุ้นต่อมใต้สมองส่วนหน้าให้สร้าง ACTH มากระตุ้นต่อมหมวกไตให้สร้าง cortisol โดยปริมาณการสร้างจะแตกต่างกันระหว่างวัน (circadian pattern) จะพบระดับ cortisol ในเลือดสูงที่สุดช่วงเช้าและต่ำที่สุดช่วง 23 นาฬิกา และการมีปริมาณ cortisol ที่สูงในเลือดสามารถเกิดการ negative feedback ไปยับยั้งการสร้าง CRH และ ACTH ทำให้เกิดการสร้าง cortisol ลดลงได้ 13
@@ -232,7 +232,7 @@ Adrenal medulla จะสร้างสาร catecholamines ซึ่งปร
 
 - การผ่าตัด เป็นวิธีการรักษาเริ่มต้นโดยผ่าตัดเอามะเร็งพร้อมทั้งต่อมหมวกไตออกโดยต้องตัดเนื้อเยื่อข้างเคียงที่มีการลุกลามของเนื้อมะเร็งออกให้หมดแบบ En-bloc resection รวมทั้งเลาะต่อมน้ำเหลืองบริเวณรอบๆ ต่อมหมวกไตและบริเวณขั้วไตออกด้วย
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p182-1](images/chula-black-2-p182-1.jpg)
 
 <!-- p.183 (printed: 169) -->
 วิธีการผ่าตัดถ้ามะเร็งมีขนาดเล็กกว่า 6 เซนติเมตร และไม่มีการลุกลามไปยังอวัยวะข้างเคียง แนะนำทำผ่าตัดโดย laparoscopy แต่ถ้ามะเร็งมีขนาดใหญ่กว่า 6 เซนติเมตร หรือมีการลุกลามอวัยวะข้างเคียง แนะนำให้ทำผ่าตัดแบบเปิดช่องท้อง33
@@ -292,7 +292,7 @@ Ganglioneuroma เป็น benign neuroectodermal tumor ที่พบน้�
 
 ภาพ CT scan แสดง myelolipoma ที่ต่อมหมวกไตข้างขวา เห็นลักษณะ macroscopic fat
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p186-1](images/chula-black-2-p186-1.jpg)
 
 <!-- p.187 (printed: 173) -->
 512
@@ -314,7 +314,7 @@ Ganglioneuroma เป็น benign neuroectodermal tumor ที่พบน้�
 
 6. Rossi GP, Bernini G, Caliumi C, et al. A prospective study of the prevalence of primary aldosteronism in 1,125 hypertensive patients. J Am Coll Cardiol 2006;48:2293-300.
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p187-1](images/chula-black-2-p187-1.jpg)
 
 <!-- p.188 (printed: 174) -->
 7. Monticone S, D’Ascenzo F, Moretti C, et al. Cardiovascular events and target organ damage in primary aldosteronism compared with essential hypertension: a systematic review and meta-analysis. Lancet Diabetes Endocrinol 2018;6:41-50.

@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.819-841"]
 
 # Thoracic and Mediastinal Trauma
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.819 (printed: 805) -->
 # Thoracic and Mediastinal Trauma
@@ -172,7 +172,7 @@ Treatment ควรปิดแผลแบบ Three-point fixation (รูป�
 
 Treatment การรักษาเบื้องต้น คือ การลดอาการปวดด้วยการทำ Thoracic epidural analgesia แต่ 2 ใน 3 ของผู้ป่วยเหล่านี้อาจจะต้องใส่ Endotracheal tube ถ้าผู้ป่วยยังหายใจได้ไม่พอ เช่น ยังเหนื่อยหอบ ควรใส่ Endotracheal Tube ใช้เครื่องช่วยหายใจ (Ventilator) แรงดันบวกเป็น Internal Splint ซึ่งทำให้ซี่โครงที่หักเข้าที่ได้ไม่มากก็น้อย การใช้เครื่องช่วยหายใจอาจใช้ไปประมาณ 2 สัปดาห์เพื่อให้ซี่โครงกลับเข้าที่แต่ต้องให้การดูแลอย่างใกล้ชิดตลอดเวลาที่ใช้เครื่อง และเลิกใช้เครื่องช่วยหายใจทันทีที่ผู้ป่วยหายใจเองได้เพียงพอ
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p827-1](images/chula-black-2-p827-1.jpg)
 
 <!-- p.828 (printed: 814) -->
 ข้อบ่งชี้คร่าวๆ ในการตัดสินใจใส่ท่อช่วยหายใจและใช้เครื่องช่วยหายใจ คือ
@@ -356,7 +356,7 @@ Diagnosis ผู้ป่วยมักจะมี Subcutaneous Emphysema แ�
 
 2. ใส่ท่อหลอดลมในกรณี Trachea Injury เพื่อปกป้องภาวะทางเดินหายใจอุดตัน
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p835-1](images/chula-black-2-p835-1.jpg)
 
 <!-- p.836 (printed: 822) -->
 3. ผ่าตัดเปิดทรวงอก (Thoracotomy) เพื่อซ่อมรอยรั่วในหลอดลมสวน Bronchus หรือ Trachea ส่วนล่าง
@@ -418,7 +418,7 @@ Treatment เป็นการรักษาการบาดเจ็บต�
 
 มีผู้ให้ grading ของ Traumatic aortic injury ไว้หลายวิธี โดยรูปแบบที่ได้รับการยอมรับและใช้กันอย่างแพร่หลาย คิดค้นโดย Azzizadeh ในปี 2005 ซึ่งเป็น Grading ที่นิยมใช้มากที่สุด และใช้อ้างอิงใน Society of vascular surgery (SVS) อีกด้วย โดยแบ่งเป็น 4 grades
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p838-1](images/chula-black-2-p838-1.jpg)
 
 <!-- p.839 (printed: 825) -->
 Grade I : Intimal tear
@@ -454,7 +454,13 @@ Treatment อาศัยการผ่าตัดฉุกเฉินเพ�
 
 อันตรายอาจเกิดจากลำไส้ลอดผ่านกะบังลมเข้าไปในทรวงอก และเกิด Strangulation ซึ่งวินิจฉัยได้ลำบาก ถ้าอวัยวะในช่องท้องเลื่อนเข้าไปในทรวงอกมาก ปอดข้างนั้นอาจถูกกดจนเกิดปัญหาทางการหายใจ
 
-[4 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p839-1](images/chula-black-2-p839-1.jpg)
+
+![Figure p839-2](images/chula-black-2-p839-2.jpg)
+
+![Figure p839-3](images/chula-black-2-p839-3.jpg)
+
+![Figure p839-4](images/chula-black-2-p839-4.jpg)
 
 <!-- p.840 (printed: 826) -->
 Diagnosis กะบังลมแตกและไม่มีอวัยวะในท้องเลื่อนเข้าทรวงอก มักจะวินิจฉัยไม่ได้ก่อนผ่าตัด ในรายที่มีลำไส้เลื่อนผ่านกะบังลม (Diaphragmatic Hernia) การวินิจฉัยส่วนมากจะได้จากภาพเอกซเรย์ บางรายอาจวินิจฉัยได้ก่อนถ้าได้ยินเสียงลำไส้ในทรวงอกอวัยวะของช่องท้องที่เลื่อนเข้าไปในทรวงอกบ่อยที่สุดคือกระเพาะอาหาร Greater Omentum และ Transverse Colon ภาพเอกซเรย์ทรวงอกจะเห็นเงาอากาศในกระเพาะหรือลำไส้อยู่เหนือกะบังลม ถ้าใส่ NG Tube อาจเห็นเงาของท่อเข้าไปอยู่เหนือกะบังลมการกลืนหรือสวนสารทึบรังสีจะพบกระเพาะหรือลำไส้ใหญ่อยู่ในทรวงอก

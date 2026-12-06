@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.654-676"]
 
 # Flexor and Extensor Tendon Injury (part 2 of 2)
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.654 (printed: 640) -->
 Sagittal band เป็นตัวเชื่อม extensor tendon กับ volar plate ที่ตำแหน่งข้อ MP เป็นตัวยึดให้ extensor tendon อยู่ตำแหน่งกึ่งกลางอย่างเหมาะสม
@@ -51,7 +51,7 @@ Dorsal, volar interosseous muscles
 
 การเหยียดนิ้วที่ข้อ MP มาจากการทำงานของกล้ามเนื้อ extrinsic extensor ทั้งหมดส่วนการเหยียดข้อ PIP มาจากการทำงานของกล้ามเนื้อ intrinsic interossei และ
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p654-1](images/chula-black-2-p654-1.jpg)
 
 <!-- p.655 (printed: 641) -->
 lumbricals โดยตำแหน่งการเกาะของ central slip ที่ middle phalanx มีส่วนช่วยเริ่มต้นการเหยียดนิ้ว อย่างไรก็ตามถึงแม้ว่า central slip จะขาดไปทั้งหมดแต่หากมี triangular ligament, lateral bands และ transverse retinacular ligaments ที่ปกติอยู่จะสามารถเหยียดนิ้ว IP ได้
@@ -66,7 +66,9 @@ B
 
 รูปที่ 16B เมื่อเกิดข้อ MP hyperextension ทำให้ระบบ EDC ในตำแหน่ง distal ต่อ sagittal band เกิดการหย่อน เพิ่มความตึงของ flexor tendon ต่อข้อ IP DIP และ PIP งอ ทำให้เกิด claw finger13
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p655-1](images/chula-black-2-p655-1.jpg)
+
+![Figure p655-2](images/chula-black-2-p655-2.jpg)
 
 <!-- p.656 (printed: 642) -->
 รูปที่ 17 แสดง Elson test ที่ผิดปกติ14
@@ -75,7 +77,7 @@ Elson Test14 (รูปที่ 17)
 
 เมื่อข้อ PIP ถูกงอ passive อย่างเต็มที่ central slip จะโดนดึงมาทาง distal มากขึ้นทำให้เกิดความหย่อนที่บริเวณ lateral bands ที่เชื่อมต่อกับ terminal tendon และ lateral bands ที่เชื่อมกับ central slip เอง ทำให้ตามปกติในขณะที่ PIP ถูกงออยู่จะไม่สามารถเหยียดข้อ DIP ได้ Elson3 บรรยายถึงวิธีการตรวจร่างกายเพื่อหา central slip injury โดยให้ผู้ตรวจงอข้อ PIP ของผู้ป่วยไว้ที่ 90 องศา วางนิ้วไว้ที่ขอบโต๊ะ จากนั้นให้ผู้ป่วยพยามออกแรง active เพื่อเหยียดข้อ PIP ถ้ามีการบาดเจ็บของ central slip ผู้ตรวจจะไม่รู้สึกถึงแรงเหยียดข้อ PIP แต่จะสังเกตเห็นการเหยียดที่ข้อ DIP แทน ดังรูปที่ 18 ต่อมามีการนำ Elson test มาปรับใช้โดยการให้ผู้ป่วยงอข้อ PIP ของนิ้วสองข้างชนกัน และให้พยายามออกแรง active เพื่อเหยียด DIP นิ้วข้างที่มีการบาดเจ็บที่ central slip จะมีการเหยียดของ DIP มากกว่าข้างปกติ
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p656-1](images/chula-black-2-p656-1.jpg)
 
 <!-- p.657 (printed: 643) -->
 # Zones of Injury
@@ -208,7 +210,7 @@ c
 
 การเปลี่ยนแปลงของความยาว terminal tendon เพียงเล็กน้อยสามารถทำให้ลักษณะท่าของข้อ DIP มีการเปลี่ยนแปลงไปได้อย่างมาก โดยการที่เส้นเอ็น extensor ยาวขึ้น 1 mm ที่บริเวณ middle phalanx หรือข้อ DIP ทำให้เกิด extension lag 25 องศา ขณะที่ยาวขึ้น 0.5 mm ทำให้เกิด extension lag 10 องศา39 การศึกษาในปัจจุบันไม่ว่าจะเป็นการรักษาด้วย conservative หรือการผ่าตัดที่ประสบความสำเร็จ
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p664-1](images/chula-black-2-p664-1.jpg)
 
 <!-- p.665 (printed: 651) -->
 รายงานค่าเฉลี่ยของ extension lag ตั้งแต่ 1-12 องศา<sup>24, 33, 38</sup> นอกจากนั้นยังมีโอกาสเกิด dorsal hump บริเวณข้อ DIP หลังการรักษาอีกด้วย

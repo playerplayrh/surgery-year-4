@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.99-124"]
 
 # โรคต่อมลูกหมาก
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.99 (printed: 85) -->
 # โรคต่อมลูกหมาก
@@ -254,7 +254,7 @@ Is to be changed
 - Fluid intake to be reduced
 - consider other caused
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p106-1](images/chula-black-2-p106-1.jpg)
 
 <!-- p.107 (printed: 93) -->
 ## การรักษา

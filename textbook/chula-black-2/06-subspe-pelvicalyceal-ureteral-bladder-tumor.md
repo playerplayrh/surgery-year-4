@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.125-150"]
 
 # เนื้องอกที่ท่อทางเดินปัสสาวะในไตท่อไตและกระเพาะปัสสาวะ
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.125 (printed: 111) -->
 # เนื้องอกที่ท่อทางเดินปัสสาวะในไตท่อไตและกระเพาะปัสสาวะ
@@ -124,7 +124,7 @@ Tit. 4
 
 รูปที่ 1 มะเร็งชนิด transitional cell carcinoma บริเวณกรวยไตด้านซ้าย
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p131-1](images/chula-black-2-p131-1.jpg)
 
 <!-- p.132 (printed: 118) -->
 รูปที่ 2 มะเร็งชนิด transitional cell carcinoma บริเวณท่อไตด้านซ้าย
@@ -141,7 +141,7 @@ Tit. 4
 
 2. การรักษา ในผู้ป่วยบางรายอาจมีข้อบ่งชี้ในการรักษา UTUC ผ่านทางการส่องกล้อง (endoscopic treatment) โดยจะใช้พลังงานชนิดต่างๆ ทำลายเนื้องอกผ่านการส่องกล้อง
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p132-1](images/chula-black-2-p132-1.jpg)
 
 <!-- p.133 (printed: 119) -->
 ## การแบ่งระยะของโรค (staging)
@@ -289,7 +289,7 @@ TUR-BT) มีวัตถุประสงค์เพื่อการรั
 
 รูปที่ 4 ภาพแสดงการผ่าตัด TUR-BT ในมะเร็งกระเพาะปัสสาวะ
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p142-1](images/chula-black-2-p142-1.jpg)
 
 <!-- p.143 (printed: 129) -->
 หลังการผ่าตัดจะแบ่งกลุ่มผู้ป่วย NMIBC ตามความเสี่ยงในการกลับเป็นซ้ำและการลุกลามของโรคที่จัดทำโดย The European Organization for Research and Treatment of Cancer (EORTC) เพื่อใช้เป็นแนวทางในการรักษาต่อ ดังนี้

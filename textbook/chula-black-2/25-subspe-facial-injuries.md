@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.677-710"]
 
 # การบาดเจ็บบริเวณใบหน้า
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.677 (printed: 663) -->
 # การบาดเจ็บบริเวณใบหน้า
@@ -78,7 +78,7 @@ Fig. 6.4 Techniques for achieving hemostasis. (a) Anterior nasal packing. (b) Po
 
 - Temporary stabilization การจัดกระดูกชั่วคราวโดยการมัดฟัน จะลดการดึงรั้งเส้นเลือดทำให้เลือดออกลดลง โดยใช้ลวดขนาด 25-gauge มัดรอบฟัน 2 ซี่ ที่ติดกับรอยแตกเข้าหากัน (Bridle wire)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p681-1](images/chula-black-2-p681-1.jpg)
 
 <!-- p.682 (printed: 668) -->
 Bridle wiring
@@ -90,7 +90,7 @@ Bridle wiring
 
 การรักษาการบาดเจ็บบริเวณใบหน้าทั้งกระดูกและแผลฉีกขาดควรทำให้เร็วที่สุดเมื่อสภาวะต่างๆ ของผู้ป่วยปลอดภัย ทั้งนี้ศัลยแพทย์จะประเมินทั้งสภาวะผู้ป่วยทนต่อการผ่าตัดได้หรือไม่ อาการบาดเจ็บอื่นๆ บริเวณใบหน้าที่เกี่ยวข้องกับการวางแผนการผ่าตัดยิ่งทำเร็วจะทำให้ผลการผ่าตัดดีกว่า และใกล้เคียงเดิมกว่าการปล่อยไว้นานๆ อย่างไรก็ตามมีผู้ป่วยบางคนที่สภาวะต่างๆ ไม่สามารถรักษาได้ภายในระยะเวลาที่สมควร เช่น ยังห้ามเลือดไม่ได้ (ongoing blood loss) ความดันในสมองสูง (elevated intracranial pressure) มีปัญหาการแข็งตัวของเลือด (coagulation problem) การหายใจผิดปกติ (abnormal pulmonary ventilation pressure) สามารถรักษาผู้ป่วยเหล่านี้เบื้องต้นโดยใช้ยาชาเฉพาะที่ได้ (Local anesthesia) เช่น การตัดเนื้อตายและเย็บแผล การมัดฟัน เป็นต้น
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p682-1](images/chula-black-2-p682-1.jpg)
 
 <!-- p.683 (printed: 669) -->
 ## การวินิจฉัย (Diagnosis)
@@ -147,8 +147,6 @@ Bridle wiring
 670
 ศัลยศาสตร์ 2
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
-
 <!-- p.685 (printed: 671) -->
 - แผลฉีกขาดบริเวณ central third ของเส้นสมมติที่ลากจาก tragus ไปที่ central of philtrum มีโอกาสที่จะพบ parotid duct injury ร่วมด้วย ซึ่งหากสงสัยควรทดสอบโดยการ cannulated หรือ ใส่ fluid เข้าไปทาง Stensen’s duct opening (parotid duct opening) เพื่อทดสอบว่ามีการรั่วเกิดขึ้นหรือไม่
 
@@ -162,7 +160,7 @@ Bridle wiring
 
 - ตรวจดูแผลฉีกขาดในปาก ฟันหลุด ฟันโยก รอยหักของกระดูก เลือดคั่งใต้ลิ้น (sublingual hematoma)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+[figure p685-1 withheld: photo of a patient face, eyes barred]
 
 <!-- p.686 (printed: 672) -->
 # การคลำ (Palpation)
@@ -194,7 +192,7 @@ Condylar examination
 
 อย่างไรก็ตาม หากการบาดเจ็บบริเวณรอบดวงตามีความรุนแรงมาก ควรจะพิจารณาปรึกษาจักษุแพทย์ เพื่อการตรวจทั้งภายนอกและภายในดวงตาอย่างละเอียดในการหาการบาดเจ็บร่วมอื่นๆ เช่น retinal detachment, subtle globe rupture เป็นต้น
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+[figure p687-1 withheld: photos of a patient face, eyes barred]
 
 <!-- p.688 (printed: 674) -->
 # การตรวจทางรังสีวิทยา (Radiographic diagnosis)
@@ -228,7 +226,11 @@ CR
 
 การถ่ายภาพรังสี Caldwell position
 
-[3 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p689-1](images/chula-black-2-p689-1.jpg)
+
+![Figure p689-2](images/chula-black-2-p689-2.jpg)
+
+![Figure p689-3](images/chula-black-2-p689-3.jpg)
 
 <!-- p.690 (printed: 676) -->
 - Fronto occipital antero-posterior projection ใช้เมื่อผู้ป่วยไม่สามารถถ่ายภาพจากหลังมาหน้าได้ จะเห็นบริเวณ orbits, lesser and greater wings of sphenoid, frontal bone, frontal and ethmoid sinuses, nasal septum, floor of nose, hard palate, mandible, upper and lower dental arches
@@ -245,7 +247,9 @@ A
 
 การถ่ายภาพรังสี lateral position
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p690-1](images/chula-black-2-p690-1.jpg)
+
+![Figure p690-2](images/chula-black-2-p690-2.jpg)
 
 <!-- p.691 (printed: 677) -->
 Nasal bone, lateral view จะมองเห็น nasal bone ด้านที่ใกล้ film ชัดกว่าและยังเห็น soft tissue ของจมูกได้ด้วย
@@ -262,7 +266,9 @@ CR
 
 การถ่ายภาพรังสี submentovertex position
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p691-1](images/chula-black-2-p691-1.jpg)
+
+![Figure p691-2](images/chula-black-2-p691-2.jpg)
 
 <!-- p.692 (printed: 678) -->
 - Posteroanterior view of the mandible จะเห็น medial หรือ lateral displacement ของ fracture segments มองเห็น symphysis, body, rami, coronoid, condyle, temporomandibular joints
@@ -279,7 +285,9 @@ CR
 
 การถ่ายภาพรังสี Towne view
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p692-1](images/chula-black-2-p692-1.jpg)
+
+![Figure p692-2](images/chula-black-2-p692-2.jpg)
 
 <!-- p.693 (printed: 679) -->
 • Panoramic films เป็น film ที่มีประโยชน์มากที่สุดในการวินิจฉัย mandibular fracture แต่อาจจะมีบริเวณที่มองเห็นไม่ค่อยชัดคือบริเวณ symphysis
@@ -296,7 +304,7 @@ Panoramic film แสดงให้เห็นรอยหักบริเ�
 
 หลังจากฉีดยาชาบริเวณบาดแผลแล้ว ควรล้างแผลให้สะอาด เอาสิ่งแปลกปลอมออกให้หมด (Remove foreign bodies) บริเวณที่เห็นชัดว่าเป็นเนื้อตายควรเอาออก การ
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p693-1](images/chula-black-2-p693-1.jpg)
 
 <!-- p.694 (printed: 680) -->
 ล้างแผลควรใช้ Antiseptic เช่น Povidone-Iodine Solution หรือ Chlorhexidine เช็ดแผลแล้วฉีดล้าง (irrigate) แผลด้วย Normal Saline10 โดยใส่ใน Syringe 50-60 mlกับ 18-gauge angiocatheter ช่วยในการฉีดล้างแผล หลังจากนั้นห้ามเลือดเพื่อให้มองเห็นแผลได้ดียิ่งขึ้น การใช้ยาชาผสม epinephrine ในการฉีดยาชาจะช่วยให้มี vasoconstriction effect อาจจะช่วยให้เลือดออกบริเวณแผลลดน้อยได้บางส่วน การห้ามเลือดด้วยการจี้ไม่ควรใช้กำลังไฟแรงหรือการจี้ไปทั่วๆ เพราะอาจทำให้มีเนื้อตายเพิ่มขึ้นหรือบาดเจ็บอวัยวะที่สำคัญได้ ควรจี้เฉพาะจุดเท่านั้น รวมทั้งระวังเส้นประสาทสำคัญที่อาจติดมากับเส้นเลือดได้
@@ -310,7 +318,7 @@ Panoramic film แสดงให้เห็นรอยหักบริเ�
 ตัวอย่างแผลถลอกที่มีฝุ่นผงติดที่แผล
 ตัวอย่างแผลถลอกหลังทำความสะอาดแล้ว
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p694-1](images/chula-black-2-p694-1.jpg)
 
 <!-- p.695 (printed: 681) -->
 ## รอยสักจากอุบัติเหตุ (Traumatic tattoo)
@@ -358,7 +366,9 @@ D
 
 เลือดคั่งในหู (Auricular hematoma) เป็นการคั่งของเลือดบน cartilage การ remove hematoma จำเป็นต้องรีบทำอย่างเร็วที่สุดเพื่อป้องกันภาวะแทรกซ้อนคือ cartilage resorption จนอาจจะทำให้เกิด cauliflower ear deformity การระบายเลือด (Surgical drainage) ทำได้โดยกรีดแผลที่ผิวหนังบริเวณที่ใกล้ hematoma พยายามให้แผลอยู่บริเวณที่มองเห็นได้ไม่ชัด เช่น ขนานด้านในของ antihelix เพื่อเอาเลือดออกให้หมดอาจจะใช้ suction ช่วยดูดเอาก้อนเลือดออก irrigate หาจุดเลือดออกเพื่อห้ามเลือด ทำ bolster dressing ด้วย antibiotic-impregnated gauze แล้วเย็บ through-and-through mattress suture ด้วย nylon 3-0 เพื่อช่วยป้องกันเลือดออกเพิ่ม สามารถตัดไหมและเอา bolster dressing ออกได้ใน 1 สัปดาห์
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+[figure p697-1 withheld: photo with a patient face]
+
+![Figure p697-2](images/chula-black-2-p697-2.jpg)
 
 <!-- p.698 (printed: 684) -->
 Auricular hematoma
@@ -374,7 +384,7 @@ Auricular hematoma
 
 การ reapproximate กล้ามเนื้อ orbicularis oris มีความสำคัญหากกล้ามเนื้อนี้ถูกตัดขาด แล้วไม่ได้ซ่อมกล้ามเนื้อจะกองอยู่บริเวณขอบแผล 2 ข้างเวลาหดตัว ทำให้เกิดรอยบุ๋มที่แผล (notching lip) ได้
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p698-1](images/chula-black-2-p698-1.jpg)
 
 <!-- p.699 (printed: 685) -->
 ## เส้นประสาทใบหน้า (Facial nerve)
@@ -484,7 +494,7 @@ Copyright © The McGraw-Hill Companies, Inc. All rights reserved.
 
 เพื่อการมองเห็นการบาดเจ็บบริเวณนี้ได้ง่ายอาจจำเป็นจะต้องเปิดแผลทั้ง coronal และ lower-eyelid incisions ร่วมกัน พยายามยึดกระดูกส่วนที่ติดกับ medial canthus เข้าที่ หากการบาดเจ็บมีความรุนแรงจนไม่สามารถยึดกระดูกทั้ง 2 ข้างได้ หาก medial canthus หลุดออกจากกระดูก ต้องทำ transnasal medial canthoplasty โดยใช้ลวดยึด medial canthal ligament กับ nasal bone ฝั่งตรงข้าม โดยพยายามดึงไปในทิศ posterior superior ต่อ canthal insertion เดิม
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p703-1](images/chula-black-2-p703-1.jpg)
 
 <!-- p.704 (printed: 690) -->
 ภาวะแทรกซ้อนที่เกิดขึ้นบ่อยคือตาห่าง (telecanthus) การแก้ไขในการผ่าตัดครั้งที่ 2 มักจะยากและบางครั้งไม่สามารถที่จะทำให้กลับไปเป็นเหมือนเดิมได้
@@ -520,7 +530,7 @@ Le Fort I
 Le Fort II
 Le Fort III
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p705-1](images/chula-black-2-p705-1.jpg)
 
 <!-- p.706 (printed: 692) -->
 ผู้ป่วยที่ได้รับการวินิจฉัย Le Fort fracture ส่วนใหญ่ไม่ได้มาเป็น Le Fort fracture
@@ -555,7 +565,7 @@ Mandibular fracture บางแบบเป็นชนิดที่ stable (
 
 ภาวะแทรกซ้อนที่พบบ่อยคือสบฟันผิดปกติจากการจัดกระดูกยังไม่เข้าที่ ติดเชื้อที่รอยหัก กระดูกไม่ติด เป็นต้น
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p707-1](images/chula-black-2-p707-1.jpg)
 
 <!-- p.708 (printed: 694) -->
 # Panfacial fracture

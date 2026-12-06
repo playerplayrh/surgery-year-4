@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.345-372"]
 
 # Brain abscess
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.345 (printed: 331) -->
 # Brain abscess
@@ -132,7 +132,7 @@ D
 
 ผู้ป่วย CNS aspergillosis อาจตรวจรังสีวินิจฉัยพบ cerebral infarction ได้ ส่วนผู้ป่วย rhinocerebral mucormycosis MRI อาจตรวจพบรอยโรคในโพรงไซนัสข้างเคียง bone erosion หรือ cavernous sinus thrombosis ร่วมด้วยได้42
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p353-1](images/chula-black-2-p353-1.jpg)
 
 <!-- p.354 (printed: 340) -->
 ในปัจจุบันการทำ MRI หรือ CT guided aspiration พัฒนาขึ้นมากสามารถทำได้ปลอดภัยกว่าในอดีต ข้อดีคือสามารถตรวจหาเชื้อที่เป็นสาเหตุได้โดยตรง ควรส่ง specimen ตรวจ histopathology, gram stain, aerobic, anaerobic, mycobacterium และ fungus culture ส่งตรวจ acid-fast stain เพื่อหา mycobacteria และ modified acid-fast stain เพื่อหา Nocardia รวมถึง fungus smear เพื่อหาเชื้อราด้วย ฝีในสมองที่เกิดจาก Aspergillus อาจตรวจพบ septate hyphae with acute-angle, dichotomous branching 65,66 ส่วนฝีในสมองที่เกิดจาก mucormycosis อาจตรวจพบ irregular hyphae with right-angle branching ได้ ผู้ป่วยที่สงสัยฝีในสมองที่เกิดจากเชื้อ bacteria จากการตรวจ histopathology หรือ gram stain แต่ culture ไม่พบเชื้อ การส่งตรวจ 16s ribosome RNA อาจช่วยในการวินิจฉัยได้67,68

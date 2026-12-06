@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.79-98"]
 
 # การบาดเจ็บระบบทางเดินปัสสาวะส่วนล่าง
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.79 (printed: 65) -->
 # การบาดเจ็บระบบทางเดินปัสสาวะส่วนล่าง
@@ -90,7 +90,7 @@ Lower Urinary Tract Injury
 
 1. Intraperitoneal bladder injury การบาดเจ็บในลักษณะนี้ทำให้ปัสสาวะไหลเข้าสู่ช่องท้อง ซึ่งอาจเป็นสาเหตุให้เกิดการอักเสบของเยื่อบุช่องท้องตามมาได้ แนะนำให้ทำการผ่าตัดรักษาเย็บซ่อมกระเพาะปัสสาวะโดยมีขั้นตอน ดังนี้
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p083-1](images/chula-black-2-p083-1.jpg)
 
 <!-- p.84 (printed: 70) -->
 - ทำการตัดขอบเนื้อตายบริเวณฉีกขาดออก
@@ -178,7 +178,7 @@ Lower Urinary Tract Injury
 
 รูปที่ 2 แสดงการทำ retrograded urethrography เพื่อประเมินความยาวรอยตีบของท่อปัสสาวะร่วมกับการส่องกล้องผ่านทาง suprapubic cystostomy ร่วมด้วย
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p088-1](images/chula-black-2-p088-1.jpg)
 
 <!-- p.89 (printed: 75) -->
 2. การส่องกล้องทางเดินปัสสาวะ (Cystourethroscopy) มักใช้ในการประเมินหลังจากการทำ retrograded urethrography เพื่อใช้ในการวินิจฉัยการบาดเจ็บของท่อปัสสาวะ ในกรณีที่ผลฉีดสารทึบแสงไม่แน่ชัดและยังใช้ในการช่วยวินิจฉัยการบาดเจ็บของท่อปัสสาวะในเพศหญิงร่วมด้วย เนื่องจากการฉีดสารทึบแสงเพื่อประเมินนั้นทำได้ยากเนื่องจากท่อปัสสาวะสั้น อีกทั้งยังสามารถใช้เป็นเครื่องมือในการรักษาร่วมด้วย เพื่อช่วยในการใส่สายสวนปัสสาวะ ในกรณีที่มีการบาดเจ็บของท่อปัสสาวะที่ไม่สามารถใส่สวนปัสสาวะตามปกติได้
@@ -225,7 +225,7 @@ Stricture short, filmsy & non-obliterative : Soft perineum
 Yes No No Yes
 Internal Delay urethroplasty (>3 months) Early urethroplasty
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p091-1](images/chula-black-2-p091-1.jpg)
 
 <!-- p.92 (printed: 78) -->
 ## 2. Anterior urethral injury
@@ -265,7 +265,7 @@ Internal Delay urethroplasty (>3 months) Early urethroplasty
 
 ส่วนมากพบในเด็กผู้ชายและสาเหตุมักเกิดจากสุนัขกัด โดยการรักษาขึ้นอยู่กับความรุนแรงของบาดแผล การรักษาแนะนำให้ทำการล้างแผลด้วยน้ำเกลือจนสะอาด (saline
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p094-1](images/chula-black-2-p094-1.jpg)
 
 <!-- p.95 (printed: 81) -->
 irrigation) ร่วมกับการตัดตบแต่งเนื้อตายออก (debridement) ถ้าบาดแผลสาม่ารถเย็บซ่อมแซมได้ก็สามารถเย็บซ่อมได้เลย และให้ยาปฏิชีวนะและวัคซีนเพื่อป้องกันบาดทะยักและโรคพิษสุนัขบ้าตามมา ในกรณีที่มีการสูญเสียของผิวหนังบริเวณกว้างอาจพิจารณาใช้ผิวหนังส่วนอื่นมาทดแทนได้
@@ -276,7 +276,7 @@ irrigation) ร่วมกับการตัดตบแต่งเนื�
 
 มักเกิดจากการทำร้ายร่างกาย โดยแนวทางการรักษาขึ้นอยู่กับสภาพของอวัยวะเพศที่ถูกตัด ระยะเวลาตั้งแต่ถูกตัด และการเก็บรักษาอวัยวะที่ถูกตัดออก โดยการรักษาเบื้องต้นคือการหยุดเลือดที่ออกด้วยการกดที่บริเวณบาดแผล (pressure dressing) แล้วจึงพิจารณาต่ออวัยวะเพศ โดยถ้าอวัยวะเพศที่ถูกตัดยังมีสภาพที่สามารถนำมาต่อได้แนะนำให้ล้างด้วยน้ำเกลือจนสะอาด แล้วทำการเก็บอวัยวะเพศโดยใช้ผ้าก๊อซชุบน้ำเกลือห่ออวัยวะเพศไว้แล้วนำใส่ถุงร่วมกับผูกปากถุงแล้วจึงนำถุงที่ใส่อวัยวะเพศไว้ไปแช่ในถุงที่ใส่น้ำแข็งอีกชั้นหนึ่งโดยที่ไม่ให้น้ำแข็งสัมผัสกับอวัยวะเพศโดยตรง โดยทั่วไปแล้วสามารถทำการต่ออวัยวะเพศในกรณีที่ไม่เกิน 16-24 ชั่วโมงหลังถูกตัด ถ้าเก็บอวัยวะเพศไว้ในความเย็นดังที่กล่าวข้างต้น ถ้าไม่ได้แช่ในน้ำแข็ง (warm ischemia) เกิน 6 ชั่วโมง อาจไม่พิจารณาต่ออวัยวะเพศเนื่องจากพบว่าเนื้อเยื่อส่วนใหญ่ตายหมดแล้วแนะนำให้เย็บหยุดเลือดและtunica albuginea เข้าหากัน (closed stump) ร่วมกับเปิดท่อปัสสาวะออกให้ปัสสาวะได้ลักษณะคล้ายกับการผ่าตัด partial penectomy โดยการผ่าตัดเพื่อทำการต่ออวัยวะเพศมีขั้นตอนดังนี้
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p095-1](images/chula-black-2-p095-1.jpg)
 
 <!-- p.96 (printed: 82) -->
 1. ทำการใส่สายระบายปัสสาวะทางหน้าท้อง (suprapubic cystostomy)

@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.251-276"]
 
 # การบาดเจ็บที่ศีรษะ
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.251 (printed: 237) -->
 # การบาดเจ็บที่ศีรษะ
@@ -56,7 +56,7 @@ CSF space
 
 ทำหน้าที่ป้องกันการกระแทกต่อสมองมีส่วนที่เป็นส่วนโค้ง (convexity) มีผิวด้านในค่อนข้างเรียบ กับส่วนที่เป็นฐานกะโหลก (skull base) ซึ่งมีความขรุขระโดยฉพาะในบริเวณ anterior cranial fossa, middle cranial fossa ซึ่งอาจจะทำให้สมองช้ำหรือฉีกชาดได้ในกรณีที่สมองเคลื่อนที่ครูดไปกับส่วนขรุขระเหล่านี้ (รูปที่ 2) นอกจากนี้บริเวณฐานกะโหลกยังเป็นทางผ่านของเส้นประสาทสมองและเส้นเลือด ทำให้การแตกของฐานกะโหลกอาจจะเกิดการบาดเจ็บต่อส่วนเหล่านี้ได้
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p253-1](images/chula-black-2-p253-1.jpg)
 
 <!-- p.254 (printed: 240) -->
 Anterior cranial fossa
@@ -67,7 +67,7 @@ Posterior cranial fossa
 
 เยื่อหุ้มสมองมี 3 ชั้น จากชั้นนอกไปหาชั้นใน ได้แก่ dura mater, arachnoid membrane และ pia โดย dura mater เป็นชั้นที่มีความหนาและแข็งแรง โดย tentorium cerebelli จะแบ่ง intracranial space เป็น compartment บนและล่าง (supra and infratentorial compartment) และ compartment ทั้งสอง ยังถูกแบ่งออกเป็นซ้ายขวา โดย falx cerebri และ falx cerebelli ตามลำดับ การแบ่งเป็น compartment เช่นนี้มีประโยชน์ในการค้ำจุนสมองไม่ให้เคลื่อนที่มากเกินไปเมื่อมีการกระเทือนของศีรษะ แต่ในกรณีที่มี focal increased intracranial pressure จะทำให้สมองถูกดันจาก compartment ที่มีความดันสูงกว่าไปยังที่ที่มีความดันต่ำกว่า โดยสมองจะถูกบีบผ่านช่องทางต่อระหว่างcompartment เกิดภาวะ brain herniation ขึ้น
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p254-1](images/chula-black-2-p254-1.jpg)
 
 <!-- p.255 (printed: 241) -->
 ## น้ำไขสันหลัง
@@ -102,7 +102,7 @@ Linear fracture
 
 รูปที่ 4 ลูกศรชี้แสดงกะโหลกร้าว (linear fracture)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p256-1](images/chula-black-2-p256-1.jpg)
 
 <!-- p.257 (printed: 243) -->
 ## Depressed fracture
@@ -119,7 +119,7 @@ A B
 
 เนื่องจากฐานกะโหลกมีเส้นประสาทสมองทั้ง 12 คู่ carotid artery และ cavernous sinus การแตกของฐานกะโหลกอาจทำให้เกิดการบาดเจ็บต่อ เส้นประสาท เช่น ตาบอด (คู่ที่ 2), หน้าเบี้ยว (คู่ที่ 7), หูดับ (คู่ที่ 8) เป็นต้น ต่อ เส้นเลือด เกิด massive epistaxis คือ
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p257-1](images/chula-black-2-p257-1.jpg)
 
 <!-- p.258 (printed: 244) -->
 มีเลือดกำเดาออกจากจมูกจากการฉีกขาดของ carotid artery ต่อ Cavernous sinus
@@ -136,7 +136,7 @@ A B
 Traumatic Brain Injury (TBI) แบ่งตามลักษณะแรงกระทำได้เป็น Static injury หมายถึงกรณีที่มีแรงกระทำจากภายนอกมากระทบศีรษะทำให้เกิดการบาดเจ็บต่อสมอง โดยการบาดเจ็บจะเกิดที่จุด impact (coup) และอาจจะมีการบาดเจ็บ ณ บริเวณที่ไกลออกไป (contrecoup)
 กับ Dynamic (acceleration-deceleration) injury หมายถึง การที่ศีรษะมีการเคลื่อนไหวภายใต้ความเร่งและความเฉื่อย ทำให้เกิดแรงกระทำ (shearing force) ต่อเนื้อสมองเป็นบริเวณกว้าง เช่น diffuse axonal injury (DAI) ได้ ในการเกิด head injury มักจะมีองค์ประกอบของทั้งสองกลไกร่วมกันในสัดส่วนต่างๆ กัน เช่น การถูกตีศีรษะด้วยไม้จะมี static injury เป็นส่วนใหญ่ ขณะที่การที่ศีรษะมีการเคลื่อนที่หลังถูกตีอาจทำให้เกิด dynamic injury บ้าง ส่วนในกรณีผู้ป่วยขับรถมอเตอร์ไซค์สวมหมวกกันน็อก พุ่งชนกำแพงศีรษะผู้ป่วยจะมีการเคลื่อนที่ภายใต้ความเร่งและแรงเฉื่อยเกิด dynamic injury เป็นสำคัญโดยที่ มี static injury ร่วมด้วยจากการที่ศีรษะกระแทกกำแพง<sup>4</sup>
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+[figure p258-1 withheld: photo of a patient face]
 
 <!-- p.259 (printed: 245) -->
 ## พยาธิสภาพ
@@ -162,7 +162,7 @@ Cytoskeletal proteolysis Free radical Oxidative stress/Free radical
 
 Contusion/Laceration เป็นการฉีกขาดและซ้ำของเนื้อสมอง มักมีหย่อมเลือดออกแทรกอยู่ เกิดจากการที่สมองมีการเคลื่อนตัวไปมาขณะเกิดแรงปะทะ มักพบตาม frontal base, frontal pole และ temporal pole ในด้านที่ปะทะเรียก Coup lesion ส่วนด้านตรงข้ามกับแรงปะทะเรียก Contracoupe lesion และเมื่อเวลาผ่านไป contusion และ laceration มักจะมีขนาดใหญ่ขึ้น (blossom) ทำให้กดเบียดสมองส่วนอื่น (รูปที่ 7 และ 8)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p259-1](images/chula-black-2-p259-1.jpg)
 
 <!-- p.260 (printed: 246) -->
 รูปที่ 7 CT brain ของผู้ป่วยคนเดียวกันแสดงการขยายตัวของ brain contusion โดย A) CT แรกมีเลือดเล็กน้อยที่สมองซีกซ้าย B) CT brain อีก 7 ชั่วโมงต่อมาแสดงก้อนเลือดที่ frontal lobe ซีกซ้ายกดเบียดสมอง C) หลังเปิด dura mater พบสมองช้ำมีสีคล้ำเนื่องจากมีเลือดแทรก (ลูกศรชี้) เทียบกับสีของสมองปกติ (หัวลูกศร)
@@ -172,7 +172,9 @@ Contusion/Laceration เป็นการฉีกขาดและซ้ำ�
 
 Hematoma เป็นก้อนเลือดออกตามหลังการปะทะ จากจุดเลือดออกต่างๆ กันดังต่อไปนี้
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p260-1](images/chula-black-2-p260-1.jpg)
+
+![Figure p260-2](images/chula-black-2-p260-2.jpg)
 
 <!-- p.261 (printed: 247) -->
 Epidural hematoma เป็นเลือดที่ออกใน epidural space โดยอาจจะออกจาก meningeal artery หรือ fracture line ซึ่งในกรณีของ meningeal artery มักจะเป็นการฉีกขาดของ middle meningeal artery เมื่อก้อนเลือดมีขนาดใหญ่ขึ้นจะไปกดเบียดสมองระยะแรกผู้ป่วยจะมีอาการปวดศีรษะ อาเจียน ต่อมาเมื่อเลือดมีขนาดใหญ่ขึ้นผู้ป่วยจะซึมลง ซึ่งหากไม่ได้รับการรักษาทันท่วงทีอาจจะเสียชีวิตได้ (รูปที่ 9)
@@ -189,7 +191,7 @@ B) ขณะผ่าตัดหลังจากเปิดกะโหล�
 
 Subdural hematoma เป็นเลือดใน subdural space จาก bridging vein, cortical artery หรือสมองที่ช้ำ (contused brain) ซึ่งเกิดจากการที่สมองมีการเคลื่อนที่อย่างรุนแรง (acceleration-deceleration-rotational injury) มักพบในอุบัติเหตุจราจรความเร็วสูง การตกจากที่สูง และมักพบร่วมกับสมองบวม มีอัตราตายสูง (รูปที่10)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p261-1](images/chula-black-2-p261-1.jpg)
 
 <!-- p.262 (printed: 248) -->
 A B
@@ -200,7 +202,7 @@ Intracerebral hematoma เป็นเลือดที่ออกในเน
 
 Chronic subdural hematoma เป็นภาวะที่มีเลือดออกในชั้น subdural space จากการฉีกขาดของ bridging vein เหมือนใน acute subdural hematoma แต่ภาวะ chronic subdural hematoma นี้เลือดจะค่อยสะสมเพิ่มปริมาณขึ้นช้าๆ กว่าจะมีอาการมักจะใช้เวลาประมาณ 2-6 สัปดาห์ ผู้ป่วยอาจจะมาด้วยอาการของ increase intracranial pressure เช่น ปวดศีรษะ อาเจียน นอนมากกว่าปกติ หรือ อ่อนแรงครึ่งซีก มักจะพบในผู้สูงอายุ ซึ่งสมองเกิดการฉีกขาดของ bridging vein ได้ง่าย แม้การกระแทกไม่รุนแรงนอกจากนี้การใช้ antiplatelet หรือ anticoagulant ก็เป็นปัจจัยเสี่ยงที่สำคัญ (รูปที่ 11)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p262-1](images/chula-black-2-p262-1.jpg)
 
 <!-- p.263 (printed: 249) -->
 รูปที่ 11 Chronic subdural hematoma ทั้งสองข้าง ลักษณะที่มีการแยกชั้นของเลือด (ลูกศรชี้) บ่งถึง chronic stage ของเลือด
@@ -211,7 +213,7 @@ Concussion เป็นการเปลี่ยนแปลงเฉพาะ
 
 Diffuse axonal injury เป็นการเปลี่ยนแปลงที่มี structural change โดยที่มีการขาดของ neuronal axon ส่งผลให้มีการเปลี่ยนแปลงการทำงานของสมองในระดับที่รุนแรงและยาวนานกว่า concussion ผู้ป่วยมักจะหมดสติ coma หรือ อยู่ใน vegetative state
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p263-1](images/chula-black-2-p263-1.jpg)
 
 <!-- p.264 (printed: 250) -->
 ## Secondary injury
@@ -228,7 +230,7 @@ SECONDARY INJURY
 PRIMARY INJURY
 K.Buryaratavej
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p264-1](images/chula-black-2-p264-1.jpg)
 
 <!-- p.265 (printed: 251) -->
 # การประเมินผู้ป่วยบาดเจ็บที่ศีรษะ
@@ -271,7 +273,7 @@ E=2
 E=1
 A. อิเลญระบางสมพฐ
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p266-1](images/chula-black-2-p266-1.jpg)
 
 <!-- p.267 (printed: 253) -->
 Pupillary response การตอบสนองของม่านตาต่อแสงใช้ในการประเมินการทำงานของแกนสมอง หากม่านตาไม่ตอบสนองต่อแสง บ่งถึงภาวะ uncal herniation ซึ่งต้องได้รับการรักษาอย่างเร่งด่วน
@@ -298,7 +300,7 @@ Motor power การวัด motor power จะช่วยบอกภาว�
 
 ความรุนแรงของการบาดเจ็บแบ่งออกได้เป็น 3 กลุ่ม ตาม Glasgow Coma Score ดังนี้
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+[figure p267-1 withheld: close-up of a patient eyes]
 
 <!-- p.268 (printed: 254) -->
 # Mild (GCS 13-15)
@@ -330,7 +332,7 @@ Motor power การวัด motor power จะช่วยบอกภาว�
 
 เป็นกลุ่มที่ได้รับความกระทบกระเทือนมากขึ้นผู้ป่วยมักมีระดับความรู้สึกตัวลดลงชัดเจน พูดจาสับสนมากขึ้น มักไม่สามารถให้ความร่วมมือกับการตรวจ หรือให้ข้อมูลได้ผู้ป่วยกลุ่มนี้เป็นกลุ่มที่จำเป็นต้องได้รับการรักษาในโรงพยาบาล การตรวจสมองด้วย CT scan และเฝ้าดูอาการอย่างใกล้ชิดเนื่องจากมีโอกาสที่จะเลวลงสูง นอกจากนี้ผู้ป่วยจำนวนหนึ่งในกลุ่มนี้อาจจะต้องการการรักษาด้วยการผ่าตัดตั้งแต่แรก
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p268-1](images/chula-black-2-p268-1.jpg)
 
 <!-- p.269 (printed: 255) -->
 ## Severe (GCS 3-8)
@@ -368,7 +370,7 @@ B
 
 Non contrast CT scan ของศีรษะจัดเป็นการประเมินทางรังสีที่มีความสำคัญที่สุดเนื่องจากให้ข้อมูลเกี่ยวกับการบาดเจ็บของ สมอง กะโหลก และหนังศีรษะได้ดี และใช้เวลาในการทำไม่นานเหมาะกับบริบทของการประเมินผู้ป่วยที่ได้รับบาดเจ็บ การพิจารณาทำ CT scan ขึ้นอยู่กับดุลยพินิจของแพทย์ผู้ดูแล10, 11
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p270-1](images/chula-black-2-p270-1.jpg)
 
 <!-- p.271 (printed: 257) -->
 # การดูแลผู้ป่วยบาดเจ็บที่ศีรษะ

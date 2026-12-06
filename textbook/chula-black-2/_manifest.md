@@ -2,7 +2,7 @@
 Total pages: 847
 PDF: sources/textbooks/Chula Surgery 2.pdf (page numbers below are PDF pages, starting at 1; printed page = PDF page - 14)
 
-All text is an UNVERIFIED draft from the iApp OpenThai 2.2 OCR Markdown API (v2.2.2-20261130), merged without checking against the scan. Figures are not stored (219 crops are kept outside the repo, unreviewed for patient identifiers). The whole book is subspecialty: Urology (Ch.1-10), Neurosurgery (Ch.11-18), Plastic Surgery (Ch.19-26), Cardiothoracic Surgery (Ch.27-28).
+All text is an UNVERIFIED draft from the iApp OpenThai 2.2 OCR Markdown API (v2.2.2-20261130), merged without checking against the scan. Figures: 200 stored in images/ (cropped by the API, checked on contact sheets), 10 withheld for faces or printed dates, 9 page banners and decorations dropped. They have no captions or descriptions; printed labels are in the page text. The whole book is subspecialty: Urology (Ch.1-10), Neurosurgery (Ch.11-18), Plastic Surgery (Ch.19-26), Cardiothoracic Surgery (Ch.27-28).
 
 | pages | file | status | figures | notes |
 | --- | --- | --- | --- | --- |

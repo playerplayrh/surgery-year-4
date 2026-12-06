@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.467-500"]
 
 # Congenital Anomalies of the Face and Head
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.467 (printed: 453) -->
 # Congenital Anomalies of the Face and Head
@@ -189,7 +189,7 @@ p. 49-157.1
 
 3. ส่วนของใบหน้าและกะโหลกศีรษะเล็กผิดปกติ (atrophy-hypoplasia) ตัวอย่างเช่น โรคใบหน้าเหี่ยวแห้ง (progressive hemifacial atrophy มีอีกชื่อหนึ่งว่า Romberg syndrome) ภาวะบกพร่องกระดูกฐานกะโหลกส่วนหน้าในโรคท้าวแสนปม (absence of sphenoid wing in neurofibromatosis) ขากรรไกรล่างเล็กผิดปกติ
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p473-1](images/chula-black-2-p473-1.jpg)
 
 <!-- p.474 (printed: 460) -->
 (mandibular hypoplasia) ขากรรไกรบนเล็กผิดปกติ (maxillary hypoplasia) ภาวะไม่มีลิ้น-นิ้วกุด (aglossia-hypodactyly) กลุ่มอาการฮาเลอร์แมน-สไตรฟ์ (Hallerman-Streiff syndrome)
@@ -235,7 +235,9 @@ Premaxillary-hypoplasia
 
 มีเบ้าตาเดียว (synophthalmia หรือ synophthalmos) holoprosencephaly arhinencephaly ไม่มีจมูกหรือมีงวงคล้ายจมูก (proboscis)
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p475-1](images/chula-black-2-p475-1.jpg)
+
+![Figure p475-2](images/chula-black-2-p475-2.jpg)
 
 <!-- p.476 (printed: 462) -->
 # Ethmocephaly
@@ -505,7 +507,11 @@ Deformity ของอวัยวะใดอวัยวะหนึ่งม�
 
 ช่อมปากแหว่ง ตกแต่งปากและจมูก (ถ้าจำเป็น) ตรวจสุขภาพโดยละเอียด ให้คำปรึกษา ด้านจิตวิทยา ให้คำปรึกษา ด้านจิตวิทยา ให้คำปรึกษา ด้านจิตวิทยา
 
-[3 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p490-1](images/chula-black-2-p490-1.jpg)
+
+![Figure p490-2](images/chula-black-2-p490-2.jpg)
+
+![Figure p490-3](images/chula-black-2-p490-3.jpg)
 
 <!-- p.491 (printed: 477) -->
 # ปากแหว่งสองข้างโดยมีสันเหงือกแหว่ง bilateral cleft lip with alveolar clefts
@@ -529,7 +535,11 @@ Deformity ของอวัยวะใดอวัยวะหนึ่งม�
 ให้คำปรึกษา ด้านจิตวิทยา
 ประเมินทางจักษุ (ถ้าจำเป็น)
 
-[3 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p491-1](images/chula-black-2-p491-1.jpg)
+
+![Figure p491-2](images/chula-black-2-p491-2.jpg)
+
+![Figure p491-3](images/chula-black-2-p491-3.jpg)
 
 <!-- p.492 (printed: 478) -->
 ปากแหว่งข้างเดียวโดยไม่มีสันเหงือกแหว่ง unilateral cleft lip
@@ -556,7 +566,11 @@ Deformity ของอวัยวะใดอวัยวะหนึ่งม�
 ให้คำปรึกษา ด้านจิตวิทยา
 ให้คำปรึกษา ด้านจิตวิทยา
 
-[3 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p492-1](images/chula-black-2-p492-1.jpg)
+
+![Figure p492-2](images/chula-black-2-p492-2.jpg)
+
+![Figure p492-3](images/chula-black-2-p492-3.jpg)
 
 <!-- p.493 (printed: 479) -->
 # ปากแหว่งสองข้างโดยมีสันเหงือกแหว่ง bilateral cleft lip with alveolar clefts
@@ -583,7 +597,11 @@ Deformity ของอวัยวะใดอวัยวะหนึ่งม�
 ให้คำปรึกษา
 ด้านจิตวิทยา
 
-[3 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p493-1](images/chula-black-2-p493-1.jpg)
+
+![Figure p493-2](images/chula-black-2-p493-2.jpg)
+
+![Figure p493-3](images/chula-black-2-p493-3.jpg)
 
 <!-- p.494 (printed: 480) -->
 ตารางที่ 4 ตัวอย่างอายุที่เหมาะสมสำหรับการผ่าตัด10
@@ -618,7 +636,7 @@ Deformity ของอวัยวะใดอวัยวะหนึ่งม�
 
 การดูแลทางจิตใจโดยผู้เชี่ยวชาญ คือนักจิตวิทยาและจิตแพทย์ เสริมด้วยความร่วมมือจากคนรอบข้างโดยเฉพาะสมาชิกในครอบครัวผู้ป่วยและสังคมภายนอกอย่างต่อเนื่องยาวนาน สามารถทำให้ผู้ป่วยแสดงศักยภาพของตนได้อย่างเต็มที่ ทำงานและมีชีวิตอยู่ต่อไปได้อย่างมีความสุข21 ไม่มีปัญหาทางพฤติกรรมและจิตใจ22
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+[figure p496-1 withheld: photo of an infant face]
 
 <!-- p.497 (printed: 483) -->
 นอกเหนือไปจากการดูแลทางด้านจิตใจอย่างต่อเนื่อง ควรต้องมีนักสังคมสงเคราะห์ร่วมดูแลทางด้านสังคม ช่วยแก้ไขปัญหาต่าง ๆ สนับสนุนด้านการศึกษา อาชีพ ทำให้ผู้ป่วยได้เข้ารับการรักษาผ่าตัด ตามเวลาและได้ใช้ชีวิตในสังคมได้อย่างมีคุณภาพ ช่วยเหลือตนเองได้ ประกอบอาชีพได้ตามศักยภาพทางกาย และเป็นภาระต่อครอบครัวน้อยที่สุด19

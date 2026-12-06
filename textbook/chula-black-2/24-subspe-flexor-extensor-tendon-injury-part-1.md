@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.631-653"]
 
 # Flexor and Extensor Tendon Injury (part 1 of 2)
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.631 (printed: 617) -->
 # Flexor and Extensor Tendon Injury
@@ -52,7 +52,7 @@ Flexor tendon จะมีเยื่อหุ้มเอ็น (synovial shea
 
 บริเวณข้อมือและภายในนิ้วมือจะมีแผ่นพังผืดที่ เรียกว่า “pulley” คอยหุ้มให้เส้นเอ็นแนบกับกระดูก กันไม่ให้ tendon โด่งลอยออกจากกระดูก (bow stringing) pulley บริเวณข้อมือคือ transverse carpal ligament ซึ่งภายใต้คือ carpal tunnel นั่นเองสำหรับ pulley ภายในนิ้วมือแบ่งเป็น 2 ชนิด ได้แก่ 1) annular pulley มีลักษณะ
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p633-1](images/chula-black-2-p633-1.jpg)
 
 <!-- p.634 (printed: 620) -->
 เป็นแผ่น แข็งหนารูปวงแหวนมีความแข็งแรงสูง และ 2) cruciate pulley เป็นแผ่นบางเส้นใยภายในแผ่นเป็นรูปกากบาทมีความยืดหยุ่น ภายในนิ้วชี้-กลาง-นาง-ก้อย มี annular pulley อยู่ 5 ตำแหน่ง (รูปที่ 2) แต่ที่มีความสำคัญมากคือ A2 และ A4 pulley ซึ่งกำเนิดมาจาก periosteum ของ proximal และ middle phalanx ตามลำดับ และเป็นโครงสร้างหลักในการ ป้องกัน bow stringing ส่วน A1, A3 และ A5 pulley มาจาก volarplate ของข้อ MCP, PIP และ DIP ตามลำดับ ภายใน A2 และ A4 pulley เป็นส่วนที่แคบที่สุดของ digital tendon sheath ส่วนภายในนิ้วหัวแม่มือมี pulley 3 อัน คือ proximal, distal annular pulley และ oblique pulley อยู่ตรงกลาง
@@ -85,7 +85,9 @@ Camper's chiasma
 รูปที่ 4 ที่บริเวณ A2 pulley FDS จะแยกตัวออกเป็น 2 slips แล้วมาหุ้มรอบ FDP จากนั้น
 รวมตัวกันกลายเป็น Camper’s chiasma ก่อนทที่จะสิ้นสุดที่กระดูก middle phalanx
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p635-1](images/chula-black-2-p635-1.jpg)
+
+![Figure p635-2](images/chula-black-2-p635-2.jpg)
 
 <!-- p.636 (printed: 622) -->
 กลไกการงอของนิ้วมือจะเริ่มโดยข้อที่อยู่ส่วนต้นจะเริ่มงอก่อน และเป็นสัดส่วนที่มากกว่าข้อที่อยู่ปลาย (distal) กว่าเสมอ จนกระทั้งสิ้นสุดช่วงการงอของข้อนั้นๆ แล้วข้อที่อยู่ distal กว่าจึงจะงอต่อไปได้โดยอิสระ กล่าวคือ MCP joint จะเริ่มงอก่อนด้วยแรงดึงของกล้ามเนื้อ lumbrical และ interossei ต่อมา PIP joint และ DIP joint จึงเริ่มงอโดยการทำงาน ของ FDS ไปดึงที่ middle phalanx และ FDP ไปดึงที่ distal phalanx ตามลำดับโดยมี oblique retinacular ligament เป็นตัวควบคุมให้ PIP joint งอก่อน DIP joint โดยสัดส่วนการงอของ PIP joint จะมากกว่าหรือเท่ากับ DIP joint เสมอ
@@ -117,7 +119,7 @@ Flexor tendon ที่อยู่ภายนอก synovial sheath จะไ�
 
 Zone ของ flexor tendon injury แบ่งเป็น 5 zone โดยแบ่งตามลักษณะความยากง่ายของการเย็บซ่อม, ลักษณะ anatomy เฉพาะ และพยากรณ์ (prognosis) ของโรค
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p637-1](images/chula-black-2-p637-1.jpg)
 
 <!-- p.638 (printed: 624) -->
 Zone 1 : อยู่ distal ต่อ FDS insertion เป็น zone ที่มี FDP tendon อยู่เพียงเส้นเดียว
@@ -181,7 +183,7 @@ Zone 5 : musculotendinous junction บริเวณ distal forearm
 
 การหาปลาย distal stump ทำได้โดย flex joint ที่อยู่ส่วนปลายต่อบาดแผลสำหรับด้าน proximal ให้รีดหรือ milking จากส่วนต้น (proximal-to-distal massage) ถ้า tendon หดไปไม่ไกลจะทำให้ tendon เคลื่อนที่เข้ามาในบาดแผลได้ แต่หาก milking แล้วไม่พบ proximal stump ในบาดแผลอาจต้องขยายบาดแผล หรือลง incision เพิ่มบริเวณฝ่ามือ หรือบริเวณที่คาดว่า proximal stump จะไปติดอยู่ ถ้าพบ proximal stump อยู่ที่ฝ่ามือ แนะนำให้ใช้ pediatric feeding tube สอดผ่าน tendon sheath จากด้าน distal ไป proximal (retrograde) แล้วเย็บ proximal tendon เข้ากับ feeding tube จากนั้นดึงปลาย tube กลับไปที่บริเวณบาดแผลด้าน distal (รูปที่ 8) ไม่ควรใช้ clamp
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p641-1](images/chula-black-2-p641-1.jpg)
 
 <!-- p.642 (printed: 628) -->
 จับปลาย tendon จากบาดแผลโดยไม่เห็น tendon เนื่องจากอาจทำให้ injury ต่อ structure อื่นๆ และยังทำให้ปลาย tendon ยุ่ย ซึ่งจะทำให้ยากต่อการเย็บซ่อม10
@@ -194,7 +196,7 @@ Zone 5 : musculotendinous junction บริเวณ distal forearm
 
 การเย็บซ่อม tendon แบ่งเป็นสองส่วนคือ core suture คือการเย็บส่วนใจกลาง tendon ซึ่งเป็นส่วนที่สำคัญที่สุด เนื่องจากเป็นส่วนที่ให้ความแข็งแรงหลักของการเย็บซ่อม ส่วนที่สองคือ epitendinous suture เป็นการเย็บส่วนขอบของรอยต่อ proximal และ distal stump จุดประสงค์เพื่อจะช่วยให้รอยต่อของการเย็บซ่อมเรียบและทำให้ tendon glinding ได้ดี และนอกจากนี้พบว่ายังสามารถเพิ่มความแข็งแรงของการเย็บซ่อมอีกด้วย
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p642-1](images/chula-black-2-p642-1.jpg)
 
 <!-- p.643 (printed: 629) -->
 Core suture
@@ -216,7 +218,7 @@ Epitendinous suture
 
 โดยทั่วไปแนะนำให้ใช้ 3-0 หรือ 4-0 monofilament หรือ braided polyester ที่ไม่ละลายในการเย็บ core suture การเลือกชนิดและขนาดของ suture ขึ้นกับเทคนิคการเย็บและความถนัดของศัลยแพทย์เป็นหลัก ไหม monofilament เช่น nylon หรือ polypropylene มีข้อดีคือผิวเรียบและสะดวกต่อการเย็บมากกว่า แต่ก็ให้ความแข็งแรงที่น้อยกว่ากลุ่ม braided suture ในขณะที่ braided suture เช่น Ticron หรือEthibond มีความแข็งแรงสูงแต่มีข้อเสียคือ มีขนาดใหญ่ทำให้เย็บได้ยากกว่า และมี maximal stiffness สูง (suture ยืดได้น้อย) ทำให้ suture loading ในแต่ละ strand อาจไม่เท่ากันได้ ในปัจจุบันมีการใช้ FiberWire ในการเย็บ core suture ซึ่งพบว่าให้ความแข็งแรงสูงมากแต่มีข้อเสียคือราคาแพงจึงยังไม่เป็นที่นิยมมากนัก สำหรับ epitendinous suture นิยมใช้ 6-0 monofilament หรือ polypropylene ในการเย็บ
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p644-1](images/chula-black-2-p644-1.jpg)
 
 <!-- p.645 (printed: 631) -->
 # Treatment depending on zone of injury
@@ -229,7 +231,7 @@ Zone 1<sup>_z_</sup>
 
 รูปที่ 10 เทคนิคการเย็บ tendon-to-bone ใน injury zone 1
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p645-1](images/chula-black-2-p645-1.jpg)
 
 <!-- p.646 (printed: 632) -->
 Zone \(2^{2}\), 11
@@ -290,7 +292,7 @@ Modified Kleinert regime (Chow)
 รูปที่ 11 Original และ modified Kleinert protocol ในการทำ active extension
 and passive flexion ข้อนิ้วมือโดยใช้ rubber band และ distal palmar bar
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p648-1](images/chula-black-2-p648-1.jpg)
 
 <!-- p.649 (printed: 635) -->
 Early passive mobilization
@@ -307,7 +309,7 @@ Early controlled active flexion2
 
 เหมาะสำหรับผู้ป่วยที่ซ่อม tendon ด้วย 4-strand หรือ 6-strand core suture ร่วมกับการเย็บ epitendinous suture ซึ่งมีความแข็งแรงเพียงพอสำหรับการเริ่ม active motion ได้ทันทีหลังผ่าตัด ผู้ป่วยต้องมีความเข้าใจและร่วมมือในการรักษาเป็นอย่างดี วิธีนี้ใช้ splint 2 อัน คือ ขณะพักใช้ resting splint (ในท่างอข้อมือเล็กน้อย, งอ MP joint อย่างน้อย 50 องศา และ IP joint เหยียดตรง) และเมื่อเริ่มทำ exercise ให้เปลี่ยนมาใส่
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p649-1](images/chula-black-2-p649-1.jpg)
 
 <!-- p.650 (printed: 636) -->
 tenodesis splint with wrist hinge (สามารถงอข้อมือได้สุด และกระดกได้ 30 องศาร่วมกับงอ MP joint ได้ 60 องศา) แล้วทำ passive flexion ของ IP joint จนสุด จากนั้นค่อยๆ extend ข้อมือขึ้นโดยยังคงงอนิ้วไว้ตลอดแล้วปล่อยนิ้วมือด้านตรงข้าม ในขณะที่ยังคงทำ active flexion IP joint อยู่ในท่าเดิมเป็นเวลา 5 วินาที แล้ว flex ข้อมือกลับมาจนสุดก่อนจะเหยียดนิ้วออกมา (รูปที่ 13) ทำซ้ำเช่นนี้ชั่วโมงละ 25 ครั้ง เมื่อครบ 4 สัปดาห์ จึงเริ่ม active flexion นิ้วมือได้
@@ -321,7 +323,7 @@ B
 
 ปัญหาที่พบได้บ่อยในการเย็บซ่อม flexor tendon คือ tendon adhesion สืบเนื่องมาจากมีพังผืด หรือ adhesion ระหว่าง tendon และเนื้อเยื่อข้างเคียง ซึ่งความเสี่ยงจะเพิ่มมากขึ้นเมื่อเย็บซ่อมได้ไม่ดี มีเนื้อเยื่อบาดเจ็บมาก จุดที่เย็บซ่อม bulky มาก, มีเลือดออกใน tendon sheath มาก รวมทั้งตัว tendon มีเลือดหรือสารอาหารไปเลี้ยงไม่เพียงพอทั้งนี้เพื่อหลีกเลี่ยงจากเกิด tendon adhesion จำเป็นต้องเริ่มให้มีการขยับโดยเร็วซึ่งก็คือ early rehabilitation ซึ่ง tendon จำเป็นต้องได้รับการเย็บซ่อมที่แข็งแรง
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p650-1](images/chula-black-2-p650-1.jpg)
 
 <!-- p.651 (printed: 637) -->
 เพียงพอ แต่ในทางตรงกันข้ามถ้าการเย็บซ่อม tendon ไม่แข็งแรงพอก็จะทำให้เกิด tendon rupture ดังนั้นจำเป็นต้องชั่งน้ำหนักระหว่าง tendon adhesion และ tendon rupture
@@ -378,4 +380,4 @@ SYNOVIAL SHEATHS
 
 EDC แยกเป็น 3 ทางบริเวณ proximal ต่อข้อ proximal interphalangeal (PIP) บริเวณส่วนกลางกลายเป็น central slip และด้านข้างเป็น lateral band ทั้งสองข้างและกลับมาเชื่อมกันที่ middle phalanx จนกลายเป็น terminal tendon ไปเกาะที่ base ของ distal phalanx ในที่สุด นอกจากนั้นยังมีเส้นเอ็นต่างๆ ที่ช่วยทำหน้าที่ในการสร้างเสถียรภาพและสนับสนุนการทำงานของ extensor tendon ได้แก่
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p653-1](images/chula-black-2-p653-1.jpg)

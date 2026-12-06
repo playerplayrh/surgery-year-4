@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.373-382"]
 
 # Cranial subdural empyema and epidural abscess
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.373 (printed: 359) -->
 # Cranial subdural empyema and epidural abscess
@@ -72,7 +72,7 @@ Cranial subdural empyema จัดว่าเป็นภาวะ neurosurgica
 
 การเลือกวิธีการผ่าตัดยังไม่มีข้อสรุปตายตัว มีการศึกษาพบว่าการทำ craniotomy drainage มีอัตราเสียชีวิต (mortality) และการเกิด recurrence ต่ำกว่าการทำ
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p377-1](images/chula-black-2-p377-1.jpg)
 
 <!-- p.378 (printed: 364) -->
 craniectomy drainage และ burr hole with drainage ดังนั้นการ drainage18, 19
