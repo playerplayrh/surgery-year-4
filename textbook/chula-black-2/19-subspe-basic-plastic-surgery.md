@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.419-440"]
 
 # Basic Plastic Surgery
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.419 (printed: 405) -->
 # Basic Plastic Surgery
@@ -65,7 +65,7 @@ Plastic Surgery เป็นสาขาเฉพาะทางของศั�
 
 กุญแจสำคัญของการปิดแผล คือ ทำให้ไม่มีช่องว่างใต้แผล (deadspace) ร่วมกับการที่จะต้องแข็งแรงพอที่จะยึดแผลให้ติดกันเพื่อไม่ให้แผลแยกขณะเย็บ ดังนั้นแผลบริเวณแขน ขา ซึ่งต้องมีการขยับจึงจำเป็นที่จะต้องเย็บให้แข็งแรงกว่าแผลบริเวณหนังศีรษะที่ไม่ต้องขยับ
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p422-1](images/chula-black-2-p422-1.jpg)
 
 <!-- p.423 (printed: 409) -->
 # เทคนิคการเย็บปิดแผล (Suturing technique)
@@ -123,7 +123,11 @@ Plastic Surgery เป็นสาขาเฉพาะทางของศั�
 
 รูปที่ 2 Suturing Technique
 
-[3 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p424-1](images/chula-black-2-p424-1.jpg)
+
+![Figure p424-2](images/chula-black-2-p424-2.jpg)
+
+![Figure p424-3](images/chula-black-2-p424-3.jpg)
 
 <!-- p.425 (printed: 411) -->
 ## 7. Staples
@@ -155,7 +159,9 @@ Plastic Surgery เป็นสาขาเฉพาะทางของศั�
 
 แบ่งได้เป็น 2 แบบ คือ การปลูกถ่ายผิวหนังบางส่วน (split thickness skin graft) กับการปลูกถ่ายผิวหนังทั้งหมด (full thickness skin graft) ขึ้นอยู่กับว่ามีชั้นหนังแท้ติดมาในตัว graft เพียงบางส่วนหรือทั้งหมด (รูปที่ 5) เมื่อตัดออกมาตัว graft เองจะไม่มีเลือดมาเลี้ยง จำเป็นต้องอาศัยเลือดที่มาเลี้ยงจากบริเวณที่นำ graft ไปวาง ดังนั้น graft จะไม่สามารถนำไปวางได้ตรงตำแหน่งที่มีเลือดมาเลี้ยงไม่ดี หรือไม่มีเลือดมาเลี้ยง เช่นบริเวณกระดูก เส้นเอ็นที่ไม่มีเยื่อหุ้ม ( bare bone and bare tendon)
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p426-1](images/chula-black-2-p426-1.jpg)
+
+![Figure p426-2](images/chula-black-2-p426-2.jpg)
 
 <!-- p.427 (printed: 413) -->
 1. Split thickness skin graft
@@ -203,7 +209,7 @@ perforator artery
 
 รูปที่ 6 Random flap ไม่มีเส้นเลือดเฉพาะมาเลี้ยง แต่ได้รับเลือดมาเลี้ยงผ่านทาง dermo-subdermal plexus
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p430-1](images/chula-black-2-p430-1.jpg)
 
 <!-- p.431 (printed: 417) -->
 3.2 ถ้ามีเส้นเลือดเข้ามาเลี้ยงโดยตรงเรียกว่า axial flap เราจะเรียกเส้นเลือดที่เข้ามาเลี้ยงว่า pedicle การที่มีเส้นเลือดเข้าไปเลี้ยงโดยตรงนี้ทำให้ขนาดความกว้างและความยาวของ flap ไม่ได้ถูกจำกัดอีกต่อไป ศัลยแพทย์ตกแต่งสามารถออกแบบ flap ที่มีความยาวได้เท่าที่ pedicle เดินทางไปถึง โดยที่ไม่จำเป็นจะต้องมีฐานที่กว้างอีกต่อไป ในบางครั้งฐานของ flap นั้นๆ อาจจะเป็นตัวเส้นเลือดเองเพียงอย่างเดียวซึ่งเราจะเรียกว่า island flap ซึ่งจะช่วยให้ flap สามารถถูกโยกย้ายไปยังตำแหน่งต่างๆได้ดีขึ้น (รูปที่ 7)
@@ -212,7 +218,7 @@ Dermo-subdermal plexus
 
 รูปที่ 7 Axial flap มีแขนงของเส้นเลือดมาเลี้ยงโดยตรงอยู่ใน flap ดังนั้นสามารถที่จะมีความยาวได้ตราบเท่าที่เส้นเลือดเดินทางไปถึง โดยไม่จำเป็นต้องรักษาความกว้างเอาไว้
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p431-1](images/chula-black-2-p431-1.jpg)
 
 <!-- p.432 (printed: 418) -->
 4. โดยเทคนิคที่ใช้ในการเคลื่อนย้ายตัว flap
@@ -225,7 +231,9 @@ Burow's triangle
 
 รูปที่ 8 Advancement flap
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p432-1](images/chula-black-2-p432-1.jpg)
+
+![Figure p432-2](images/chula-black-2-p432-2.jpg)
 
 <!-- p.433 (printed: 419) -->
 - V-Y advancement flap เป็นการตัด flap เป็นรูปตัว V แล้วเคลื่อน flap
@@ -237,7 +245,7 @@ Burow's triangle
 
 - Rotational Flaps ตัว flap จะถูกออกแบบเป็นลักษณะส่วนหนึ่งของวงกลม แล้วจะเคลื่อนที่ในรัศมีวงกลมจากจุดหมุนเข้าสู่ defect ดังนั้นตำแหน่งที่จะมีความตึงสูงสุดคือที่ pivot point โดยทั่วไปแนะนำให้ออกแบบให้ความยาวของ incision เป็นอย่างน้อย 4 เท่าของความยาวแผลผ่าตัด ถ้า flap มีความตึงมากเกินไปสามารถทำการ back cut บริเวณ pivot point ได้ เพื่อลดแรงตึง ซึ่งก็คือการเปลี่ยน pivot point นั่นเอง แต่การ backcut นี้ ต้องทำด้วยความระมัดระวังเพราะว่าจะทำให้ฐานของตัว flap แคบลงและลดปริมาณเลือดที่สามารถเข้าไปเลี้ยงที่ตัว flap อีกวิธีหนึ่งคือการตัด burrow’s triangle ที่ฐานของ flap ซึ่งไม่ลดปริมาณเลือดที่จะมาเลี้ยง flap แต่ก็ไม่ได้ลดความตึงของ flap ได้มากนัก (รูปที่ 10)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p433-1](images/chula-black-2-p433-1.jpg)
 
 <!-- p.434 (printed: 420) -->
 Defect
@@ -246,7 +254,7 @@ Defect
 
 - Transposition flap เป็น flap รูปร่างสี่เหลี่ยมที่มีการเคลื่อนที่ไปในแนวรัศมีจาก pivot point เข้าไปปิด defect ที่อยู่ติดกับตัว flap (รูปที่ 11) การออกแบบจะต้องให้ด้านของสี่เหลี่ยมที่อยู่ชิดกับขอบของ defect มีขนาดใหญ่กว่า defect เล็กน้อย เพื่อให้สามารถขยับเข้าไปปิด defect ได้ทั้งหมด ซึ่ง defect ที่เกิดขึ้นหลังจากนำ flap ไป (donor site) defect นั้นอาจจะต้องปิดด้วยการเย็บปิดโดยตรง, ปิดด้วย skin graft หรือ ปิดด้วย flap อีกอันหนึ่งที่มีขนาดเล็กกว่า defect และอยู่ในตำแหน่งที่มีความหย่อนของผิวหนัง (tissue laxity) มากกว่าและอยู่ตั้งฉากกับ donor site ซึ่งเป็นหลักการของ bilobed flap ซึ่งนิยมนำมาใช้ปิด defect บริเวณปลายจมูก เนื่องจากเป็นตำแหน่งที่ความตึงสูง จึงขยับเนื้อเยื่อจากตรงบริเวณด้านบนของจมูก, ข้างแก้ม หรือหว่างคิ้วมาปิด และเย็บปิด defect จากการยก flap ตัวที่สองโดยตรง (รูปที่ 12) อีกตัวอย่างหนึ่งของ flap ชนิดนี้ก็คือ rhomboid flap เป็นการออกแบบตัว flap เป็นรูปสี่เหลี่ยมด้านขนานและอาศัยความยืดหยุ่นของเนื้อเยื่อรอบๆ (tissue elasticity) มาปิด secondary defect ในการออกแบบจะต้องให้ความยาวของด้านต่างๆ ของ flap นั้นพอดีกับความยาวของแกนสั้นของ defect รูปสี่เหลี่ยมด้านขนานที่ต้องการจะปิด (รูปที่ 13)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p434-1](images/chula-black-2-p434-1.jpg)
 
 <!-- p.435 (printed: 421) -->
 Primary defect
@@ -263,7 +271,9 @@ S3
 
 รูปที่ 12 Bilobed flap
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p435-1](images/chula-black-2-p435-1.jpg)
+
+![Figure p435-2](images/chula-black-2-p435-2.jpg)
 
 <!-- p.436 (printed: 422) -->
 รูปที่ 13 Rhomboid flap
@@ -279,7 +289,9 @@ D.
 
 รูปที่ 14 Interpolation flap
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p436-1](images/chula-black-2-p436-1.jpg)
+
+![Figure p436-2](images/chula-black-2-p436-2.jpg)
 
 <!-- p.437 (printed: 423) -->
 ## Z plasty
@@ -296,7 +308,9 @@ B.
 
 ถ้ามีความกังวลที่จะออกแบบ z plasty ขนาดใหญ่ๆ เพียงอันเดียวเพื่อให้ได้ความยาวเพิ่มตามที่ต้องการจะเห็นแผลเป็นที่เกิดขึ้นค่อนข้างชัด ก็สามารถที่จะออกแบบเป็น z plasty หลายๆ ตัวติดกันเป็นชุดเพื่อให้แผลเป็นนั้นเห็นลดลง โดยทั่วไปในทางศัลยกรรมตกแต่งนั้นมักจะมีการใช้ z- plasty เพื่อหน้าที่ 4 อย่างคือ
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p437-1](images/chula-black-2-p437-1.jpg)
+
+![Figure p437-2](images/chula-black-2-p437-2.jpg)
 
 <!-- p.438 (printed: 424) -->
 - เพื่อยืดความยาวของแผล (To lengthen a scar)
@@ -313,7 +327,7 @@ B.
 
 รูปที่ 16 W plasty
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p438-1](images/chula-black-2-p438-1.jpg)
 
 <!-- p.439 (printed: 425) -->
 # Reconstructive Ladder

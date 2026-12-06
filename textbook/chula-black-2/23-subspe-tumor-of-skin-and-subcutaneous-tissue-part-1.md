@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.523-558"]
 
 # Tumor of Skin and Subcutaneous Tissue (part 1 of 3)
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.523 (printed: 509) -->
 # Tumor of Skin and Subcutaneous Tissue
@@ -552,7 +552,7 @@ Total 100%
 
 รูปที่ 2 แสดงบริเวณที่พบ BCC
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p550-1](images/chula-black-2-p550-1.jpg)
 
 <!-- p.551 (printed: 537) -->
 2. Superficial basal cell carcinoma เป็น subtype ที่พบเป็นอันดับสองพบประมาณ 15% ลักษณะส่วนใหญ่ well circumscribed, scaly, pink to red macule, patch, thin papule or thin plaque อาจพบ fine translucent small papule บางส่วนอาจหายได้เองเกิดเป็น atrophic hypopigment area ส่วนใหญ่เกิดที่ลำตัวและแขนขา

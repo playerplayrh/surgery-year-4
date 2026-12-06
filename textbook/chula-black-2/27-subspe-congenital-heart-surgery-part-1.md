@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.771-794"]
 
 # การผ่าตัดรักษา (part 1 of 2)
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.771 (printed: 757) -->
 # การผ่าตัดรักษา
@@ -195,7 +195,7 @@ Sinus venosus (IVC)
 
 เด็กส่วนมากไม่มีอาการ อาการที่พบ ได้แก่ หัวใจล้มเหลวในทารกที่มีรูรั่วขนาดใหญ่และเลือดไหลจากซ้ายมาขวาเป็นจำนวนมาก อาการเหนื่อยง่าย และหอบในเด็กโตโดยเฉพาะในรายที่มีลิ้นหัวใจ mitral รั่ว (จาก mitral cleft) ร่วมด้วย
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p779-1](images/chula-black-2-p779-1.jpg)
 
 <!-- p.780 (printed: 766) -->
 - Examination
@@ -224,8 +224,6 @@ Sinus venosus (IVC)
 
 766
 ศัลยศาสตร์ 2
-
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
 
 <!-- p.781 (printed: 767) -->
 การผ่าตัดในรายที่มีอาการมาก ซึ่งมักจะเป็น ostium primum defect การผ่าตัดรักษาไม่ควรปล่อยทิ้งไว้นาน ถ้าอาการน้อยสามารถรอจนเด็กมีอายุ 5-6 ขวบ ค่อยผ่าตัดถ้าวินิจฉัยได้ในเด็กโตควรผ่าตัดเลย เพราะถ้าทิ้งไว้จะเกิดปัญหาแทรกซ้อนจาก pulmonary hypertension และไม่ควรผ่าตัดในรายที่ shunt น้อยมาก ไม่มี shunt หรือ reverse shunt แล้ว
@@ -267,7 +265,7 @@ Muscular
 
 คลำได้ systolic thrill การฟังหัวใจจะได้ยิน pansystolic murmur ที่ช่องซี่โครงที่ 3-4 ซ้ายต่อกระดูกหน้าอก (left lower parasternal border) ในรายที่มี congestive heart failure อาจฟังได้ pulmonary rales และตรวจพบตับโต
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p782-1](images/chula-black-2-p782-1.jpg)
 
 <!-- p.783 (printed: 769) -->
 - Chest X-ray
@@ -352,8 +350,6 @@ aortic root ไม่โต, lung congestion จาก left to right shunt
 
 การผ่าตัดรักษาโรคหัวใจผิดปกติแต่กำเนิด
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
-
 <!-- p.786 (printed: 772) -->
 # Indication for surgery
 
@@ -419,7 +415,7 @@ Neonatal and young infant with congestive heart failure
 
 ปัจจุบันส่วนใหญ่จะนิยมใช้วิธีนี้ เนื่องจากไม่เสีย subclavian artery แต่ต้องเลาะและ mobilize aorta ทั้ง descending aorta, aortic arch รวมทั้ง arch vessels ตัดส่วนที่แคบออกให้หมด และบางครั้งต้องเลาะไปข้างหน้าถึง ascending aorta และเลาะไปข้างหลัง ลงไปถึง diaphragm ด้วย ในกรณีที่ช่วงคอดยาวมาก กรณีที่รอยต่อต้องยาวขึ้นไปถึง lesser curve ของ aortic arch เราจะเรียกว่าเป็น extended end-to-end anastomosis (รูปที่ 4)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p788-1](images/chula-black-2-p788-1.jpg)
 
 <!-- p.789 (printed: 775) -->
 รูปที่ 4 Extended end-to-end anastomosis

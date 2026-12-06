@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.215-232"]
 
 # อาการหย่อนสมรรถภาพทางเพศชาย
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.215 (printed: 201) -->
 # อาการหย่อนสมรรถภาพทางเพศชาย
@@ -91,7 +91,7 @@ at Corpora Cavernosum muscle Cells relaxation
 
 อาการมักเกิดเฉียบพลัน และถ้ามีคู่นอนหลายคนมักจะมีอาการกับคนใดคนหนึ่งเป็นประจำ
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p219-1](images/chula-black-2-p219-1.jpg)
 
 <!-- p.220 (printed: 206) -->
 2. ทางด้านร่างกาย พบเป็นสาเหตุประมาณ 90% ของผู้ป่วย
@@ -178,7 +178,7 @@ D. Ejaculation problems
 
 การประเมินความแข็งขององคชาตแบบง่ายโดยให้คะแนนตนเองเป็น 4 ระดับ
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p222-1](images/chula-black-2-p222-1.jpg)
 
 <!-- p.223 (printed: 209) -->
 # การประเมินสาเหตุด้านฮอร์โมน (Hormonal assessment)
@@ -271,7 +271,7 @@ Stamp test หรือ Nocturnal penile tumescence (NPT) test ปัจจุ�
 
 อาการหย่อนสมรรถภาพทางเพศชาย
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p227-1](images/chula-black-2-p227-1.jpg)
 
 <!-- p.228 (printed: 214) -->
 2. Penile prosthesis implantation
@@ -286,7 +286,7 @@ SAMPLE NOY FOR MEDICAL LIFE
 
 เหตุดังกล่าวทำให้เกิดการฉีกขาดของ Tunica albuginea ร่างกายจะมีกลไกสมานแผล (inflammation) ทำให้เกิดการหยุดเลือดและตามมาด้วยแผลเป็นในภายหลัง (scar formation) ซึ่งเป็นเหตุให้เกิดการดึงรั้งจนทำให้องคชาตงอตัวไปยังด้านที่มีบาดแผล (angulation )
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p228-1](images/chula-black-2-p228-1.jpg)
 
 <!-- p.229 (printed: 215) -->
 ส่วนอีกเกือบครึ่งของผู้ป่วยองคชาตคดงอ ไม่เคยมีประวัติดังกล่าว แต่เมื่อทำการรักษาจะพบพยาธิสภาพแบบเดียวกัน (tunica fibrosis) อาจมีประวัติของ age \>50 y/o, DM, post radical prostatectomy, hypogonadism, Dupuytren Disease หรือ Fibrotic disorders อื่นๆ ดังนั้น แนวทางในการวินิจฉัยและให้การรักษาจึงเหมือนกัน

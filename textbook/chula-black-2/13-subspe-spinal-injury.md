@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.277-300"]
 
 # การบาดเจ็บของ กระดูกสันหลังและไขสันหลัง
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.277 (printed: 263) -->
 # การบาดเจ็บของ กระดูกสันหลังและไขสันหลัง
@@ -67,7 +67,9 @@ Interspinous ligament
 
 รูปที่ 2 Sagittal view ของ MRI thoracic spine แสดงส่วนต่างๆ ที่ยึด vertebrae แต่ละข้อไว้ด้วยกัน
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p280-1](images/chula-black-2-p280-1.jpg)
+
+![Figure p280-2](images/chula-black-2-p280-2.jpg)
 
 <!-- p.281 (printed: 267) -->
 Body Spinal cord Body
@@ -86,7 +88,7 @@ Body Spinal cord Body
 
 การบาดเจ็บของไขสันหลังและเส้นประสาทส่วนใหญ่เกิดจากการแคบลงของ spinal canal อันเนื่องมาจาก fracture และ/หรือ dislocation แต่อาจเกิดจากการแคบชั่วคราวโดยไม่มีการแตกหรือเคลื่อนของกระดูกสันหลังก็ได้ ซึ่งมักพบในคนที่มีภาวะช่องไขสันหลังแคบมาแต่กำเนิด (congenital spinal canal stenosis) หรือในผู้สูงอายุที่มีช่องไขสันหลังแคบอันเนื่องมาจากภาวะกระดูกสันหลังเสื่อม (spondylosis)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p281-1](images/chula-black-2-p281-1.jpg)
 
 <!-- p.282 (printed: 268) -->
 Flexion
@@ -104,7 +106,7 @@ Normal
 
 เป็นการหลุดออกจากกันของ occipital condyle และกระดูก C1 (atlas) กลไกการบาดเจ็บเกิดจาก distraction force ผู้ป่วยส่วนใหญ่มักเสียชีวิตในที่เกิดเหตุ เนื่องจากการบาดเจ็บของ medulla ทำให้เกิด cardiorespiratory failure แต่ในบางรายที่การเคลื่อนตัวของกระดูกไม่มากอาจมีเพียงอาการปวดคอ
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p282-1](images/chula-black-2-p282-1.jpg)
 
 <!-- p.283 (printed: 269) -->
 ## Jefferson fracture (Fracture C1)
@@ -119,7 +121,7 @@ A B
 
 เป็นการแตกของ odontoid process (dens) ซึ่งเป็นจุดเกาะของ C1 เกิดจากกลไกการบาดเจ็บได้หลายชนิด ส่วนมากมักจะเป็น unstable fracture เนื่องจากความแข็งแรงหลักของข้อ C1-2 (atlanto-axial joint) ขึ้นอยู่กับ odontoid process และ transverse ligament เป็นสำคัญ หากมีการบาดเจ็บต่อไขสันหลังจะมี quadriplegia หรือ quadriparesis ได้ หากไม่มีการบาดเจ็บต่อไขสันหลังมักมีเพียงอาการปวดต้นคอ (รูปที่ 6)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p283-1](images/chula-black-2-p283-1.jpg)
 
 <!-- p.284 (printed: 270) -->
 Spa - 90
@@ -136,7 +138,9 @@ B
 
 รูปที่ 7 CT C spine แสดง Hangman’s fracture มีรอยแตกที่ par interarticularis ทั้งสองข้าง (ลูกศรชี้) A) sagittal view B) axial view
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p284-1](images/chula-black-2-p284-1.jpg)
+
+![Figure p284-2](images/chula-black-2-p284-2.jpg)
 
 <!-- p.285 (printed: 271) -->
 # Unilateral หรือ Bilateral locked facet of cervical spine
@@ -155,7 +159,7 @@ A
 
 เป็นการยุบตัวของ vertebral body ส่วนหน้าในลักษณะเป็น wedge shape ซึ่งการยุบมากน้อยตามระดับความรุนแรง โดยที่ส่วนหลังของ vertebral body ยังปกติอยู่ กลไก
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p285-1](images/chula-black-2-p285-1.jpg)
 
 <!-- p.286 (printed: 272) -->
 มักเกิดจาก vertical loading ซึ่งอาจจะร่วมกับ flexion ด้วย เช่น ล้มก้นกระแทกพื้นตกจากที่สูง ผู้ป่วยจะมีอาการปวดหลังโดยที่ไม่มี neurological deficit เป็นการบาดเจ็บที่ค่อนข้าง stable (รูปที่ 9)
@@ -166,7 +170,7 @@ A
 
 เป็นการยุบตัวของ vertebral body ทั้งส่วนหน้าและส่วนหลัง กลไกมักเกิดจากvertical loading เช่น ล้มก้นกระแทกพื้น ตกจากที่สูง ผู้ป่วยจะมีอาการปวดหลังและอาจจะมี neurological deficit ในกรณีที่ส่วนหลังของ vertebral body ที่แตกทำให้spinal canal แคบลง เป็นการบาดเจ็บที่อาจจะ stable หรือไม่ก็ได้ (รูปที่ 10)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p286-1](images/chula-black-2-p286-1.jpg)
 
 <!-- p.287 (printed: 273) -->
 A B
@@ -181,7 +185,7 @@ A B
 
 เป็นการบาดเจ็บที่มีทั้งการแตกร่วมกับการเคลื่อนตัวของกระดูกสันหลัง จัดเป็นการบาดเจ็บที่มีความรุนแรงที่สุด พบบ่อยที่บริเวณ thoracic หรือ thoracolumbar area มักมี neurological deficit ที่รุนแรง กลไกการเกิดมักเกิดจากหลายแรงร่วมกัน ได้แก่ vertical loading, flexion, rotation (รูปที่ 11)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p287-1](images/chula-black-2-p287-1.jpg)
 
 <!-- p.288 (printed: 274) -->
 T8
@@ -201,7 +205,7 @@ K. Bunyaratavej
 
 เป็นการเสียหน้าที่การทำงานทั้งหมดของไขสันหลัง คือ motor, sensory และ autonomic ในระดับที่ต่ำกว่าการบาดเจ็บลงไปมักเกิดจากการที่ไขสันหลังได้รับความเสียหายอย่างมากจากการกดทับ การฉีกขาด หรือเลือดออก เป็นการบาดเจ็บขั้นรุนแรงที่สุด และมีพยากรณ์โรคเลวที่สุด
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p288-1](images/chula-black-2-p288-1.jpg)
 
 <!-- p.289 (printed: 275) -->
 ## Incomplete spinal cord injury
@@ -229,7 +233,7 @@ K. Bunyaratavej
 
 รูปที่ 12 แสดงการเคลื่อนย้ายผู้ป่วยบน spinal board โดยใส่ cervical collar และกระสอบทรายประคองข้างศีรษะ และรัดผู้ป่วยให้มั่นคง
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p290-1](images/chula-black-2-p290-1.jpg)
 
 <!-- p.291 (printed: 277) -->
 ในกรณีที่ผู้ป่วยต้องการ airway management เช่น การเปิด airway ห้ามมิให้ทำการเชยคาง (chin lift) แต่ให้ใช้การทำการดึง angle of mandible ขึ้นตรงๆ (jaw thrust) ในกรณีที่ผู้ป่วยต้องได้รับการใส่ท่อช่วยหายใจ (endotracheal tube) จะต้องมีผู้ประคองคอผู้ป่วย (manual in line traction) ให้อยู่ในท่าปกติ (neutral position) และพิจารณาใช้อุปกรณ์เสริมในการใส่ท่อช่วยหายใจ (หากมี) เพื่อลดการเคลื่อนไหวของคอ12
@@ -400,7 +404,9 @@ If sensation and motor function is normal in all segments, AIS=E Note: AIS E is 
 
 รูปที่ 13 แบบการประเมินทางระบบประสาทในผู้ป่วยที่ได้รับบาดเจ็บที่สันหลัง แบบ ASIA(15)
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p292-1](images/chula-black-2-p292-1.jpg)
+
+![Figure p292-2](images/chula-black-2-p292-2.jpg)
 
 <!-- p.293 (printed: 279) -->
 # การรักษาการบาดเจ็บของกระดูกสันหลังและไขสันหลัง
@@ -430,7 +436,9 @@ A B
 
 รูปที่ 15 แสดงตัวอย่างของอุปกรณ์ immobilization A) Philadelphia collar B) Halo-vest
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+[figure p294-1 withheld: patient photo, face partly masked]
+
+[figure p294-2 withheld: patient photo, face partly masked]
 
 <!-- p.295 (printed: 281) -->
 KING CHULALSINGKORN MEMORIAL
@@ -446,7 +454,7 @@ M-MPR Thick Range
 
 เป้าหมายของการรักษาการบาดเจ็บของไขสันหลังคือ ป้องกันไม่ให้เกิดการบาดเจ็บเพิ่มเติมและจัดสภาวะที่เอื้ออำนวยต่อการฟื้นตัวมากที่สุด<sup>16</sup> ยกเว้นในกรณีที่มีการยืนยันว่าเป็น complete spinal cord injury ซึ่งจะไม่มีการฟื้นตัวที่มีนัยสำคัญ (meaningful recovery) เป้าหมายของการรักษาผู้ป่วยกลุ่มนี้จะเป็นการให้ผู้ป่วยเข้าสู่กระบวนการปรับตัวให้เข้ากับ function ที่ยังเหลืออยู่ และการช่วยตัวเองในชีวิตประจำวัน กระบวนการโดยตรงที่จะช่วยการฟื้นตัวของไขสันหลัง เช่น การให้ยา การผ่าตัดไขสันหลัง การใช้ stem cell หรือสารอื่นๆ ยังอยู่ในขั้นการทดลองซึ่งต้องคอยติดตามผลกันต่อไป
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p295-1](images/chula-black-2-p295-1.jpg)
 
 <!-- p.296 (printed: 282) -->
 # การดูแลรักษาระบบที่เกี่ยวข้อง

@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.559-594"]
 
 # Tumor of Skin and Subcutaneous Tissue (part 2 of 3)
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.559 (printed: 545) -->
 โดยมีการตอบสนอง 43%, 38% (200 mg, 800 mg) ในกลุ่ม laBCC และ 15%, 17% ในกลุ่ม mbCC<sup>101</sup> และผลข้างเคียงของ Sonidegib คล้ายกับ Vismodegib
@@ -590,7 +590,7 @@ Nodal status ถูกกำหนดโดย extent ของ regional node tu
 
 non-nodal locoregional metastasis จากการที่ melanoma สามารถแพร่กระจายผ่านทาง lymphatic chanel หรืออาจจะกระจายผ่านทาง direct hematogenous จึงอาจตรวจพบ microsatellites, satellites และ in-transit metastasis ซึ่งเป็น
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p592-1](images/chula-black-2-p592-1.jpg)
 
 <!-- p.593 (printed: 579) -->
 ส่วนประกอบใน N category ใน AJCC 8th edition satellites metastasis คือ มี cutaneous และ/หรือ subcutaneous metastasis ห่างจาก primary tumor ≤2 cm

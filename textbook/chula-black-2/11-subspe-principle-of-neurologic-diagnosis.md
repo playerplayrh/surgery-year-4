@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.235-250"]
 
 # Principle of Neurologic Diagnosis
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.235 (printed: 221) -->
 # Principle of Neurologic Diagnosis
@@ -172,8 +172,6 @@ Ipsilateral lateral rectus paresis เนื่องจากไปกดกา
 228
 ศัลยศาสตร์ 2
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
-
 <!-- p.243 (printed: 229) -->
 5. Ventral midbrain syndrome (Weber's syndrome) รอยโรคอยู่บริเวณ Cerebral peduncle มีอาการคือ
 
@@ -224,7 +222,7 @@ Lid retraction
 ดัดแปลงจาก Winn HR.Youmans & Winn Neurological Surgery 7th
 Ed.Elsevier, 1:45 ;2017
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p244-1](images/chula-black-2-p244-1.jpg)
 
 <!-- p.245 (printed: 231) -->
 ## Investigations

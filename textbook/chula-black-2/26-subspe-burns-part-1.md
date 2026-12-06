@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.711-739"]
 
 # บาดแผลไฟไหม้ น้ำร้อนลวก (part 1 of 2)
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.711 (printed: 697) -->
 # บาดแผลไฟไหม้ น้ำร้อนลวก
@@ -86,7 +86,7 @@ Zone of coagulation
 
 การค้นพบที่สำคัญที่ทำให้การรักษาผู้ป่วยที่บาดเจ็บจากแผลไฟไหม้ น้ำร้อนลวกขั้นรุนแรง (major burns) มีอัตราการตายลดลงอย่างมากคือการที่เราเข้าใจพยาธิวิทยาที่เกิดขึ้นในผู้ป่วยไฟไหม้ น้ำร้อนลวกขั้นรุนแรงว่ามีความแตกต่างและรุนแรงกว่าบาดแผลไฟไหม้ น้ำร้อนลวกที่ไม่รุนแรง โดยจากงานวิจัยของ Arturson ในปี ค.ศ. 19797 พบว่าในสัตว์ทดลองที่ได้รับบาดเจ็บจากบาดแผลไฟไหม้ น้ำร้อนลวกเกิน 25% ของพื้นที่ผิวของร่างกาย จะมีการเพิ่มขึ้นของ capillary permeability ทั้งในผิวหนังส่วนที่ได้รับบาดเจ็บและผิวหนังปกติทั่วร่างกาย ทำให้มีการสูญเสียของเหลวจำนวนมากออกจากระบบไหลเวียนโลหิตของร่างกายเข้าสู่เนื้อเยื่อรอบๆ (interstitial space) กลไกนี้จะทำให้เกิดภาวะขาดสารละลายในเส้นเลือด (hypovolemia) และเกิดการบวมอย่างมากของผิวหนังที่ได้รับบาดเจ็บจากแผลไฟไหม้ น้ำร้อนลวก และผิวหนังปกติ สภาวะเช่นนี้จะเกิดขึ้นทันทีหลังผู้ป่วยได้รับบาดเจ็บและจะถึงจุดสูงสุด (maximum edema) ประมาณ 8-12 ชั่วโมงหลังได้รับบาดเจ็บในบาดแผลขนาดรุนแรงปานกลางและประมาณ 12-24 ชั่วโมง ในบาดแผลขนาดรุนแรงมาก สาเหตุของการเพิ่ม capillary permeability นั้นเกิดจากการที่ร่างกายเมื่อได้รับบาดเจ็บจะหลั่งสารออกมาหลายชนิดซึ่งเป็นสาเหตุให้เกิดสภาวะดังกล่าว สารเหล่านี้ได้แก่ vasoactive amines, complement, prostaglandins และ leukotrienes เป็นต้น
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p717-1](images/chula-black-2-p717-1.jpg)
 
 <!-- p.718 (printed: 704) -->
 นอกจากนี้ยังพบการเปลี่ยนแปลงในระดับเซลล์หลังผู้ป่วยที่ได้รับบาดแผลไฟไหม้น้ำร้อนลวก ซึ่งจะทำให้เกิดการบวมในระดับเซลล์โดย Baxter พบว่าในผู้ป่วยที่ได้รับบาดแผลไฟไหม้ น้ำร้อนลวกมากกว่า 30% ของพื้นผิวทั้งหมด จะมีการลดลงของคุณสมบัติของผนังเซลล์ (cell transmembrane potential) ทั้งในผิวหนังส่วนที่ได้รับบาดเจ็บและผิวหนังปกติ ทำให้มีการเพิ่มขึ้นของความเข้มข้นของสารละลายโซเดียมภายในเซลล์ (intracellular sodium) ซึ่งก็จะนำไปสู่การบวมของเซลล์ถ้าการให้สารละลายทดแทน (resuscitation) ไม่เพียงพอเมื่อสภาวะนี้ไม่เปลี่ยนแปลงและเซลล์บวมมากขึ้นจะทำให้เซลล์ตาย<sup>6</sup>
@@ -179,8 +179,6 @@ Change to maintenance IV or begin to intake and/or enteral feedings.
 For patients with burns \>40% to 50% or in the presence of significant inhalation injury or previously existing cardiores-piratory disease, consider beginning colloid earlier (hour 8-24) and continuing through day 2.
 
 บาดแผลไฟไหม้น้ำร้อนลวก
-
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
 
 <!-- p.724 (printed: 710) -->
 ## การบาดเจ็บของทางเดินหายใจ (Inhalation injury)
@@ -283,7 +281,7 @@ For patients with burns \>40% to 50% or in the presence of significant inhalatio
 
 รูปที่ 2 การประเมินขนาดของบาดแผลไฟไหม้น้ำร้อนลวกด้วย Rule-of-9
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p731-1](images/chula-black-2-p731-1.jpg)
 
 <!-- p.732 (printed: 718) -->
 พื้นที่ผิวโดยประมาณของแต่ละส่วนของร่างกายในผู้ใหญ่
@@ -598,7 +596,7 @@ C C C C
 
 รูปที่ 3 แผนภูมิของ Lund and Browder เพื่อใช้สำหรับคำนวนพื้นที่ของผิวหนังที่ได้รับบาดแผลไฟไหม้ น้ำร้อนลวก
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p734-1](images/chula-black-2-p734-1.jpg)
 
 <!-- p.735 (printed: 721) -->
 Model
@@ -628,7 +626,7 @@ All: 22.65%
 
 - Hospitals without qualified personnel or equipment for the care of critically burned children.
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p735-1](images/chula-black-2-p735-1.jpg)
 
 <!-- p.736 (printed: 722) -->
 ## 7. การป้องกันบาดทะยัก
@@ -643,7 +641,11 @@ All: 22.65%
 
 5D บาดแผลไฟไหม้น้ำร้อนลวกระดับที่ 2 ลึก (Deep second degree or deep partial-thickness burns)
 
-[3 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p736-1](images/chula-black-2-p736-1.jpg)
+
+![Figure p736-2](images/chula-black-2-p736-2.jpg)
+
+![Figure p736-3](images/chula-black-2-p736-3.jpg)
 
 <!-- p.737 (printed: 723) -->
 5E บาดแผลไฟไหม้น้ำร้อนลวกระดับที่ 3
@@ -663,7 +665,7 @@ thrombosis ซึ่งเป็นลักษณะเฉพาะได้
 
 การแบ่งระดับความลึกของบาดแผลไฟไหม้ น้ำร้อนลวกนั้นแบ่งตามความลึกของชั้นผิวหนังที่ถูกทำลาย บาดแผลระดับที่ 1 ผิวหนังจะถูกทำลายเฉพาะชั้นบนของหนังกำพร้า (epidermis) ซึ่งระดับนี้จะไม่เกิดบาดแผลขึ้นและไม่นับรวมอยู่ในการคำนวณพื้นที่ผิวหนัง
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p737-1](images/chula-black-2-p737-1.jpg)
 
 <!-- p.738 (printed: 724) -->
 ที่บาดเจ็บ (TBSA) บาดแผลระดับที่ 2 จะมีการทำลายบางส่วนของหนังแท้ (dermis) แต่ยังมีส่วนของหนังแท้เหลืออยู่หรือเรียกว่า partial-thickness burn บาดแผลระดับที่ 3 หนังแท้ทั้งหมดจะถูกทำลายเรียกว่า full-thickness burn บางครั้งถ้าบาดแผลลึกลงไปอีกอาจเรียกว่าระดับที่ 4 ไม่ว่าจะใช้ระบบแบบใด ความแตกต่างที่สำคัญที่สุดก็คือการที่บาดแผลยังคงมีส่วนของหนังแท้เหลืออยู่บางส่วนหรือไม่ (รูปที่ 5, 6)

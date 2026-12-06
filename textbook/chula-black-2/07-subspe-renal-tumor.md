@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.151-166"]
 
 # เนื้องอกที่ไต
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.151 (printed: 137) -->
 # เนื้องอกที่ไต
@@ -69,7 +69,7 @@ R
 
 รูปที่ 1 ถุงน้ำที่ไตด้านซ้ายบริเวณด้านบนของไต มี thin internal septate (Bosniak Class 2)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p155-1](images/chula-black-2-p155-1.jpg)
 
 <!-- p.156 (printed: 142) -->
 R
@@ -85,7 +85,7 @@ R
 
 ส่วนมากการเกิด AML จะเป็นแบบ sporadic แต่มีส่วนน้อยที่พบในโรคทางพันธุกรรมเช่น tuberous sclerosis ซึ่งมีการถ่ายทอดแบบ autosomal dominant โดยจะมีโอกาสพบ AML ได้ 50% และเมื่อเปรียบเทียบกับแบบ sporadic จะพบได้ที่อายุน้อยกว่าอาจพบมีหลายก้อน (multiple) พบได้ที่ไตทั้ง 2 ข้าง (bilateral) อัตราการโตจะเร็วกว่าและอาจพบมีอาการได้มากกว่า (symptomatic)3
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p156-1](images/chula-black-2-p156-1.jpg)
 
 <!-- p.157 (printed: 143) -->
 อาการและอาการแสดง ผู้ป่วยส่วนมากจะไม่มีอาการและเป็นการตรวจพบโดยบังเอิญจากการตรวจทางรังสีวิทยา แต่ AML ถือเป็นสาเหตุที่พบได้บ่อยที่สุดของผู้ป่วยเนื้องอกที่ไตที่มาด้วย spontaneous perirenal hemorrhage (Wunderlich syndrome)4 ซึ่งเป็นภาวะแทรกซ้อนที่สำคัญที่สุด ผู้ป่วยจะมาด้วยอาการปวดท้องหรือปวดหลังเฉียบพลันและอาจมี hypovolemic shock ร่วมด้วย โดยโอกาสการเกิดเลือดออกจะมีความสัมพันธ์โดยตรงกับขนาดของก้อนที่ใหญ่ และการตั้งครรภ์จะเพิ่มโอกาสของการมีเลือดออก
@@ -99,7 +99,7 @@ L
 
 การรักษาควรทำเป็นแบบ nephron-sparing approach โดยการทำ selective embolization หรือ partial nephrectomy มากกว่าการตัดไตออกทั้งข้าง โดยเฉพาะในผู้ป่วยที่มีความเสี่ยงที่จะเกิดซ้ำ เช่น ในผู้ป่วย tuberous sclerosis การทำ embolization จำเป็นต้องมีการตรวจติดตามทางรังสีวิทยาภายหลังการรักษานานกว่าการทำ partial nephrectomy
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p157-1](images/chula-black-2-p157-1.jpg)
 
 <!-- p.158 (printed: 144) -->
 ถ้าผู้ป่วยมาด้วยอาการมีเลือดออกจากก้อน การทำ selective embolization ถือเป็นขั้นตอนการรักษาเริ่มแรกที่ควรทำมากกว่าการผ่าตัด เนื่องจากผู้ป่วยมักอยู่ในภาวะที่มีสัญญาณชีพผิดปกติ และการผ่าตัดในภาวะที่มีเลือดออกจะมีโอกาสสูงที่จะไม่สามารถเก็บไตไว้ได้
@@ -153,7 +153,9 @@ cm
 
 รูปที่ 6 มะเร็งที่ไตขวาที่มีการลุกลามเข้าไปยัง inferior vena cava (IVC)
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p161-1](images/chula-black-2-p161-1.jpg)
+
+![Figure p161-2](images/chula-black-2-p161-2.jpg)
 
 <!-- p.162 (printed: 148) -->
 การเจาะตรวจชิ้นเนื้อ (renal mass biopsy) มีความจำเป็นในผู้ป่วยบางรายเท่านั้นเนื่องจากการตรวจทางรังสีวิทยาส่วนมากสามารถให้การวินิจฉัยโรคได้ดี โดยข้อบ่งชี้ของการเจาะตรวจชิ้นเนื้อ ได้แก่13

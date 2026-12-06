@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.740-768"]
 
 # บาดแผลไฟไหม้ น้ำร้อนลวก (part 2 of 2)
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.740 (printed: 726) -->
 หนังแท้บางส่วนชนิดลึก (deep partial-thickness burns) เพราะยังมีส่วนประกอบของผิวหนัง (skin apparatus) อันเป็นต้นกำเนิดของเซลล์ผิวหนัง (epithelium) เหลืออยู่ ซึ่งเราพบว่าแม้จากเซลล์ผิวหนังจำนวนไม่มากที่เหลืออยู่นี้ ก็พอที่จะทำให้มี re-epithelialization ได้ แต่ขบวนการนี้จะช้ากว่าในชนิดตื้นมากและไม่สมบูรณ์ มักจะตามมาด้วยแผลเป็นนูน (hypertrophic scar) หรือหดรั้ง
@@ -167,8 +167,6 @@ polyuria ที่เกิดจากการใช้สารนี้อ�
 
 เป็นสารฆ่าเชื้อเฉพาะที่ซึ่งมีองค์ประกอบของแร่เงิน (silver) เป็นองค์ประกอบหลัก ที่ไม่ได้อยู่ในรูปครีมหรือสารละลาย แต่อยู่ในรูปของแผ่นหรือวัสดุทำแผลรูปแบบต่างๆ เป็น
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
-
 <!-- p.750 (printed: 736) -->
 วิวัฒนาการล่าสุดของสารฆ่าเชื้อเฉพาะที่กลุ่มนี้ เพื่อจุดประสงค์ให้สามารถปล่อยอนุภาคเงินที่สามารถทำลายเชื้อโรคได้สม่ำเสมอและนานกว่ารูปแบบเดิม ทำให้สามารถควบคุมการติดเชื้อได้ดีขึ้นและนานขึ้น ไม่ต้องทำแผลบ่อยครั้ง ซึ่งจะลดความเจ็บปวดของผู้ป่วยลงโดยวัสดุทำแผลเหล่านี้มักจะถูกออกแบบให้สามารถปิดแผลได้นาน 2-3 วัน โดยไม่ต้องเปลี่ยน ตัวอย่างของวัสดุทำแผลเหล่านี้ ได้แก่ Acticoat Urgotulle SSD Aquacel Ag Mepilex Ag Askina Calgitrol Ag เป็นต้น
 
@@ -205,7 +203,7 @@ polyuria ที่เกิดจากการใช้สารนี้อ�
 
 วัสดุในกลุ่มนี้คือผลิตภัณฑ์ส่วนใหญ่ที่มีในท้องตลาด ซึ่งจะต้องมีคุณสมบัติตามที่ได้กล่าวแล้ว คือคุณสมบัติของวัสดุที่สามารถดูดน้ำหรือของเหลว ที่เกิดขึ้นเข้าไว้ในตัววัสดุได้มากโดยทำให้หน้าสัมผัสระหว่างบาดแผลและวัสดุคงความชื้นที่พอเหมาะไว้ได้ และตัววัสดุเองจะทำให้เกิดแผ่นฟิล์มบางๆ คลุมบาดแผลไว้ทำหน้าที่เป็น contact surface แผ่นฟิล์มที่เกิดขึ้นนี้เมื่อทำการเปลี่ยนบาดแผลก็จะทำให้ไม่มีอาการปวดมาก ที่สำคัญคือวัสดุเหล่านี้จะต้องมีคุณสมบัติเป็น keratinocyte biocompatibility
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p751-1](images/chula-black-2-p751-1.jpg)
 
 <!-- p.752 (printed: 738) -->
 ## 3. วัสดุจากวิศวกรรมชีวภาพ (Bioengineered dressing)

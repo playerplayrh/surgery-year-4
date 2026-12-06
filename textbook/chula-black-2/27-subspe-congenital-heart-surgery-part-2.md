@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.795-818"]
 
 # การผ่าตัดรักษา (part 2 of 2)
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.795 (printed: 781) -->
 - Echocardiogram
@@ -188,7 +188,7 @@ Blalock-Taussig shunt
 
 รูปที่ 5 Classical Blalock-Taussig shunt
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p801-1](images/chula-black-2-p801-1.jpg)
 
 <!-- p.802 (printed: 788) -->
 - Modified Blalock-Taussig shunt เป็นการต่อโดยใช้หลอดเลือดเทียม (graft) พวก PTFE (poly- tetrafluoro-ethylene) ต่อระหว่าง subclavian artery กับ pulmonary artery โดยทำข้างซ้ายหรือข้างขวาก็ได้ (รูปที่ 6) แต่ส่วนใหญ่ปัจจุบันจะนิยมทำด้านตรงกันข้ามกับ aortic arch เนื่องจากเหตุผลดังนี้
@@ -207,7 +207,7 @@ PTFE
 
 เป็นการต่อระหว่าง ascending aorta กับ (right) pulmonary artery โดยตรง (รูปที่ 7) ปัจจุบันไม่นิยมทำกันแล้ว เนื่องจาก control blood flow ได้ยาก มักมี distortion หรือ stenosis ของ pulmonary artery บริเวณรอบๆ shunt และ take down ยากในการทำผ่าตัด total repair ภายหลัง
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p802-1](images/chula-black-2-p802-1.jpg)
 
 <!-- p.803 (printed: 789) -->
 รูปที่ 7 Waterston’s shunt
@@ -217,7 +217,9 @@ Central shunt
 
 รูปที่ 8 Central shunt
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p803-1](images/chula-black-2-p803-1.jpg)
+
+![Figure p803-2](images/chula-black-2-p803-2.jpg)
 
 <!-- p.804 (printed: 790) -->
 ## Pott’s shunt
@@ -236,7 +238,7 @@ Central shunt
 
 - shunt thrombosis เกิดเมื่อมีการใช้หลอดเลือดเทียม มีสาเหตุจาก surgical technique หรือขนาดของหลอดเลือดที่เล็ก ทำให้ flow น้อย, ขนาดของหลอดเลือดเทียม
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p804-1](images/chula-black-2-p804-1.jpg)
 
 <!-- p.805 (printed: 791) -->
 ที่เล็ก, ผู้ป่วยที่มี hematocrit สูง ดังนั้นในขนาดของหลอดเลือดเทียมที่เล็กกว่าหรือเท่ากับ
@@ -274,8 +276,6 @@ Central shunt
 
 792
 ศัลยศาสตร์ 2
-
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
 
 <!-- p.807 (printed: 793) -->
 patent foramen ovale (PFO) หรือ restrictive atrial septal defect (ASD) ก็จะทำให้เลือดคั่งอยู่ข้างใดข้างหนึ่งของ atrium มากเกินไป ส่วนใหญ่แล้วจะสามารถแก้ไขให้ blood mixing ได้ดีขึ้นโดยการทำ balloon atrial septostomy (BAS) ขยาย PFO หรือ ASD โดยไม่ต้องผ่าตัด แต่ในรายที่ทำ BAS ไม่สำเร็จ เด็กมีอายุมากเกินไป หรือ atrial septum หนาเกินไปก็ต้องใช้วิธีการผ่าตัด atrial septectomy แทน ซึ่งมี 2 วิธี คือ
@@ -364,7 +364,7 @@ main pulmonary artery) เพื่อให้เลือดออกจาก
 
 2. Intracardiac type เลือดจาก common pulmonary vein เทเข้า right atrium โดยผ่าน coronary sinus (รูปที่ 11)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p810-1](images/chula-black-2-p810-1.jpg)
 
 <!-- p.811 (printed: 797) -->
 รูปที่ 11 Intracardiac TAPVR
@@ -375,7 +375,9 @@ main pulmonary artery) เพื่อให้เลือดออกจาก
 
 4. Mixed type เป็นชนิดที่มี Supracardiac, intracardiac หรือ infracardiac เกิดร่วมกัน
 
-[2 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p811-1](images/chula-black-2-p811-1.jpg)
+
+![Figure p811-2](images/chula-black-2-p811-2.jpg)
 
 <!-- p.812 (printed: 798) -->
 # Clinical features and diagnostic criteria

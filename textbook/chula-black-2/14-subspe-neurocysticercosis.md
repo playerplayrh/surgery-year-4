@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.301-320"]
 
 # Neurocysticercosis
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.301 (printed: 287) -->
 # Neurocysticercosis
@@ -158,7 +158,7 @@ D
 
 รูปที่ 1 MRI brain แสดงรอยโรค cysticercosis ใน fourth ventricle A : axial T-1 weighted MRI แสดงให้เห็น single viable cyst ใน fourth ventricle ทำให้ เกิด obstructive hydrocephalus และ dilated fourth ventricle B : axial T-2 weighted MRI แสดงให้เห็น hypersignal intensity content ใน cystic lesion C : postcontrast T-1 weight image แสดงให้เห็น minimal enhancement ของ cyst wall D : fluid-attenuated inversion recovery (FLAIR) image ลูกศรแสดง scolex โดยเห็นเป็นจุดสีขาวขนาดเล็ก กลม ภายใน cyst
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p309-1](images/chula-black-2-p309-1.jpg)
 
 <!-- p.310 (printed: 296) -->
 A B C
@@ -168,7 +168,7 @@ D E
 
 การตรวจทาง serology จะได้ประโยชน์มากเมื่อการตรวจทางรังสีเข้าได้กับ cysticercosis แต่ยังไม่สามารถวินิจฉัยโรคได้ ในกรณีนี้การตรวจทาง serology จะช่วยยืนยันการวินิจฉัยได้8, 33 ในทางกลับกันผู้ป่วยที่สามารถวินิจฉัยโรคได้แล้วจากการตรวจทางรังสี เช่นพบ scolex ก็สามารถเริ่มการรักษาได้โดยที่ไม่ต้องรอผล serology ในปัจจุบันการตรวจโดยวิธี enzyme-linked immunoelectrotransfer blot (EITB) เพื่อหา glycoprotein ของพยาธิในเลือด8, 26, 34 เป็นวิธีที่แม่นยำที่สุด sensitivity เกือบ 100% ในผู้ป่วยที่มีรอยโรค
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p310-1](images/chula-black-2-p310-1.jpg)
 
 <!-- p.311 (printed: 297) -->
 แบบ multiple parenchyma , subarachnoid และ intraventricular34-37 ความแม่นยำจะลดลงเมื่อรอยโรคเป็น single parenchyma หรือเป็น calcification37 การตรวจนี้อาจให้ผลบวกลวงได้ในผู้ป่วยที่เคยเป็นโรคนี้มาก่อน หรือเป็นโรคนี้ชนิด extraneural cysticercosis38 ในผู้ป่วยที่มีอาการแสดงหรือการตรวจทางรังสีเข้าได้กับโรคนี้ แม้ว่าได้ผล negative serology result ก็ไม่สามารถ exclude โรคนี้ได้

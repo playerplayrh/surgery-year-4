@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.17-46"]
 
 # นี่วในระบบปัสสาวะ : พยาธิกำเนิด การวินิจฉัย และการรักษาด้วยยา
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.17 (printed: 3) -->
 # นี่วในระบบปัสสาวะ : พยาธิกำเนิด การวินิจฉัย และการรักษาด้วยยา
@@ -137,7 +137,7 @@ Struvite stone มักให้ลักษณะเป็นนิ่วเ�
 
 5. Cystine stone เกิดจากภาวะ cystinuria ซึ่งเป็นความผิดปกติทางพันธุกรรมชนิด autosomal recessive ส่งผลให้ร่างกายขับกรดอะมิโนบางชนิดออกทางปัสสาวะมากเกินไป พบว่ากรดอะมิโนชนิด cystine ไม่ค่อยละลายในน้ำจึงจับตัวกันและเกิดเป็นก้อนนิ่วขึ้น ผู้ป่วยมักมีประวัตินิ่วในครอบครัว เป็นนิ่วตั้งแต่อายุน้อย นิ่วกลับเป็นนิ่วซ้ำได้เร็วและบ่อย เนื่องจากการรักษาภาวะ cystinuria ด้วยยายังได้ผลไม่ดีนัก17,18
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p024-1](images/chula-black-2-p024-1.jpg)
 
 <!-- p.25 (printed: 11) -->
 อาจประเมินองค์ประกอบของนิ่วได้จากภาพเอกซเรย์ ซึ่งบอกได้คร่าวๆ ว่ามีแคลเซียมเป็นองค์ประกอบหรือไม่ แต่การตรวจที่เป็นมาตรฐานคือ การวิเคราะห์องค์ประกอบของนิ่ว (stone analysis) โดยเทคนิคที่นิยมใช้กันคือ Fourier transform infrared spectroscopy (FTIR)19 (รูปที่ 2) ซึ่งต้องวิเคราะห์จากเม็ดนิ่วโดยตรง ทั้งจากนิ่วที่หลุดออกมาเองในปัสสาวะ หรือนำออกมาด้วยการผ่าตัด
@@ -150,7 +150,7 @@ Thermo
 
 อาการของนิ่วในไตและท่อไตที่พบได้บ่อยคืออาการปวดที่เรียกว่า acute renal colic ซึ่งมีลักษณะคือเกิดขึ้นอย่างเฉียบพลันและรุนแรง มักเริ่มต้นที่บริเวณสีข้างหรือเอว (flank) ด้านนอกต่อกล้ามเนื้อ sacrospinalis และใต้ต่อซึ่โครงที่ 12 อาจปวดร้าวไปที่หน้าท้องด้านเดียวกัน สาเหตุของอาการปวดเกิดจากการเพิ่มขึ้นของ intraluminal pressure ภายใน collecting system ตามหลังการอุดตัน ส่งผลให้มีการตึงตัวของ nerve ending นอกจากนี้ผู้ป่วยมักมีอาการคลื่นไส้อาเจียนร่วมด้วยเนื่องจากมี reflex stimulation ของ celiac ganglion
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p025-1](images/chula-black-2-p025-1.jpg)
 
 <!-- p.26 (printed: 12) -->
 อาการปวดร้าว (referred pain) เป็นลักษณะเฉพาะของนิ่วในระบบปัสสาวะส่วนบนสามารถใช้พยากรณ์ตำแหน่งที่เกิดการอุดตันจากนิ่วได้20 กล่าวคือ
@@ -189,7 +189,7 @@ R
 
 รูปที่ 3 ภาพ plain KUB ของผู้ป่วยหญิงอายุ 52 ปีที่มาด้วยอาการปวดเอวขวา แสดงให้เห็นนิ่วที่อุดอยู่บริเวณกรวยไตขวา (ลูกศรสีขาวชี้) และเงาของไตขวามีขนาดใหญ่กว่าปกติเนื่องจากไตบวมน้ำ (เส้นประสีขาว)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p028-1](images/chula-black-2-p028-1.jpg)
 
 <!-- p.29 (printed: 15) -->
 2. เอกซเรย์ฉีดสีดูไต หรือ Intravenous pyelography (IVP) บางครั้งอาจเรียกว่า Intravenous urography (IVU) หรือ Excretory urography (EU)
@@ -217,7 +217,7 @@ IVP ประกอบด้วยภาพเอกซเรย์หลัก�
 
 รูปที่ 4 แสดงภาพเอกซเรย์ทั้ง 8 ภาพของ IVP ได้แก่ 1) ภาพ 4A : plain film แสดงให้เห็น renal stone ขนาดเล็กจำนวน 2 เม็ดในไตขวา (ลูกศรสีขาวชี้) 2) ภาพ 4B : ภาพ nephrographic phase แสดงให้เห็นเงาไตเด่นชัดขึ้นทั้งสองข้าง 3) ภาพ 4C : ภาพ pyelographic phase แสดงให้เห็นสารทึบรังสีที่ขับออกมาในrenal collecting system 4) ภาพ 4D : ภาพหลังฉีดสารทึบรังสี 10 นาทีในท่านอนคว่ำ แสดงให้เห็นท่อไตขวาส่วนต้น (ลูกศรสีขาวชี้) 5) ภาพ 4E : ภาพหลังฉีดสารทึบรังสี 10 นาทีในท่านอนคว่ำ แสดงให้เห็นท่อไตขวาส่วนต้น (ลูกศรสีขาวชี้) 6) ภาพ 4F : ภาพหลังฉีดสารทึบรังสี 25 นาที แสดงให้เห็นท่อไตขวาส่วนปลาย (ลูกศรสีขาวชี้) 7) ภาพ 4G : full bladder film แสดงให้เห็นกระเพาะปัสสาวะโป่งเต็มที่ และ 8) ภาพ 4H postvoid film แสดงให้เห็นปัสสาวะค้างหลังถ่ายปัสสาวะ (ลูกศรสีขาวชี้)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p030-1](images/chula-black-2-p030-1.jpg)
 
 <!-- p.31 (printed: 17) -->
 ## 3. อัลตราซาวน์ (ultrasonography)
@@ -235,7 +235,7 @@ LT.KIDNEY
 
 รูปที่ 7 ภาพอัลตราซาวน์แสดงไตซ้ายบวมน้ำ (hydronephrosis) เห็นลักษณะของ collecting system dilatation เป็นช่องว่างสีดำอยู่กลางไต
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p032-1](images/chula-black-2-p032-1.jpg)
 
 <!-- p.33 (printed: 19) -->
 ## 4. เอกซเรย์คอมพิวเตอร์ หรือ Computed tomography (CT scan)
@@ -249,7 +249,7 @@ LT.KIDNEY
 
 ในการวินิจฉัยนิ่วของระบบปัสสาวะส่วนบน นิยมใช้ CT scan แบบไม่ฉีดสี หรือที่เรียกว่า non-contrast CT scan (NCCT) โดยเห็นนิ่วในระบบปัสสาวะซึ่งถือว่าเป็น direct sign ในการวินิจฉัย (รูปที่ 9) ยังอาจเห็นการหนาตัวของท่อไตรอบนิ่ว เรียกว่า soft tissue rim sign และยังอาจพบ secondary sign คือความผิดปกติที่เกิดจากนิ่วอุดตัน เช่น ไตบวมน้ำ (hydronephrosis) ท่อไตบวมน้ำ (hydroureter) เหนือต่อตำแหน่งนิ่ว น้ำขังรอบไต (perinephric collection)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p033-1](images/chula-black-2-p033-1.jpg)
 
 <!-- p.34 (printed: 20) -->
 รูปที่ 9 ภาพ CT scan แสดงให้เห็นนิ่วในท่อไตซ้าย (ลูกศรสีขาวชี้)
@@ -258,7 +258,7 @@ LT.KIDNEY
 
 CT scan แบบฉีดสารทึบรังสีร่วมด้วย หรือที่เรียกว่า CT urography (CTU) ทำให้เห็นรายละเอียดมากขึ้น เช่น กายวิภาคและการทำงานของไต ความผิดปกติในเนื้อไตท่อไต และกระเพาะปัสสาวะ (รูปที่ 10) นิยมใช้ประเมินเมื่อผู้ป่วยมีอาการอื่นร่วมด้วย เช่นปัสสาวะเป็นเลือด คลำก้อนได้จากหน้าท้อง หรือไม่มั่นใจในการวินิจฉัย อย่างไรก็ตามมีข้อจำกัดในผู้ป่วยที่แพ้สารทึบรังสีหรือไตวาย และผู้ป่วยต้องสัมผัสกับรังสีปริมาณสูงขึ้น
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p034-1](images/chula-black-2-p034-1.jpg)
 
 <!-- p.35 (printed: 21) -->
 รูปที่ 10 ภาพ CT urography แสดงให้เห็นไตขวาบวมน้ำ (ลูกศรสีขาวชี้) เนื่องจากนิ่วอุดตันท่อไตส่วนต้น
@@ -273,7 +273,7 @@ CT scan แบบฉีดสารทึบรังสีร่วมด้ว
 
 ตรวจโดยส่องกล้องกระเพาะปัสสาวะ (cystoscopy) ฉีดสารทึบรังสีเข้าท่อไตโดยตรงผ่านทางรูเปิดท่อไต (ureteral orifice) และใช้ fluoroscopy ประเมินพยาธิสภาพของไตและท่อไตในลักษณะเดียวกันกับ IVP คือมองหาเงานิ่วและการอุดตัน ข้อดีคือใช้กับผู้ป่วยไตวายได้ และหลังการวินิจฉัยแล้วสามารถให้การรักษาเบื้องต้นโดยการคาสายระบาย
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p035-1](images/chula-black-2-p035-1.jpg)
 
 <!-- p.36 (printed: 22) -->
 ท่อไต (ureteral stent) ต่อไปได้เลย แต่ข้อเสียของ retrograde pyelography คือรุกล้ำสูง (invasive) ผู้ป่วยเกิดความเจ็บปวดระหว่างส่องกล้องกระเพาะปัสสาวะ ต้องสัมผัสต่อรังสี และมองไม่เห็นความผิดปกติของเนื้อไต
@@ -338,7 +338,7 @@ CT scan แบบฉีดสารทึบรังสีร่วมด้ว
 
 รูปที่ 12 ภาพ CT scan ของผู้ป่วยรายเดียวกับรูปที่ 12 แสดงให้เห็นนิ่วขนาดใหญ่ในกระเพาะปัสสาวะ (ลูกศรสีขาวชี้)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p040-1](images/chula-black-2-p040-1.jpg)
 
 <!-- p.41 (printed: 27) -->
 สำหรับนิ่วในท่อปัสสาวะ นอกเหนือจากประวัติและการตรวจร่างกายแล้ว อาจใช้เอกซเรย์ช่วยในการวินิจฉัยได้ เนื่องจากนิ่วเกือบทั้งหมดเป็นนิ่วชนิดทึบรังสี37 โดยส่งตรวจเป็นฟิล์ม pelvis AP เพื่อให้ครอบคลุมท่อปัสสาวะตลอดความยาว (รูปที่ 13) หากไม่แน่ใจอาจฉีดสีดูท่อปัสสาวะ (retrograde urethrography) หรือส่องกล้องท่อปัสสาวะและกระเพาะปัสสาวะ (cystourethroscopy)
@@ -353,7 +353,7 @@ CT scan แบบฉีดสารทึบรังสีร่วมด้ว
 
 - potassium citrate ชนิดกิน หรือใส่ alkaline solution เข้ากระเพาะปัสสาวะเพื่อละลายนิ่วในกระเพาะปัสสาวะชนิด uric acid
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p041-1](images/chula-black-2-p041-1.jpg)
 
 <!-- p.42 (printed: 28) -->
 - renacidin solution ใส่เข้ากระเพาะปัสสาวะผ่านทางการสวนล้างกระเพาะปัสสาวะอย่างต่อเนื่อง (continuous bladder irrigation) เพื่อละลายนิ่วในกระเพาะปัสสาวะชนิด struvite อย่างไรก็ตาม การรักษาวิธีนี้มีข้อบ่งชี้น้อยยามีผลข้างเคียงมากและเคยมีรายงานผู้ป่วยเสียชีวิตจากการได้รับยาชนิดนี้39

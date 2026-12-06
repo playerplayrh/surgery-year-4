@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.55-78"]
 
 # การบาดเจ็บของระบบทางเดินปัสสาวะส่วนบน
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.55 (printed: 41) -->
 # การบาดเจ็บของระบบทางเดินปัสสาวะส่วนบน
@@ -99,7 +99,17 @@ Grade V injury
 
 การตรวจปัสสาวะ (Urinalysis) : ปัสสาวะเป็นเลือด (gross hematuria) หรือการมีเม็ดเลือดแดงปนในปัสสาวะ (microscopic hematuria) นั้นเป็นอาการแสดงที่สำคัญ
 
-[6 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p060-1](images/chula-black-2-p060-1.jpg)
+
+![Figure p060-2](images/chula-black-2-p060-2.jpg)
+
+![Figure p060-3](images/chula-black-2-p060-3.jpg)
+
+![Figure p060-4](images/chula-black-2-p060-4.jpg)
+
+![Figure p060-5](images/chula-black-2-p060-5.jpg)
+
+![Figure p060-6](images/chula-black-2-p060-6.jpg)
 
 <!-- p.61 (printed: 47) -->
 ที่บ่งบอกว่าผู้ป่วยมีโอกาสได้รับการบาดเจ็บที่ไตร่วมด้วยได้ โดยภาวะ microscopic hematuria คือการตรวจพบเม็ดเลือดแดงในปัสสาวะมากกว่า 5 cell/high power field
@@ -141,7 +151,7 @@ Grade V injury
 
 รูปที่ 2 แสดงการบาดเจ็บที่ไตด้านขวา (AAST grade III) พบ kidney laceration (ลูกศร) แต่ไม่พบ contrast extravasation ใน delayed phase แสดงว่าการบาดเจ็บไม่เข้า collecting system
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p062-1](images/chula-black-2-p062-1.jpg)
 
 <!-- p.63 (printed: 49) -->
 การตรวจด้วยคลื่นเสียงความถี่สูง (Ultrasonography) : นิยมใช้ในการทำ Focused Assessment with Sonography in Trauma (FAST) โดยในผู้ป่วยที่ได้รับบาดเจ็บที่ไตสามารถพบลักษณะของเลือดคั่งบริเวณรอบไตได้ (perinephric hematoma) หรืออาจพบรอยฉีกขาดของเนื้อไตได้ โดยข้อดีสามารถทำได้ง่าย, รวดเร็ว และไม่ต้องได้รับสารทึบแสง แต่ข้อเสียคือไม่สามารถประเมินได้อย่างแม่นยำและการแบ่งระดับความรุนแรงสามารถทำได้ยาก อีกทั้งความแม่นยำยังขึ้นอยู่กับผู้ทำอัลตราซาวด์เป็นสำคัญ (operator dependent) โดยในปัจจุบันนิยมใช้ในการติดตามดูไตหลังจากการรักษามากกว่า
@@ -182,7 +192,7 @@ Single-shot intraoperative IVP : เป็นการตรวจโดยก�
 
 ในผู้ป่วยที่สงสัยการบาดเจ็บที่ไตที่มีสัญญาณชีพไม่คงที่ และไม่ตอบสนองต่อการให้สารน้ำนั้น จำเป็นต้องได้รับการผ่าตัดหรือการทำ Angioembolisation อย่างรวดเร็วเพื่อทำการหยุดเลือด โดยการผ่าตัดเพื่อเปิดไต (renal exploration) และทำการเย็บซ่อมหรือจำเป็นต้องตัดไตทิ้งในกรณีที่ได้รับบาดเจ็บรุนแรง หรือผู้ป่วยเสียเลือดมากจนสัญญาณชีพไม่คงที่อย่างต่อเนื่อง โดยข้อบ่งชี้ของการรักษาด้วย Operative management แบ่งออกเป็น Absolute indication และ relative indication ดังนี้8
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p065-1](images/chula-black-2-p065-1.jpg)
 
 <!-- p.66 (printed: 52) -->
 ข้อบ่งชี้ในการทำ renal exploration ชนิด Absolute indication
@@ -224,7 +234,7 @@ Single-shot intraoperative IVP : เป็นการตรวจโดยก�
 
 2. ภาวะเลือดออกซ้ำหลังจากรักษา (Delayed renal bleeding) สามารถพบได้หลังจากได้รับการบาดเจ็บ โดยเฉลี่ยประมาณ 3 สัปดาห์ โดยสาเหตุอาจเกิดจาก
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p067-1](images/chula-black-2-p067-1.jpg)
 
 <!-- p.68 (printed: 54) -->
 Pseudoaneurysm หรือ Arteriovenous fistula เป็นต้น โดยการรักษาให้นอนพัก (bed rest) ร่วมกับการให้สารน้ำ (hydration) ถ้ายังพบว่ามีเลือดออกอย่างต่อเนื่องแนะนำให้ทำ Angioembolisation
@@ -271,7 +281,7 @@ JJ stent or drain Repeat Persistant urinary leak
 
 1. การบาดเจ็บที่เกิดจาก Blunt injury สัมพันธ์กับการบาดเจ็บ rapid deceleration injury โดยตำแหน่งที่พบการบาดเจ็บมากที่สุดคือบริเวณรอยต่อระหว่างกรวยไตกับท่อไต (Ureteropelvic junction) และบริเวณรอยต่อของท่อไตเข้าสู่กระเพาะปัสสาวะ (Ureterovesical junction) อีกสาเหตุที่ทำให้เกิดการบาดเจ็บของท่อไตคือ การบาดเจ็บของกระดูกสันหลังโดยตรง เนื่องจากตำแหน่งท่อไตส่วนบนอยู่ติดกับกระดูกสันหลัง
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p069-1](images/chula-black-2-p069-1.jpg)
 
 <!-- p.70 (printed: 56) -->
 โดยการบาดเจ็บของกระดูกสันหลังที่สงสัยภาวะบาดเจ็บของท่อไตคือ thoracolumbar dislocation, fracture of transverse process ของกระดูกบริเวณเอว
@@ -306,7 +316,7 @@ JJ stent or drain Repeat Persistant urinary leak
 
 รูปที่ 5 แสดงลักษณะของ medial contrast extravasation ในผู้ป่วย UPJ disruption
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p072-1](images/chula-black-2-p072-1.jpg)
 
 <!-- p.73 (printed: 59) -->
 4. การฉีดสารทึบแสงย้อนกลับผ่านทางท่อไต (Retrograded Pyelography)
@@ -363,7 +373,7 @@ Ureterocalycostomy : การต่อท่อไตเข้าหาบร�
 
 Ureteric reimplantation or ureteroneocystostomy : ทำการต่อท่อไตเข้าหากระเพาะปัสสาวะโดยตรง เป็นวิธีที่นิยิมในการรักษาการบาดเจ็บของท่อไตส่วนล่างที่มีการบาดเจ็บไม่ยาวมากประมาณ 2-3 เซนติเมตร เนื่องจากเส้นเลือดที่เลี้ยงท่อไตส่วนล่างมักได้รับการบาดเจ็บร่วมด้วยจากการบาดเจ็บของท่อไตส่วนล่าง การต่อท่อไตเข้าหากันโดยตรง
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p075-1](images/chula-black-2-p075-1.jpg)
 
 <!-- p.76 (printed: 62) -->
 อาจทำให้ท่อไตส่วนล่างขาดเลือดมาเลี้ยงได้ทำให้ท่อไตหลังตีบหรือรั่วได้ ส่วนการผ่าตัดจำเป็นที่จะต่อท่อไตแบบ anti-reflux หรือ non-reflux นั้นยังไม่มีข้อมูลยืนยันชัดเจน ให้ประเมินเป็นรายบุคคลว่าการเกิด vesicoureteral reflux ในผู้ป่วยรายนั้นๆ มีความเสี่ยงและความรุนแรงจากการติดเชื้อมากน้อยเพียงใด
@@ -427,7 +437,7 @@ Failure
 
 4. Kozar RA, Crandall M, Shanmuganathan K, et al. Organ injury scaling 2018 update: Spleen, liver, and kidney. J Trauma Acute Care Surg 2018;85:1119-22.
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p077-1](images/chula-black-2-p077-1.jpg)
 
 <!-- p.78 (printed: 64) -->
 5. Heller MT, Schnor N. MDCT of renal trauma: correlation to AAST organ injury scale. Clin Imaging 2014;38:410-7.

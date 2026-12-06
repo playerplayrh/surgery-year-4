@@ -15,7 +15,7 @@ references: ["chula-black-2 pp.383-416"]
 
 # เนื้องอกในสมอง
 
-> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are not stored in this file. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
+> UNVERIFIED DRAFT. Text from the iApp OpenThai 2.2 OCR Markdown API (version v2.2.2-20261130), merged as received, with no page-by-page check against the scan. Expect OCR errors (wrong Thai tone marks and vowels, footnote numbers glued onto words, decorative titles misread). Tables are kept as the API returned them (HTML). Figures are cropped automatically from the scan and sit under the page where they appear; they have no captions or descriptions (the printed labels are in the page text). Ten figures with faces or printed dates are withheld. PDF pages are numbered from 1; the printed page number is the PDF page minus 14.
 
 <!-- p.383 (printed: 369) -->
 # เนื้องอกในสมอง
@@ -128,7 +128,11 @@ Brain tumors
 
 อาการชักเป็น irritative sign จึงมักพบใน low grade tumors มากกว่า high grade tumors นอกจากนี้มักพบได้บ่อยในเนื้องอกที่กดเบียด cerebral cortex โดยเฉพาะอย่างยิ่งบริเวณใก้ล motor area
 
-[3 figures on this page not stored: not yet reviewed for patient identifiers]
+![Figure p388-1](images/chula-black-2-p388-1.jpg)
+
+![Figure p388-2](images/chula-black-2-p388-2.jpg)
+
+![Figure p388-3](images/chula-black-2-p388-3.jpg)
 
 <!-- p.389 (printed: 375) -->
 อาการและอาการแสดงเฉพาะที่ขึ้นอยู่กับเนื้องอกอยู่บริเวณใด เช่น hemiparesis พบในผู้ป่วยที่มีเนื้องอกใกล้บริเวณ motor area หรือ pyramidal tract, aphasia ในผู้ป่วยมีเนื้องอกบริเวณ inferior frontal gyrus ของ dominant hemisphere เป็นต้น
@@ -164,7 +168,7 @@ pressure เช่น erosion of dorsum sellae, copper beaten appearance (รู
 
 3. เพื่อการรักษาโดยการเอาเนื้องอกออกให้มากที่สุด โดยไม่เกิด neurological deficit ใหม่ ใน benign tumors ที่มีขอบเขตชัดเจนอาจรักษาให้หายขาดได้ ส่วนmalignant tumors แม้ว่าไม่สามารถหายขาดได้จากการผ่าตัด แต่การผ่าตัดจะลดจำนวน tumor cell ช่วยให้ผลการรักษาดีขึ้น
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p390-1](images/chula-black-2-p390-1.jpg)
 
 <!-- p.391 (printed: 377) -->
 ประเภทของการผ่าตัดแบ่งเป็น
@@ -198,7 +202,7 @@ Back Next
 
 - เนื้องอกที่มีหลายก้อนไม่เหมาะกับการผ่าตัด
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p391-1](images/chula-black-2-p391-1.jpg)
 
 <!-- p.392 (printed: 378) -->
 - เนื้องอกที่มีขนาดเล็ก
@@ -274,7 +278,7 @@ Anaplastic astrocytoma พบได้ประมาณ 10-30% ของเน�
 Ansplastic astrocytomas มัก recurrence แม้ให้การรักษาเต็มที่แล้ว เมื่อ
 recurrence มักกลายเป็น glioblastoma multiforme
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p395-1](images/chula-black-2-p395-1.jpg)
 
 <!-- p.396 (printed: 382) -->
 Oligodendrogliomas และ anaplastic oligodendroglioma เป็นเนื้องอกที่มีต้นกำเนิดจาก oligodendrocytes หรือ precursors ของ oligodendrocytes พบได้ 5-25% ของเนื้องอกในสมองทั้งหมด WHO classification ได้แบ่งเนื้องอกกลุ่ม oligodendroglia ออกเป็น low-grade oligodendroglioma, mixed glioma (astrocytoma and oligodendroglioma) และ malignant oligodendroglioma
@@ -297,7 +301,7 @@ Glioblastoma multiforme เป็นเนื้องอกที่พบไ�
 
 ลักษณะทางรังสีวิทยาของ glioblastoma multiforme ได้แก่ heterogeneous enhancing mass อาจพบร่วมกับ central necrosis ด้วยหรือไม่ก็ได้ ขอบเขตมักแยกจากเนื้อสมองซัดเจนและมีบวมรอบก้อนมาก (รูปที่ 10)
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p397-1](images/chula-black-2-p397-1.jpg)
 
 <!-- p.398 (printed: 384) -->
 รูปที่ 10 Glioblastoma multiforme บริเวณ corpus callosum
@@ -312,7 +316,7 @@ Medulloblastomas เป็นเนื้องอกร้ายแรงใน
 
 อาการและอาการแสดงที่นำมาพบแพทย์ในระยะแรกคือ เดินเซ, wide base gait และ truncal ataxia เนื่องจากก้อนกดเบียด cerebellar vermis เมื่อเนื้องอกโตขึ้นจนอุดตัน 4th ventricle จนทำให้เกิด hydrocephalus ผู้ป่วยจะมาพบแพทย์ด้วยอาการและอาการแสดงของภาวะ increased intracranial pressure medulloblastomas ยังสามารถแพร่กระจายทางน้ำไขสันหลังไปยังสมองบริเวณอื่นและไขสันหลังได้ ทำให้เกิดอาการไขสันหลังและเส้นประสาทไขสันหลังถูกกดทับได้
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p398-1](images/chula-black-2-p398-1.jpg)
 
 <!-- p.399 (printed: 385) -->
 การตรวจทางรังสีวิทยา ด้วย CT scan หรือ MRI พบเนื้องอกงอกออกจาก cerebellar vermis เข้าไปใน 4th ventricle (รูปที่ 11)
@@ -329,7 +333,7 @@ WHO classification ได้จำแนก meningiomas ชนิดไม่ร
 
 Meningiomas พบบ่อยในช่วงอายุ 50-80 ปี ผู้หญิงพบได้บ่อยเป็น 2-3 เท่าของผู้ชายอาการและอาการแสดงขึ้นอยู่กับตำแหน่งของเนื้องอก เช่น meningiomas บริเวณ sellar และ suprasellar area มักมาด้วยเรื่อง ตามัว และตรวจพบ visual field defect
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p399-1](images/chula-black-2-p399-1.jpg)
 
 <!-- p.400 (printed: 386) -->
 meningiomas บริเวณ olfactory groove มักมาด้วยเรื่องไม่ได้กลิ่นและพฤติกรรมเปลี่ยนแปลง เนื่องจากกดเบียด olfactory tract และ frontal lobe parasagittal meningiomas มักมาด้วยขาอ่อนแรงแบบ spastic เนื่องจาก meningiomas เป็นเนื้องอกไม่ร้ายแรง โตช้า ผู้ป่วยจำนวนมากมาด้วยเรื่องชักแบบ focal หรือ generalize แต่ 10% ของผู้ป่วยพบจากการตรวจทางรังสี เช่น CT หรือ MRI โดยไม่มีอาการสัมพันธ์กับก้อนเนื้องอก
@@ -379,7 +383,7 @@ Germ cell tumors ที่พบบ่อยที่สุดคือ germinom
 
 รังสีรักษา เป็น treatment of choice ใน pure germinoma
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p402-1](images/chula-black-2-p402-1.jpg)
 
 <!-- p.403 (printed: 389) -->
 เคมีบำบัด germ cell tumors ทุกชนิดตอบสนองดีต่อเคมีบำบัด แต่เนื่องจาก germinoma การรักษาด้วยรังสีอย่างเดียวก็เพียงพอแล้ว เคมีบำบัดจึงมีข้อบ่งชี้ในกรณีที่ผู้ป่วยอายุน้อย ไม่เหมาะกับการฉายรังสี ส่วนใน nongerminomatous germ cell tumors ควรจำกัดใช้ใน clinical trial หรือใช้เป็น adjuvant ก่อนการฉายรังสี
@@ -408,7 +412,7 @@ pituitary apoplexy คืออาการที่เกิดจากมี�
 รูปที่ 13 MRI T1 with enhancement แสดง bleeding ในก้อน pituitary tumor
 ในผู้ป่วย pituitary apoplexy
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p404-1](images/chula-black-2-p404-1.jpg)
 
 <!-- p.405 (printed: 391) -->
 การตรวจทาง endocrine ประกอบด้วยตรวจระดับ hormone prolactin, growth hormone, adrenocorticotropic hormone (ACTH), luteinizing hormone (LH), follicle-stimulating hormone (FSH), thyroid-stimulating hormone (TSH), thyroxine, cortisol, insulin-like growth factor 1 (IGF-1), testosterone and estradiol การตรวจพิเศษเพิ่มเติม เช่น hormone stimulation มีข้อบ่งชี้ในบาง syndrome เช่น Cushing’s syndrome เป็นต้น
@@ -434,7 +438,7 @@ FOV:18:48
 
 รูปที่ 14 MRI T-1weight image with enhancement แสดง pituitary macroadenoma with cystic degeneration ในก้อน
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p405-1](images/chula-black-2-p405-1.jpg)
 
 <!-- p.406 (printed: 392) -->
 รูปที่ 15 MRI T1 with enhancement แสดง microadenoma (hyposignal intensity)
@@ -443,7 +447,7 @@ FOV:18:48
 
 pituitary adenoma ส่วนมากเป็น benign tumors การตรวจพบลักษณะทางพยาธิวิทยา เช่น necrosis หรือ increased cellularity ไม่ได้บ่งถึงความเป็นเนื้อร้าย การจำแนกpituitary adenomas ทางพยาธิวิทยาปัจจุบันใช้ลักษณะทาง immunohistochemistry เพื่อดูว่าเนื้องอกสร้าง hormone อะไรเป็นหลัก
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p406-1](images/chula-black-2-p406-1.jpg)
 
 <!-- p.407 (printed: 393) -->
 Prolactinomas เป็นเนื้องอก pituitary ที่พบได้บ่อยที่สุด คือพบได้ 30% ของpituitary tumors ทั้งหมด ผู้ป่วยมักมาพบแพทย์ด้วยเรื่องความผิดปกติทาง endocrine อันเป็นผลจาก hyperprolactinemia ได้แก่ amenorrhea/galactorrhea นอกจากนี้อาจมาด้วยเรื่อง decreased libido หรือ dyspareunia ในบางรายอาจมาด้วยเรื่อง mass effect ของเนื้องอก ได้แก่ ปวดศีรษะ หรือ visual loss เป็นต้น
@@ -512,7 +516,7 @@ Craniopharyngiomas เป็นเนื้องอกไม่ร้ายแ�
 รูปที่ 17 CT scan noncontrast enhancement แสดง abnormal calcified mass
 บริเวณ suprasellar
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p410-1](images/chula-black-2-p410-1.jpg)
 
 <!-- p.411 (printed: 397) -->
 อาการและอาการแสดงทางคลินิก ของ craniopharyngiomas ประกอบด้วยอาการทางระบบประสาท และทาง endocrine ในเด็กมักมาด้วย growth failure ในผู้ใหญ่มีการขาดระดู หรือหย่อนสมรถภาพทางเพศ neurological deficits ขึ้นกับตำแหน่งของเนื้องอก อาจมีการกดเบียด optic chiasm, obstructive hydrocephalus หรือ hypothalamic dysfunction
@@ -539,7 +543,7 @@ Craniopharyngiomas เป็นเนื้องอกไม่ร้ายแ�
 รูปที่ 18
 MRI T1 with enhancement แสดง left vestibular schwannoma ในผู้ป่วยมาด้วย dizziness และ sensoryneural hearing loss left ear
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+![Figure p412-1](images/chula-black-2-p412-1.jpg)
 
 <!-- p.413 (printed: 399) -->
 การรักษา ส่วนมากรักษาด้วยการผ่าตัด จุดมุ่งหมายหลักของการผ่าตัดคือ เอาเนื้องอกออกให้หมดโดยไม่ทำให้เกิดอันตรายต่อเส้นประสาท โดยเฉพาะอย่างยิ่ง facial nerve เนื่องจากมักจะติดแน่นกับเนื้องอกและ หากเนื้องอกก้อนยิ่งใหญ่ก็ทำให้เสี่ยงต่อการบาดเจ็บมากขึ้น stereotactic radiosurgery เป็นอีกทางเลือกหนึ่งที่ได้ผลดีในเนื้องอกขนาดเล็กมีรายงานว่าสามารถควบคุมเนื้องอกไม่ให้โตได้สูงถึง 97% แม้ว่าเป็นการติดตามผลการรักษาเพียงระยะสั้น
@@ -576,7 +580,7 @@ Compressed P.1
 
 • การฉายรังสีแบบ whole-brain radiotherapy เป็นการรักษาหลักของ brain metastasis หากใช้เป็นการรักษาเพียงวิธีเดียว ผู้ป่วยมักมีชีวิตอยู่ได้ประมาณ 3-4 เดือนหากใช้ร่วมกับการผ่าตัด หรือ stereotactic radiosurgery พบว่าสามารถทำให้ผู้ป่วยมีชีวิตได้ 8-9 เดือน
 
-[1 figure on this page not stored: not yet reviewed for patient identifiers]
+[figure p414-1 withheld: CT image with a date and patient numbers printed on it]
 
 <!-- p.415 (printed: 401) -->
 - เคมีบำบัด มักใช้ไม่ได้ผลใน brain metastases เนื่องจากก่อนมี brain metastases ผู้ป่วยมักได้รับเคมีบำบัดมาก่อนแล้ว และยาเคมีบำบัดซึมผ่าน blood-brain barrier ได้ยาก
